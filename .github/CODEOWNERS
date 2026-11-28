@@ -1,0 +1,7 @@
+# The maintainer reviews everything; these paths are never changed by submissions.
+*                    @wilbursalazar
+/addons/             @wilbursalazar
+/themes/built-in/    @wilbursalazar
+/scripts/            @wilbursalazar
+/.github/            @wilbursalazar
+/catalog.json        @wilbursalazar

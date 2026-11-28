@@ -1,0 +1,21 @@
+{
+  "appearance" : "light",
+  "author" : "notebauer",
+  "colors" : {
+    "accent" : "#3D6A4C",
+    "background" : "#ECEFEA",
+    "gradientEnd" : "#E6EAE3",
+    "heading" : "#223027",
+    "onAccent" : "#F2F4F0",
+    "selection" : "#D3E2D6",
+    "sidebar" : "#E0E5DE",
+    "symbols" : "#8A968C",
+    "text" : "#26302A"
+  },
+  "description" : "Sage-tinted grey with green links",
+  "format" : 1,
+  "id" : "fog",
+  "license" : "CC0-1.0",
+  "name" : "Fog",
+  "version" : "1.0.0"
+}

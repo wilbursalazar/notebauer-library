@@ -1,0 +1,201 @@
+{
+  "format": 1,
+  "updated": "2026-11-28",
+  "themes": [
+    {
+      "theme": {
+        "appearance": "light",
+        "author": "notebauer",
+        "colors": {
+          "accent": "#963D60",
+          "background": "#F1F0ED",
+          "gradientEnd": "#E7E5E0",
+          "onAccent": "#FAF7F8",
+          "text": "#343238"
+        },
+        "description": "Neutral paper, dark ink and a muted berry accent",
+        "format": 1,
+        "id": "pencil",
+        "license": "CC0-1.0",
+        "name": "Pencil",
+        "version": "1.0.0"
+      },
+      "file": "themes/built-in/pencil.notebauer-theme",
+      "builtIn": true
+    },
+    {
+      "theme": {
+        "appearance": "light",
+        "author": "notebauer",
+        "colors": {
+          "accent": "#3E5C82",
+          "background": "#F4F0E8",
+          "gradientEnd": "#EFEADF",
+          "heading": "#2A2621",
+          "onAccent": "#F7F4EE",
+          "selection": "#D9E1EC",
+          "sidebar": "#EAE4D8",
+          "symbols": "#9A9184",
+          "text": "#2F2B26"
+        },
+        "description": "Warm off-white paper with ink-blue links",
+        "format": 1,
+        "id": "paper",
+        "license": "CC0-1.0",
+        "name": "Paper",
+        "version": "1.0.0"
+      },
+      "file": "themes/built-in/paper.notebauer-theme",
+      "builtIn": true
+    },
+    {
+      "theme": {
+        "appearance": "light",
+        "author": "notebauer",
+        "colors": {
+          "accent": "#3D6A4C",
+          "background": "#ECEFEA",
+          "gradientEnd": "#E6EAE3",
+          "heading": "#223027",
+          "onAccent": "#F2F4F0",
+          "selection": "#D3E2D6",
+          "sidebar": "#E0E5DE",
+          "symbols": "#8A968C",
+          "text": "#26302A"
+        },
+        "description": "Sage-tinted grey with green links",
+        "format": 1,
+        "id": "fog",
+        "license": "CC0-1.0",
+        "name": "Fog",
+        "version": "1.0.0"
+      },
+      "file": "themes/built-in/fog.notebauer-theme",
+      "builtIn": true
+    },
+    {
+      "theme": {
+        "appearance": "dark",
+        "author": "notebauer",
+        "colors": {
+          "accent": "#BEA8FF",
+          "background": "#0A0A0E",
+          "gradientEnd": "#1B152C",
+          "onAccent": "#0A0A0E",
+          "text": "#F4F2FA"
+        },
+        "description": "Near-black easing into violet, with crisp white text",
+        "format": 1,
+        "id": "midnight",
+        "license": "CC0-1.0",
+        "name": "Midnight",
+        "version": "1.0.0"
+      },
+      "file": "themes/built-in/midnight.notebauer-theme",
+      "builtIn": true
+    },
+    {
+      "theme": {
+        "appearance": "dark",
+        "author": "notebauer",
+        "colors": {
+          "accent": "#B5ADF2",
+          "background": "#22212B",
+          "gradientEnd": "#22212B",
+          "heading": "#D3CAE8",
+          "onAccent": "#22212B",
+          "selection": "#48415F",
+          "sidebar": "#2F2C3B",
+          "symbols": "#9690A8",
+          "text": "#E5E0ED"
+        },
+        "description": "Violet-grey paper, pale ink and lavender links",
+        "format": 1,
+        "id": "slate",
+        "license": "CC0-1.0",
+        "name": "Slate",
+        "version": "1.0.0"
+      },
+      "file": "themes/built-in/slate.notebauer-theme",
+      "builtIn": true
+    },
+    {
+      "theme": {
+        "appearance": "dark",
+        "author": "notebauer",
+        "colors": {
+          "accent": "#6CB8BE",
+          "background": "#182026",
+          "gradientEnd": "#1C252C",
+          "heading": "#C8DCE4",
+          "onAccent": "#182026",
+          "selection": "#2C4650",
+          "sidebar": "#212B33",
+          "symbols": "#6F7F8C",
+          "text": "#D6DEE6"
+        },
+        "description": "Deep blue-grey with teal links: cool but soft at night",
+        "format": 1,
+        "id": "harbor",
+        "license": "CC0-1.0",
+        "name": "Harbor",
+        "version": "1.0.0"
+      },
+      "file": "themes/built-in/harbor.notebauer-theme",
+      "builtIn": true
+    },
+    {
+      "theme": {
+        "appearance": "light",
+        "author": "notebauer",
+        "colors": {
+          "accent": "#837E31",
+          "background": "#F6F2E6",
+          "gradientEnd": "#F7E0DE",
+          "onAccent": "#F6F2E6",
+          "text": "#302F1A"
+        },
+        "description": "Cream paper warming into rose, with olive links (after a Sanzo Wada colour pairing)",
+        "format": 1,
+        "id": "wada-corinth",
+        "license": "CC0-1.0",
+        "name": "Corinth",
+        "version": "1.0.0"
+      },
+      "file": "themes/wada-corinth.notebauer-theme",
+      "builtIn": false
+    },
+    {
+      "theme": {
+        "appearance": "light",
+        "author": "notebauer",
+        "colors": {
+          "accent": "#437742",
+          "background": "#F6F2E6",
+          "gradientEnd": "#D8DDE3",
+          "onAccent": "#F6F2E6",
+          "text": "#1D2D1F"
+        },
+        "description": "Cream paper cooling into blue-grey, with forest-green links (after a Sanzo Wada colour pairing)",
+        "format": 1,
+        "id": "wada-cossack",
+        "license": "CC0-1.0",
+        "name": "Cossack",
+        "version": "1.0.0"
+      },
+      "file": "themes/wada-cossack.notebauer-theme",
+      "builtIn": false
+    }
+  ],
+  "addons": [
+    {
+      "id": "study",
+      "name": "Study",
+      "summary": "Spaced repetition, stronger than Anki: decks, two-sided cards, cloze, reverse and typed answers, linked to your slip box.",
+      "details": "Decks are folders, and any card can join one. Front and back are literal: cards print double-sided on 3×5, and today's reviews print as a Leitner box set. Scheduling uses FSRS. Includes review stats and shared decks from the Library.",
+      "status": "in-development",
+      "minimumVersion": null
+    }
+  ],
+  "decks": []
+}

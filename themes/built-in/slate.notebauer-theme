@@ -1,0 +1,21 @@
+{
+  "appearance" : "dark",
+  "author" : "notebauer",
+  "colors" : {
+    "accent" : "#B5ADF2",
+    "background" : "#22212B",
+    "gradientEnd" : "#22212B",
+    "heading" : "#D3CAE8",
+    "onAccent" : "#22212B",
+    "selection" : "#48415F",
+    "sidebar" : "#2F2C3B",
+    "symbols" : "#9690A8",
+    "text" : "#E5E0ED"
+  },
+  "description" : "Violet-grey paper, pale ink and lavender links",
+  "format" : 1,
+  "id" : "slate",
+  "license" : "CC0-1.0",
+  "name" : "Slate",
+  "version" : "1.0.0"
+}

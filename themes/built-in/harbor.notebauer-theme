@@ -1,0 +1,21 @@
+{
+  "appearance" : "dark",
+  "author" : "notebauer",
+  "colors" : {
+    "accent" : "#6CB8BE",
+    "background" : "#182026",
+    "gradientEnd" : "#1C252C",
+    "heading" : "#C8DCE4",
+    "onAccent" : "#182026",
+    "selection" : "#2C4650",
+    "sidebar" : "#212B33",
+    "symbols" : "#6F7F8C",
+    "text" : "#D6DEE6"
+  },
+  "description" : "Deep blue-grey with teal links: cool but soft at night",
+  "format" : 1,
+  "id" : "harbor",
+  "license" : "CC0-1.0",
+  "name" : "Harbor",
+  "version" : "1.0.0"
+}

@@ -1,0 +1,241 @@
+#!/usr/bin/env python3
+"""Checks every item in the notebauer Library and writes catalog.json.
+
+    python3 scripts/library.py check            check everything (what the robot runs on submissions)
+    python3 scripts/library.py check --changed  also list files a submission touches outside themes/ and decks/
+    python3 scripts/library.py build            check, then write catalog.json
+
+The theme rules are the same ones notebauer itself applies before installing
+(Sources/Core/ThemeFile.swift in the app), so a theme that passes here installs there.
+Uses only the Python standard library.
+"""
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+FORMAT = 1
+THEME_EXT = ".notebauer-theme"
+LICENSES = ["CC0-1.0", "CC-BY-4.0", "CC-BY-SA-4.0", "MIT"]
+MAX_THEME_BYTES = 16_384
+ID_RE = re.compile(r"^[a-z][a-z0-9-]{1,39}$")
+HEX_RE = re.compile(r"^#[0-9A-Fa-f]{6}$")
+VERSION_RE = re.compile(r"^\d+\.\d+(\.\d+)?$")
+REQUIRED_COLORS = ["background", "gradientEnd", "text", "accent", "onAccent"]
+OPTIONAL_COLORS = ["sidebar", "heading", "symbols", "selection"]
+THEME_KEYS = {"format", "id", "name", "author", "description", "version", "license", "appearance", "colors"}
+BUILT_IN = ["pencil", "paper", "fog", "midnight", "slate", "harbor"]
+# Built-in themes, retired names notebauer maps to them, and words it uses itself.
+RESERVED = set(BUILT_IN) | {
+    "inkwell", "system", "light", "dark", "porcelain", "dawn", "sage", "charcoal", "corinth", "cossack", "aizome",
+    "terracotta", "lapis", "madder", "ink-gold", "graphite", "deep-teal", "umber-sky", "notebauer",
+}
+ADDON_STATUSES = {"available", "in-development"}
+# What a submission may add or change. Everything else is for the maintainer.
+OPEN_PATHS = (re.compile(r"^themes/[^/]+\.notebauer-theme$"), re.compile(r"^decks/[a-z][a-z0-9-]{1,39}/"))
+
+
+def luminance(value):
+    def channel(byte):
+        v = byte / 255
+        return v / 12.92 if v <= 0.03928 else ((v + 0.055) / 1.055) ** 2.4
+    return 0.2126 * channel((value >> 16) & 0xFF) + 0.7152 * channel((value >> 8) & 0xFF) + 0.0722 * channel(value & 0xFF)
+
+
+def contrast(a, b):
+    la, lb = luminance(a), luminance(b)
+    return (max(la, lb) + 0.05) / (min(la, lb) + 0.05)
+
+
+def hexvalue(text):
+    return int(text[1:], 16) if isinstance(text, str) and HEX_RE.match(text) else None
+
+
+def theme_problems(theme, reserved=RESERVED):
+    """Everything wrong with a theme, in plain words (mirrors ThemeFile.problems in the app)."""
+    found = []
+    if not isinstance(theme, dict):
+        return ["The file must be a JSON object."]
+    unknown = set(theme) - THEME_KEYS
+    if unknown:
+        found.append(f"Unknown fields: {', '.join(sorted(unknown))}.")
+    for key in THEME_KEYS - {"colors", "format"}:
+        if not isinstance(theme.get(key), str):
+            found.append(f'"{key}" is missing or isn\'t text.')
+    if found:
+        return found
+    if theme.get("format") != FORMAT:
+        found.append(f"Format {theme.get('format')} isn't supported (use {FORMAT}).")
+    tid = theme["id"]
+    if not ID_RE.match(tid):
+        found.append(f'The id "{tid}" must be 2–40 lowercase letters, digits or dashes, starting with a letter.')
+    elif tid in reserved:
+        found.append(f'The id "{tid}" belongs to a built-in theme; choose another.')
+    name = theme["name"].strip()
+    if not name or len(name) > 40:
+        found.append("The name must be 1–40 characters.")
+    if not theme["author"].strip() or len(theme["author"]) > 60:
+        found.append("The author must be 1–60 characters.")
+    if len(theme["description"]) > 200:
+        found.append("The description must be at most 200 characters.")
+    if not VERSION_RE.match(theme["version"]):
+        found.append("The version must look like 1.0 or 1.0.0.")
+    if theme["license"] not in LICENSES:
+        found.append(f"The licence must be one of {', '.join(LICENSES)}.")
+    appearance = theme["appearance"]
+    if appearance not in ("light", "dark"):
+        found.append('Appearance must be "light" or "dark".')
+
+    colors = theme.get("colors")
+    if not isinstance(colors, dict):
+        return found + ['"colors" is missing.']
+    unknown = set(colors) - set(REQUIRED_COLORS) - set(OPTIONAL_COLORS)
+    if unknown:
+        found.append(f"Unknown colours: {', '.join(sorted(unknown))}.")
+    for key in REQUIRED_COLORS:
+        if key not in colors:
+            found.append(f'The colour "{key}" is missing.')
+    for key, value in colors.items():
+        if key in REQUIRED_COLORS + OPTIONAL_COLORS and hexvalue(value) is None:
+            found.append(f'{key} "{value}" must be a colour like #2F80ED.')
+    values = {key: hexvalue(colors.get(key)) for key in REQUIRED_COLORS + OPTIONAL_COLORS}
+    if any(values[key] is None for key in ["background", "text", "accent", "onAccent"]):
+        return found
+    bg, text, accent, on_accent = values["background"], values["text"], values["accent"], values["onAccent"]
+    if contrast(text, bg) < 4.5:
+        found.append(f"Text is too faint on the background (contrast {contrast(text, bg):.1f}, needs 4.5).")
+    if contrast(accent, bg) < 3:
+        found.append(f"The accent is too faint on the background (contrast {contrast(accent, bg):.1f}, needs 3).")
+    if contrast(on_accent, accent) < 3:
+        found.append(f"onAccent is too faint on the accent (contrast {contrast(on_accent, accent):.1f}, needs 3).")
+    if values["heading"] is not None and contrast(values["heading"], bg) < 4.5:
+        found.append("Headings are too faint on the background (needs contrast 4.5).")
+    light = luminance(bg)
+    if appearance == "light" and (bg == 0xFFFFFF or light < 0.4):
+        found.append("A light theme's background must be light, and not pure white.")
+    if appearance == "dark" and light > 0.2:
+        found.append("A dark theme's background must be dark.")
+    return found
+
+
+def load_json(path, problems):
+    try:
+        if path.stat().st_size > MAX_THEME_BYTES:
+            problems.append(f"{rel(path)}: the file is too large.")
+            return None
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as error:
+        problems.append(f"{rel(path)}: not valid JSON ({error}).")
+        return None
+
+
+def rel(path):
+    return path.relative_to(ROOT).as_posix()
+
+
+def collect():
+    """Reads and checks every item. Returns (catalog, problems)."""
+    problems = []
+    themes, seen = [], {}
+    for folder, built_in in ((ROOT / "themes" / "built-in", True), (ROOT / "themes", False)):
+        for path in sorted(folder.glob("*")):
+            if path.is_dir():
+                if not (folder.name == "themes" and path.name == "built-in"):
+                    problems.append(f"{rel(path)}: themes go directly in themes/, as one file each.")
+                continue
+            if path.name.startswith(".") or path.name == "README.md":
+                continue
+            if path.suffix != THEME_EXT:
+                problems.append(f"{rel(path)}: only {THEME_EXT} files belong in themes/.")
+                continue
+            theme = load_json(path, problems)
+            if theme is None:
+                continue
+            found = theme_problems(theme, reserved=RESERVED - set(BUILT_IN) if built_in else RESERVED)
+            if built_in and theme.get("id") not in BUILT_IN:
+                found.append("Only notebauer's own themes belong in themes/built-in/.")
+            if isinstance(theme, dict) and theme.get("id") and path.stem != theme.get("id"):
+                found.append(f'The file must be named "{theme.get("id")}{THEME_EXT}" to match its id.')
+            if isinstance(theme, dict) and theme.get("id") in seen:
+                found.append(f'The id "{theme["id"]}" is already used by {seen[theme["id"]]}.')
+            problems += [f"{rel(path)}: {p}" for p in found]
+            if not found:
+                seen[theme["id"]] = rel(path)
+                themes.append({"theme": theme, "file": rel(path), "builtIn": built_in})
+    # Built-in themes first in notebauer's order, then everyone's, by name.
+    themes.sort(key=lambda e: (not e["builtIn"], BUILT_IN.index(e["theme"]["id"]) if e["builtIn"] else 0,
+                               e["theme"]["name"].lower()))
+
+    addons = []
+    for path in sorted((ROOT / "addons").glob("*.json")):
+        addon = load_json(path, problems)
+        if not isinstance(addon, dict):
+            continue
+        found = []
+        for key in ("id", "name", "summary", "status"):
+            if not isinstance(addon.get(key), str) or not addon[key].strip():
+                found.append(f'"{key}" is missing.')
+        if addon.get("status") not in ADDON_STATUSES:
+            found.append(f"status must be one of {', '.join(sorted(ADDON_STATUSES))}.")
+        if isinstance(addon.get("id"), str) and path.stem != addon["id"]:
+            found.append("The file name must match the id.")
+        problems += [f"{rel(path)}: {p}" for p in found]
+        if not found:
+            addons.append({k: addon.get(k) for k in ("id", "name", "summary", "details", "status", "minimumVersion")})
+
+    decks = []
+    for folder in sorted(p for p in (ROOT / "decks").glob("*") if p.is_dir()):
+        # The deck format arrives with the Study add-on; until then decks can't be accepted.
+        problems.append(f"{rel(folder)}: shared decks open once the Study add-on is released.")
+
+    catalog = {"format": FORMAT, "themes": themes, "addons": addons, "decks": decks}
+    return catalog, problems
+
+
+def changed_outside_open_paths():
+    """Files a submission changes that only the maintainer should change."""
+    try:
+        base = subprocess.run(["git", "merge-base", "HEAD", "origin/main"], cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
+        names = subprocess.run(["git", "diff", "--name-only", base, "HEAD"], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split()
+    except (OSError, subprocess.CalledProcessError):
+        return []
+    return [n for n in names if not any(p.match(n) for p in OPEN_PATHS)]
+
+
+def main():
+    command = sys.argv[1] if len(sys.argv) > 1 else "check"
+    catalog, problems = collect()
+    if "--changed" in sys.argv:
+        outside = changed_outside_open_paths()
+        if outside:
+            print("⚠ This submission changes files outside themes/ and decks/. Only the maintainer should merge it after a careful look:")
+            for name in outside:
+                print("   ", name)
+            if "--strict" in sys.argv:
+                problems.append("Submissions may only add or change files in themes/ or decks/.")
+    if problems:
+        print("✗ The Library check found problems:\n")
+        for problem in problems:
+            print("  •", problem)
+        sys.exit(1)
+    print(f"✓ {len(catalog['themes'])} themes, {len(catalog['addons'])} add-ons, {len(catalog['decks'])} decks pass the checks.")
+    if command == "build":
+        old = None
+        target = ROOT / "catalog.json"
+        if target.exists():
+            old = json.loads(target.read_text(encoding="utf-8"))
+        if old and {k: v for k, v in old.items() if k != "updated"} == catalog:
+            catalog["updated"] = old.get("updated")
+        else:
+            import datetime
+            catalog["updated"] = datetime.date.today().isoformat()
+        ordered = {"format": catalog["format"], "updated": catalog["updated"], "themes": catalog["themes"],
+                   "addons": catalog["addons"], "decks": catalog["decks"]}
+        target.write_text(json.dumps(ordered, indent=2, ensure_ascii=False, sort_keys=False) + "\n", encoding="utf-8")
+        print("Wrote catalog.json")
+
+
+if __name__ == "__main__":
+    main()

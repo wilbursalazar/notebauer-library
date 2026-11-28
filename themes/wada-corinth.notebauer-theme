@@ -1,0 +1,17 @@
+{
+  "appearance" : "light",
+  "author" : "notebauer",
+  "colors" : {
+    "accent" : "#837E31",
+    "background" : "#F6F2E6",
+    "gradientEnd" : "#F7E0DE",
+    "onAccent" : "#F6F2E6",
+    "text" : "#302F1A"
+  },
+  "description" : "Cream paper warming into rose, with olive links (after a Sanzo Wada colour pairing)",
+  "format" : 1,
+  "id" : "wada-corinth",
+  "license" : "CC0-1.0",
+  "name" : "Corinth",
+  "version" : "1.0.0"
+}

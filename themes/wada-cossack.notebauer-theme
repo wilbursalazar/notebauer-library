@@ -1,0 +1,17 @@
+{
+  "appearance" : "light",
+  "author" : "notebauer",
+  "colors" : {
+    "accent" : "#437742",
+    "background" : "#F6F2E6",
+    "gradientEnd" : "#D8DDE3",
+    "onAccent" : "#F6F2E6",
+    "text" : "#1D2D1F"
+  },
+  "description" : "Cream paper cooling into blue-grey, with forest-green links (after a Sanzo Wada colour pairing)",
+  "format" : 1,
+  "id" : "wada-cossack",
+  "license" : "CC0-1.0",
+  "name" : "Cossack",
+  "version" : "1.0.0"
+}
