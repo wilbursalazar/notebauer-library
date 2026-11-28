@@ -1,0 +1,8 @@
+{
+  "id": "card-scanner",
+  "name": "Card Scanner",
+  "summary": "Photograph printed cards you've written on with your iPhone; your handwriting comes back into the matching card.",
+  "details": "Printed cards get a faint 7 mm code so each photo finds its card exactly; older cards are matched by their number and title. Several cards per photo are found and straightened. Handwriting is read on your Mac, never uploaded, and you check every card before saving: append it, branch it into a new numbered card, or update the card. Photos are kept in Attachments. Switch it on in Settings ▸ Add-ons.",
+  "status": "available",
+  "minimumVersion": null
+}
