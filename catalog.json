@@ -226,16 +226,16 @@
       "name": "Debate",
       "summary": "Build an argument map: a resolution, AFF and DEF points, and the objections, evidence and replies under each.",
       "details": "Every point is an ordinary card in your vault, numbered by where it sits (AFF-01, AFF-01-OB-02) and linked with plain wiki links, so the map also reads in notebauer for Mac and in Obsidian. Pick a resolution to see both sides in two columns, focus on one branch, and add a connected card in one step. Switch it on in Settings ▸ Add-ons.",
-      "status": "in-development",
-      "minimumVersion": null
+      "status": "available",
+      "minimumVersion": "1.0.2"
     },
     {
-      "id": "study",
+      "id": "flashcards",
       "name": "Flashcards",
-      "summary": "Flashcards with spaced repetition, stronger than Anki: decks, two-sided cards, cloze, reverse and typed answers, linked to your slip box.",
-      "details": "Decks are folders, and any card can join one. Front and back are literal: cards print double-sided on 3×5, and today's reviews print as a Leitner box set. Scheduling uses FSRS. Includes review stats and shared decks from the Library.",
-      "status": "in-development",
-      "minimumVersion": null
+      "summary": "Spaced repetition like Anki on your own cards: decks, front and back, reversed, typed answers and cloze, scheduled with FSRS.",
+      "details": "Any card becomes a flashcard when it has a back (a %% back %% line) or hidden words like {{c1::325}}. Its folder is its deck. Study with the space bar and 1 to 4; reviews are scheduled with FSRS for 90% recall. Stats show your streak, recall and the week ahead, and Print puts each question and its answer on facing pages for double-sided index cards. Switch it on in Settings ▸ Add-ons.",
+      "status": "available",
+      "minimumVersion": "1.0.2"
     }
   ],
   "decks": []

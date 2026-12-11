@@ -1,0 +1,8 @@
+{
+  "id": "flashcards",
+  "name": "Flashcards",
+  "summary": "Spaced repetition like Anki on your own cards: decks, front and back, reversed, typed answers and cloze, scheduled with FSRS.",
+  "details": "Any card becomes a flashcard when it has a back (a %% back %% line) or hidden words like {{c1::325}}. Its folder is its deck. Study with the space bar and 1 to 4; reviews are scheduled with FSRS for 90% recall. Stats show your streak, recall and the week ahead, and Print puts each question and its answer on facing pages for double-sided index cards. Switch it on in Settings ▸ Add-ons.",
+  "status": "available",
+  "minimumVersion": "1.0.2"
+}
