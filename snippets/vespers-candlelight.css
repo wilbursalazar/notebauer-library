@@ -1,11 +1,9 @@
-/* Vespers Candlelight: a CSS snippet for the Vespers theme.
+/* Vespers Candlelight: a CSS snippet that comes with the Vespers theme.
  *
- * What a snippet does: it adds your own CSS on top of a theme. Put this file in your vault's
- * .notebauer/snippets folder, then switch it on in Settings ▸ Themes ▸ CSS snippets. It changes
- * the look at once, and switching it off puts everything back. Nothing in your notes changes.
+ * It is on while Vespers is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="vespers"], so with any other theme it does nothing.
  *
- * Every rule below starts with :root[data-appearance="vespers"], so it only applies while
- * Vespers is the theme; with any other theme the snippet does nothing.
+ * Candle glow behind the page, headings set like a breviary, quotes as rubrics, highlights in gold leaf.
  */
 
 /* Candle glow behind the writing area. */

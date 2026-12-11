@@ -1,11 +1,9 @@
-/* Tokyo Night Neon: a CSS snippet for the Tokyo Night theme.
+/* Tokyo Night Neon: a CSS snippet that comes with the Tokyo Night theme.
  *
- * Put this file in your vault's .notebauer/snippets folder, then switch it on in
- * Settings ▸ Themes ▸ CSS snippets. Switching it off puts everything back; your notes don't change.
- * Every rule starts with :root[data-appearance="tokyo-night"], so with any other theme it does nothing.
+ * It is on while Tokyo Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="tokyo-night"], so with any other theme it does nothing.
  *
- * It brings in the rest of the Tokyo Night palette: signs in violet and cyan, code in green,
- * highlights in neon orange.
+ * The rest of the Tokyo Night palette: glowing violet and cyan headings, green code, neon-orange highlights, cyan tags.
  */
 
 /* Headings glow like a sign across the street. */

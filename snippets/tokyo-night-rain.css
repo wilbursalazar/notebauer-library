@@ -1,11 +1,9 @@
-/* Tokyo Night Rain: a CSS snippet for the Tokyo Night theme.
+/* Tokyo Night Rain: a CSS snippet that comes with the Tokyo Night theme.
  *
- * Put this file in your vault's .notebauer/snippets folder, then switch it on in
- * Settings ▸ Themes ▸ CSS snippets. Switching it off puts everything back; your notes don't change.
- * Every rule starts with :root[data-appearance="tokyo-night"], so with any other theme it does nothing.
+ * It is on while Tokyo Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="tokyo-night"], so with any other theme it does nothing.
  *
- * A quieter companion to Tokyo Night Neon: city light reflected on a wet street behind the page,
- * and a blue edge on the card you're working on. The two snippets can be on together.
+ * City light reflected behind the page, quotes like rain on glass, and a blue edge on the chosen card.
  */
 
 /* Reflected city light at the bottom of the writing area. */

@@ -19,13 +19,19 @@ ROOT = Path(__file__).resolve().parent.parent
 FORMAT = 1
 THEME_EXT = ".notebauer-theme"
 LICENSES = ["CC0-1.0", "CC-BY-4.0", "CC-BY-SA-4.0", "MIT"]
-MAX_THEME_BYTES = 16_384
+MAX_THEME_BYTES = 16_384  # without snippets; with them, up to 320 KB
+MAX_THEME_WITH_SNIPPETS = 320 * 1024
 ID_RE = re.compile(r"^[a-z][a-z0-9-]{1,39}$")
 HEX_RE = re.compile(r"^#[0-9A-Fa-f]{6}$")
 VERSION_RE = re.compile(r"^\d+\.\d+(\.\d+)?$")
 REQUIRED_COLORS = ["background", "gradientEnd", "text", "accent", "onAccent"]
 OPTIONAL_COLORS = ["sidebar", "heading", "symbols", "selection"]
 THEME_KEYS = {"format", "id", "name", "author", "description", "version", "license", "appearance", "colors"}
+# Optional: CSS snippets that travel with the theme and apply only while it is chosen.
+OPTIONAL_THEME_KEYS = {"snippets"}
+MAX_THEME_SNIPPETS = 6
+MAX_SNIPPET_BYTES = 48 * 1024
+WEB_LOAD = re.compile(r"@import|url\(\s*['\"]?\s*(https?:|//)", re.I)
 BUILT_IN = ["pencil", "rome", "fog", "cairo", "oxford", "midnight", "slate", "harbor", "vespers",
             "rome-night", "cairo-night", "oxford-night", "tokyo-night"]
 # Built-in themes, retired names notebauer maps to them, and words it uses itself.
@@ -59,7 +65,7 @@ def theme_problems(theme, reserved=RESERVED):
     found = []
     if not isinstance(theme, dict):
         return ["The file must be a JSON object."]
-    unknown = set(theme) - THEME_KEYS
+    unknown = set(theme) - THEME_KEYS - OPTIONAL_THEME_KEYS
     if unknown:
         found.append(f"Unknown fields: {', '.join(sorted(unknown))}.")
     for key in THEME_KEYS - {"colors", "format"}:
@@ -88,6 +94,32 @@ def theme_problems(theme, reserved=RESERVED):
     appearance = theme["appearance"]
     if appearance not in ("light", "dark"):
         found.append('Appearance must be "light" or "dark".')
+
+    snippets = theme.get("snippets", [])
+    if not isinstance(snippets, list):
+        found.append('"snippets" must be a list.')
+        snippets = []
+    if len(snippets) > MAX_THEME_SNIPPETS:
+        found.append(f"A theme can carry at most {MAX_THEME_SNIPPETS} snippets.")
+    seen = set()
+    for index, snippet in enumerate(snippets, 1):
+        if not isinstance(snippet, dict) or not isinstance(snippet.get("name"), str) or not isinstance(snippet.get("css"), str):
+            found.append(f'Snippet {index} needs a "name" and "css".')
+            continue
+        if set(snippet) - {"name", "css", "description"}:
+            found.append(f'Snippet "{snippet["name"]}" has unknown fields.')
+        name = snippet["name"].strip()
+        if not name or len(name) > 40:
+            found.append("Each snippet needs a name of 1–40 characters.")
+        elif name.lower() in seen:
+            found.append(f'Two snippets are called "{name}".')
+        seen.add(name.lower())
+        if len(snippet["css"].encode()) > MAX_SNIPPET_BYTES:
+            found.append(f'The snippet "{name}" is larger than 48 KB.')
+        if WEB_LOAD.search(snippet["css"]):
+            found.append(f'The snippet "{name}" loads something from the web; snippets must be self-contained.')
+        if len(snippet.get("description", "")) > 200:
+            found.append(f'The description of "{name}" must be at most 200 characters.')
 
     colors = theme.get("colors")
     if not isinstance(colors, dict):
@@ -123,10 +155,12 @@ def theme_problems(theme, reserved=RESERVED):
 
 def load_json(path, problems):
     try:
-        if path.stat().st_size > MAX_THEME_BYTES:
+        size = path.stat().st_size
+        text = path.read_text(encoding="utf-8") if size <= MAX_THEME_WITH_SNIPPETS else ""
+        if size > MAX_THEME_BYTES and (size > MAX_THEME_WITH_SNIPPETS or '"snippets"' not in text):
             problems.append(f"{rel(path)}: the file is too large.")
             return None
-        return json.loads(path.read_text(encoding="utf-8"))
+        return json.loads(text)
     except (OSError, ValueError) as error:
         problems.append(f"{rel(path)}: not valid JSON ({error}).")
         return None
