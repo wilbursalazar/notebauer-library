@@ -1,0 +1,47 @@
+/* Tokyo Night Neon: a CSS snippet for the Tokyo Night theme.
+ *
+ * Put this file in your vault's .notebauer/snippets folder, then switch it on in
+ * Settings ▸ Themes ▸ CSS snippets. Switching it off puts everything back; your notes don't change.
+ * Every rule starts with :root[data-appearance="tokyo-night"], so with any other theme it does nothing.
+ *
+ * It brings in the rest of the Tokyo Night palette: signs in violet and cyan, code in green,
+ * highlights in neon orange.
+ */
+
+/* Headings glow like a sign across the street. */
+:root[data-appearance="tokyo-night"] :is(#live-editor, .side-card-body) .nb-heading-1 {
+  text-shadow: 0 0 14px rgb(187 154 247 / .45);
+}
+:root[data-appearance="tokyo-night"] :is(#live-editor, .side-card-body) .nb-heading-2 { color: #7DCFFF; }
+:root[data-appearance="tokyo-night"] :is(#live-editor, .side-card-body) .nb-heading-3 { color: #7AA2F7; }
+
+/* Bold in warm white, italics in soft magenta. */
+:root[data-appearance="tokyo-night"] :is(#live-editor, .side-card-body) .nb-bold { color: #E0E6FF; }
+:root[data-appearance="tokyo-night"] :is(#live-editor, .side-card-body) .nb-italic { color: #C8A8F0; }
+
+/* Code like a terminal: green on a darker panel. */
+:root[data-appearance="tokyo-night"] :is(#live-editor, .side-card-body) .nb-code {
+  color: #9ECE6A;
+  background: #16161E;
+  border-radius: 4px;
+  padding: 0 3px;
+}
+
+/* Highlights in neon orange; tags as cyan pills; links underlined in blue light. */
+:root[data-appearance="tokyo-night"] :is(#live-editor, .side-card-body) .nb-highlight {
+  background: rgb(255 158 100 / .22);
+  color: #FFC9A6;
+  border-radius: 3px;
+}
+:root[data-appearance="tokyo-night"] .nb-tag {
+  color: #7DCFFF;
+  background: rgb(125 207 255 / .10);
+  border-radius: 999px;
+}
+:root[data-appearance="tokyo-night"] :is(#live-editor, .side-card-body) .nb-link {
+  text-decoration-color: rgb(122 162 247 / .6);
+  text-underline-offset: 3px;
+}
+
+/* Markdown symbols fade back like the comments in the original theme. */
+:root[data-appearance="tokyo-night"] :is(#live-editor, .side-card-body) .nb-markdown-symbol { color: #414868; }

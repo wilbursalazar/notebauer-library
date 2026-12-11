@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "themes": [
     {
       "theme": {
@@ -28,24 +28,24 @@
         "appearance": "light",
         "author": "notebauer",
         "colors": {
-          "accent": "#3E5C82",
-          "background": "#F4F0E8",
-          "gradientEnd": "#EFEADF",
-          "heading": "#2A2621",
-          "onAccent": "#F7F4EE",
-          "selection": "#D9E1EC",
-          "sidebar": "#EAE4D8",
-          "symbols": "#9A9184",
-          "text": "#2F2B26"
+          "accent": "#9C3B28",
+          "background": "#F3EEE4",
+          "gradientEnd": "#ECE2D0",
+          "heading": "#3B2A20",
+          "onAccent": "#FBF6EE",
+          "selection": "#EED6CB",
+          "sidebar": "#E9E0CF",
+          "symbols": "#A3907A",
+          "text": "#2E2823"
         },
-        "description": "Warm off-white paper with ink-blue links",
+        "description": "Travertine and warm marble, Pompeian-red links, ink the colour of old bronze",
         "format": 1,
-        "id": "paper",
+        "id": "rome",
         "license": "CC0-1.0",
-        "name": "Paper",
+        "name": "Rome",
         "version": "1.0.0"
       },
-      "file": "themes/built-in/paper.notebauer-theme",
+      "file": "themes/built-in/rome.notebauer-theme",
       "builtIn": true
     },
     {
@@ -71,6 +71,56 @@
         "version": "1.0.0"
       },
       "file": "themes/built-in/fog.notebauer-theme",
+      "builtIn": true
+    },
+    {
+      "theme": {
+        "appearance": "light",
+        "author": "notebauer",
+        "colors": {
+          "accent": "#1F4E8C",
+          "background": "#F3EBD6",
+          "gradientEnd": "#EADCBA",
+          "heading": "#4A3511",
+          "onAccent": "#F7F1E1",
+          "selection": "#D3DDEC",
+          "sidebar": "#E8DCBE",
+          "symbols": "#A2916A",
+          "text": "#2A2517"
+        },
+        "description": "Papyrus and desert sand, lapis-blue links, headings in dark ochre",
+        "format": 1,
+        "id": "cairo",
+        "license": "CC0-1.0",
+        "name": "Cairo",
+        "version": "1.0.0"
+      },
+      "file": "themes/built-in/cairo.notebauer-theme",
+      "builtIn": true
+    },
+    {
+      "theme": {
+        "appearance": "light",
+        "author": "notebauer",
+        "colors": {
+          "accent": "#1B3A6B",
+          "background": "#F1F0EB",
+          "gradientEnd": "#E6E5DE",
+          "heading": "#0F1F3D",
+          "onAccent": "#F3F4F7",
+          "selection": "#D4DCEA",
+          "sidebar": "#E5E3DB",
+          "symbols": "#8B8E97",
+          "text": "#1E2330"
+        },
+        "description": "Cool college stone, Oxford-blue ink and links, a faint parchment warmth",
+        "format": 1,
+        "id": "oxford",
+        "license": "CC0-1.0",
+        "name": "Oxford",
+        "version": "1.0.0"
+      },
+      "file": "themes/built-in/oxford.notebauer-theme",
       "builtIn": true
     },
     {
@@ -167,6 +217,106 @@
         "version": "1.0.0"
       },
       "file": "themes/built-in/vespers.notebauer-theme",
+      "builtIn": true
+    },
+    {
+      "theme": {
+        "appearance": "dark",
+        "author": "notebauer",
+        "colors": {
+          "accent": "#E08A68",
+          "background": "#1B1614",
+          "gradientEnd": "#2A1A1B",
+          "heading": "#F1D2B6",
+          "onAccent": "#1B1614",
+          "selection": "#4A2D27",
+          "sidebar": "#14100F",
+          "symbols": "#8F7D6D",
+          "text": "#EBDFCE"
+        },
+        "description": "The Forum after dark: umber stone into wine, lamplit text, terracotta links",
+        "format": 1,
+        "id": "rome-night",
+        "license": "CC0-1.0",
+        "name": "Rome Night",
+        "version": "1.0.0"
+      },
+      "file": "themes/built-in/rome-night.notebauer-theme",
+      "builtIn": true
+    },
+    {
+      "theme": {
+        "appearance": "dark",
+        "author": "notebauer",
+        "colors": {
+          "accent": "#4FB8AE",
+          "background": "#111723",
+          "gradientEnd": "#1C1C26",
+          "heading": "#E4C57C",
+          "onAccent": "#111723",
+          "selection": "#26405A",
+          "sidebar": "#0D121C",
+          "symbols": "#7E889E",
+          "text": "#ECE2C6"
+        },
+        "description": "Night over the desert: deep lapis sky, sand-coloured text, turquoise links and gold headings",
+        "format": 1,
+        "id": "cairo-night",
+        "license": "CC0-1.0",
+        "name": "Cairo Night",
+        "version": "1.0.0"
+      },
+      "file": "themes/built-in/cairo-night.notebauer-theme",
+      "builtIn": true
+    },
+    {
+      "theme": {
+        "appearance": "dark",
+        "author": "notebauer",
+        "colors": {
+          "accent": "#9DB8E8",
+          "background": "#0E1526",
+          "gradientEnd": "#16213A",
+          "heading": "#DCC9A0",
+          "onAccent": "#0E1526",
+          "selection": "#29395C",
+          "sidebar": "#0A1020",
+          "symbols": "#6E7C99",
+          "text": "#E2E5EE"
+        },
+        "description": "Oxford blue at midnight, pale stone text, sky-blue links and honey-stone headings",
+        "format": 1,
+        "id": "oxford-night",
+        "license": "CC0-1.0",
+        "name": "Oxford Night",
+        "version": "1.0.0"
+      },
+      "file": "themes/built-in/oxford-night.notebauer-theme",
+      "builtIn": true
+    },
+    {
+      "theme": {
+        "appearance": "dark",
+        "author": "notebauer",
+        "colors": {
+          "accent": "#7AA2F7",
+          "background": "#1A1B26",
+          "gradientEnd": "#1F2335",
+          "heading": "#BB9AF7",
+          "onAccent": "#1A1B26",
+          "selection": "#283457",
+          "sidebar": "#16161E",
+          "symbols": "#565F89",
+          "text": "#C0CAF5"
+        },
+        "description": "City lights after rain: deep navy, soft periwinkle text, electric-blue links and violet headings",
+        "format": 1,
+        "id": "tokyo-night",
+        "license": "CC0-1.0",
+        "name": "Tokyo Night",
+        "version": "1.0.0"
+      },
+      "file": "themes/built-in/tokyo-night.notebauer-theme",
       "builtIn": true
     },
     {

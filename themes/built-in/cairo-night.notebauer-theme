@@ -1,0 +1,21 @@
+{
+  "appearance" : "dark",
+  "author" : "notebauer",
+  "colors" : {
+    "accent" : "#4FB8AE",
+    "background" : "#111723",
+    "gradientEnd" : "#1C1C26",
+    "heading" : "#E4C57C",
+    "onAccent" : "#111723",
+    "selection" : "#26405A",
+    "sidebar" : "#0D121C",
+    "symbols" : "#7E889E",
+    "text" : "#ECE2C6"
+  },
+  "description" : "Night over the desert: deep lapis sky, sand-coloured text, turquoise links and gold headings",
+  "format" : 1,
+  "id" : "cairo-night",
+  "license" : "CC0-1.0",
+  "name" : "Cairo Night",
+  "version" : "1.0.0"
+}

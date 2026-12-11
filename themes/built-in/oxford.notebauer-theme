@@ -1,0 +1,21 @@
+{
+  "appearance" : "light",
+  "author" : "notebauer",
+  "colors" : {
+    "accent" : "#1B3A6B",
+    "background" : "#F1F0EB",
+    "gradientEnd" : "#E6E5DE",
+    "heading" : "#0F1F3D",
+    "onAccent" : "#F3F4F7",
+    "selection" : "#D4DCEA",
+    "sidebar" : "#E5E3DB",
+    "symbols" : "#8B8E97",
+    "text" : "#1E2330"
+  },
+  "description" : "Cool college stone, Oxford-blue ink and links, a faint parchment warmth",
+  "format" : 1,
+  "id" : "oxford",
+  "license" : "CC0-1.0",
+  "name" : "Oxford",
+  "version" : "1.0.0"
+}

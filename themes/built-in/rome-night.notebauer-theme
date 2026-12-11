@@ -1,0 +1,21 @@
+{
+  "appearance" : "dark",
+  "author" : "notebauer",
+  "colors" : {
+    "accent" : "#E08A68",
+    "background" : "#1B1614",
+    "gradientEnd" : "#2A1A1B",
+    "heading" : "#F1D2B6",
+    "onAccent" : "#1B1614",
+    "selection" : "#4A2D27",
+    "sidebar" : "#14100F",
+    "symbols" : "#8F7D6D",
+    "text" : "#EBDFCE"
+  },
+  "description" : "The Forum after dark: umber stone into wine, lamplit text, terracotta links",
+  "format" : 1,
+  "id" : "rome-night",
+  "license" : "CC0-1.0",
+  "name" : "Rome Night",
+  "version" : "1.0.0"
+}

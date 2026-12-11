@@ -1,0 +1,21 @@
+{
+  "appearance" : "dark",
+  "author" : "notebauer",
+  "colors" : {
+    "accent" : "#7AA2F7",
+    "background" : "#1A1B26",
+    "gradientEnd" : "#1F2335",
+    "heading" : "#BB9AF7",
+    "onAccent" : "#1A1B26",
+    "selection" : "#283457",
+    "sidebar" : "#16161E",
+    "symbols" : "#565F89",
+    "text" : "#C0CAF5"
+  },
+  "description" : "City lights after rain: deep navy, soft periwinkle text, electric-blue links and violet headings",
+  "format" : 1,
+  "id" : "tokyo-night",
+  "license" : "CC0-1.0",
+  "name" : "Tokyo Night",
+  "version" : "1.0.0"
+}

@@ -1,0 +1,21 @@
+{
+  "appearance" : "dark",
+  "author" : "notebauer",
+  "colors" : {
+    "accent" : "#9DB8E8",
+    "background" : "#0E1526",
+    "gradientEnd" : "#16213A",
+    "heading" : "#DCC9A0",
+    "onAccent" : "#0E1526",
+    "selection" : "#29395C",
+    "sidebar" : "#0A1020",
+    "symbols" : "#6E7C99",
+    "text" : "#E2E5EE"
+  },
+  "description" : "Oxford blue at midnight, pale stone text, sky-blue links and honey-stone headings",
+  "format" : 1,
+  "id" : "oxford-night",
+  "license" : "CC0-1.0",
+  "name" : "Oxford Night",
+  "version" : "1.0.0"
+}
