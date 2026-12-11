@@ -187,8 +187,8 @@ def collect():
 
     decks = []
     for folder in sorted(p for p in (ROOT / "decks").glob("*") if p.is_dir()):
-        # The deck format arrives with the Study add-on; until then decks can't be accepted.
-        problems.append(f"{rel(folder)}: shared decks open once the Study add-on is released.")
+        # The deck format arrives with the Flashcards add-on; until then decks can't be accepted.
+        problems.append(f"{rel(folder)}: shared decks open once the Flashcards add-on is released.")
 
     catalog = {"format": FORMAT, "themes": themes, "addons": addons, "decks": decks}
     return catalog, problems

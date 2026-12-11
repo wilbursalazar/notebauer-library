@@ -1,7 +1,7 @@
 {
   "id": "study",
-  "name": "Study",
-  "summary": "Spaced repetition, stronger than Anki: decks, two-sided cards, cloze, reverse and typed answers, linked to your slip box.",
+  "name": "Flashcards",
+  "summary": "Flashcards with spaced repetition, stronger than Anki: decks, two-sided cards, cloze, reverse and typed answers, linked to your slip box.",
   "details": "Decks are folders, and any card can join one. Front and back are literal: cards print double-sided on 3×5, and today's reviews print as a Leitner box set. Scheduling uses FSRS. Includes review stats and shared decks from the Library.",
   "status": "in-development",
   "minimumVersion": null

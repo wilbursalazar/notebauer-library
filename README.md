@@ -13,7 +13,7 @@ Everything here is free. Anyone can contribute, and every item and every change 
 | `themes/` | Colour themes, one `.notebauer-theme` file each | Anyone |
 | `themes/built-in/` | The themes that come with notebauer | notebauer |
 | `addons/` | Official add-ons: features inside notebauer, off until you switch them on | notebauer |
-| `decks/` | Shared study decks (arriving with the Study add-on) | Anyone |
+| `decks/` | Shared study decks (arriving with the Flashcards add-on) | Anyone |
 | `catalog.json` | The list notebauer and the website read; rebuilt automatically | The robot |
 
 Library items are content, never code: a theme is colours and words. notebauer checks each file
