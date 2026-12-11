@@ -26,7 +26,7 @@ VERSION_RE = re.compile(r"^\d+\.\d+(\.\d+)?$")
 REQUIRED_COLORS = ["background", "gradientEnd", "text", "accent", "onAccent"]
 OPTIONAL_COLORS = ["sidebar", "heading", "symbols", "selection"]
 THEME_KEYS = {"format", "id", "name", "author", "description", "version", "license", "appearance", "colors"}
-BUILT_IN = ["pencil", "paper", "fog", "midnight", "slate", "harbor"]
+BUILT_IN = ["pencil", "paper", "fog", "midnight", "slate", "harbor", "vespers"]
 # Built-in themes, retired names notebauer maps to them, and words it uses itself.
 RESERVED = set(BUILT_IN) | {
     "inkwell", "system", "light", "dark", "porcelain", "dawn", "sage", "charcoal", "corinth", "cossack", "aizome",
