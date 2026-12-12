@@ -3,64 +3,39 @@
  * It is on while Vellum is the theme; switch it off in Settings ▸ Themes. Every rule starts with
  * :root[data-appearance="vellum"], so with any other theme it does nothing.
  *
- * The page as an illuminated leaf: a lapis border patterned in gold, a jewelled medallion before the title, headings in ultramarine, the text in a clear book face.
+ * The page set like a fine manuscript: a book face with generous leading, ruled margins, a title in ultramarine over a hairline of gold, headings marked with red and blue paraphs.
  */
 
-/* A clean leaf of vellum, faintly darker at the edges. */
+/* Warm vellum, a shade deeper at the edges. */
 :root[data-appearance="vellum"] #writing-pane {
-  background-image: radial-gradient(ellipse 130% 100% at 50% 45%, transparent 60%, rgb(140 100 40 / .10) 100%);
+  background-image: radial-gradient(ellipse 140% 110% at 50% 40%, transparent 65%, rgb(150 115 60 / .08) 100%);
 }
 
-/* The page framed by a lapis band patterned with gold, inside a fine gold rule. */
+/* The scribe's ruling: fine double lines down each margin, in faded red ink. */
 :root[data-appearance="vellum"] #live-editor .cm-editor {
-  border: 9px solid #1F3F8F;
-  border-image: repeating-linear-gradient(45deg, #1F3F8F 0 7px, #C9A13B 7px 9px, #2B4FA6 9px 16px, #C9A13B 16px 18px) 9;
-  outline: 1px solid #C9A13B;
-  outline-offset: -13px;
+  background-image:
+    linear-gradient(90deg, transparent 22px, rgb(162 58 38 / .16) 22px 23px, transparent 23px 26px, rgb(162 58 38 / .16) 26px 27px, transparent 27px),
+    linear-gradient(270deg, transparent 22px, rgb(162 58 38 / .16) 22px 23px, transparent 23px 26px, rgb(162 58 38 / .16) 26px 27px, transparent 27px);
 }
 
-/* The text in a clear book face, comfortably spaced. */
+/* The text in a book face, with the leading of a well-spaced page. */
 :root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .cm-content {
   font-family: "Iowan Old Style", "Palatino", "Book Antiqua", Georgia, serif;
-  line-height: 1.6;
+  line-height: 1.68;
 }
+:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-heading { font-family: "Iowan Old Style", "Palatino", "Book Antiqua", Georgia, serif; font-weight: 600; }
 
-/* Headings in ultramarine, in the same book face. */
-:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-heading {
-  font-family: "Iowan Old Style", "Palatino", "Book Antiqua", Georgia, serif;
-  color: #17337A;
-}
+/* The title in ultramarine, lightly spaced, over a hairline of gold that fades at both ends. */
 :root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-heading-1 {
-  letter-spacing: .02em;
-  padding-bottom: 4px;
-  border-bottom: 2px solid transparent;
-  border-image: linear-gradient(90deg, #C9A13B, #1F3F8F 50%, transparent) 1;
+  color: #233E7A;
+  letter-spacing: .03em;
+  padding-bottom: .25em;
+  border-bottom: 1px solid transparent;
+  border-image: linear-gradient(90deg, rgb(184 145 62 / .9), rgb(184 145 62 / .25) 70%, transparent) 1;
 }
 
-/* Before the top heading, a jewelled medallion: a gold fleuron on lapis sown with gold stars, ruled in gold. */
-:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-heading-1::before {
-  content: "❦";
-  display: inline-block;
-  vertical-align: .08em;
-  width: 1.35em;
-  height: 1.35em;
-  margin-right: .35em;
-  line-height: 1.35em;
-  text-align: center;
-  font-size: .9em;
-  color: #F2D27A;
-  background:
-    radial-gradient(circle, rgb(242 210 122 / .6) 0 1px, transparent 1.5px) 0 0 / 7px 7px,
-    radial-gradient(circle, rgb(242 210 122 / .35) 0 1px, transparent 1.5px) 3.5px 3.5px / 7px 7px,
-    linear-gradient(135deg, #2B4FA6, #17337A);
-  border: 2px solid #C9A13B;
-  outline: 1px solid #9E2A1E;
-  outline-offset: 1px;
-  border-radius: 3px;
-  text-shadow: 0 1px 0 #0E1F4D;
-}
-
-/* Second-level headings in lapis small caps after a gold leaf; third-level in rubric red. */
-:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-heading-2 { font-variant: small-caps; letter-spacing: .05em; }
-:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-heading-2::before { content: "❧ "; color: #B48A2C; }
-:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-heading-3 { color: #9E2A1E; font-variant: small-caps; letter-spacing: .05em; }
+/* Section headings as rubrics: red small caps after a blue paraph; the next level in blue after a red one. */
+:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-heading-2 { color: #9B2F1F; font-variant: small-caps; letter-spacing: .06em; }
+:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-heading-2::before { content: "¶ "; color: #233E7A; font-variant: normal; }
+:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-heading-3 { color: #233E7A; font-style: italic; font-weight: 500; }
+:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-heading-3::before { content: "¶ "; color: #9B2F1F; font-style: normal; }
