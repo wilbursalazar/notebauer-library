@@ -37,7 +37,7 @@
   color: inherit;
 }
 :root[data-appearance="vespers"] :is(#live-editor, .side-card-body) .nb-link { text-decoration-color: rgb(217 168 94 / .55); text-underline-offset: 3px; }
-:root[data-appearance="vespers"] .nb-tag { border-radius: 999px; }
+:root[data-appearance="vespers"] .nb-tag:not(.nb-list-marker *) { border-radius: 999px; }
 
 /* Cards in the list glow faintly gold when chosen. */
 :root[data-appearance="vespers"] #cards.library-cards .library-card[aria-current] {
