@@ -1,0 +1,14 @@
+/* Oxford Quad: a CSS snippet that comes with the Oxford theme.
+ *
+ * It is on while Oxford is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="oxford"], so with any other theme it does nothing.
+ *
+ * Headings in a college serif; the title over a fine rule in Oxford blue.
+ */
+
+:root[data-appearance="oxford"] :is(#live-editor, .side-card-body) .nb-heading { font-family: "Iowan Old Style", Palatino, Georgia, serif; font-weight: 600; }
+:root[data-appearance="oxford"] :is(#live-editor, .side-card-body) .nb-heading-1 {
+  padding-bottom: .2em;
+  border-bottom: 1px solid transparent;
+  border-image: linear-gradient(90deg, rgb(27 58 107 / .4), transparent 75%) 1;
+}

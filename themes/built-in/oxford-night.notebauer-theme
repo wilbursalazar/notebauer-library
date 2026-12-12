@@ -17,5 +17,12 @@
   "id" : "oxford-night",
   "license" : "CC0-1.0",
   "name" : "Oxford Night",
+  "snippets" : [
+    {
+      "css" : "/* Oxford Night Quad: a CSS snippet that comes with the Oxford Night theme.\n *\n * It is on while Oxford Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"oxford-night\"], so with any other theme it does nothing.\n *\n * Headings in a college serif; the title over a fine rule in Oxford blue.\n */\n\n:root[data-appearance=\"oxford-night\"] :is(#live-editor, .side-card-body) .nb-heading { font-family: \"Iowan Old Style\", Palatino, Georgia, serif; font-weight: 600; }\n:root[data-appearance=\"oxford-night\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .2em;\n  border-bottom: 1px solid transparent;\n  border-image: linear-gradient(90deg, rgb(157 184 232 / .5), transparent 75%) 1;\n}\n",
+      "description" : "Headings in a college serif; the title over a fine rule in Oxford blue.",
+      "name" : "Quad"
+    }
+  ],
   "version" : "1.0.0"
 }

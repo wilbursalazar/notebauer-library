@@ -1,0 +1,9 @@
+/* Rome Night Inscription: a CSS snippet that comes with the Rome Night theme.
+ *
+ * It is on while Rome Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="rome-night"], so with any other theme it does nothing.
+ *
+ * The title in spaced Roman capitals, as cut in stone.
+ */
+
+:root[data-appearance="rome-night"] :is(#live-editor, .side-card-body) .nb-heading-1 { font-variant: small-caps; letter-spacing: .09em; font-weight: 500; }

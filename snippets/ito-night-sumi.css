@@ -1,0 +1,14 @@
+/* Itô Night Sumi: a CSS snippet that comes with the Itô Night theme.
+ *
+ * It is on while Itô Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="ito-night"], so with any other theme it does nothing.
+ *
+ * Links in a darker ink; the title over a short vermilion brush stroke.
+ */
+
+:root[data-appearance="ito-night"] :is(#live-editor, .side-card-body) .nb-link { color: #D08376; text-decoration-color: color-mix(in srgb, #D08376 40%, transparent); text-underline-offset: 3px; }
+:root[data-appearance="ito-night"] :is(#live-editor, .side-card-body) .nb-link:hover { color: #D47367; }
+:root[data-appearance="ito-night"] :is(#live-editor, .side-card-body) .nb-heading-1 {
+  padding-bottom: .3em;
+  background: linear-gradient(var(--accent), var(--accent)) left bottom / 2.2em 2px no-repeat;
+}

@@ -1,0 +1,16 @@
+/* Tokyo Night Signage: a CSS snippet that comes with the Tokyo Night theme.
+ *
+ * It is on while Tokyo Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="tokyo-night"], so with any other theme it does nothing.
+ *
+ * Lit signage: a crimson bar with a faint glow on the title, cyan-underlined links, violet tags and focus rings, a crimson quote bar.
+ */
+
+:root[data-appearance="tokyo-night"] :is(#live-editor, .side-card-body) .nb-heading-1 { box-shadow: inset 3px 0 0 #FF315C, -6px 0 12px -6px rgb(255 49 92 / .55); padding-left: .55em; }
+:root[data-appearance="tokyo-night"] :is(#live-editor, .side-card-body) .nb-link { color: #38D8FF; text-decoration: underline 2px #38D8FF; text-underline-offset: 3px; }
+:root[data-appearance="tokyo-night"] :is(#live-editor, .side-card-body) .nb-link:hover { text-shadow: 0 0 10px rgb(56 216 255 / .45); }
+:root[data-appearance="tokyo-night"] .nb-tag:not(.nb-list-marker *) { color: #8B5CFF; background: rgb(139 92 255 / .12); border-color: transparent; }
+:root[data-appearance="tokyo-night"] :is(#live-editor, .side-card-body) .nb-quote { border-left: 2px solid #FF315C; }
+:root[data-appearance="tokyo-night"] :is(#live-editor, .side-card-body) .nb-highlight { background: rgb(255 49 92 / .28); color: inherit; }
+:root[data-appearance="tokyo-night"] :is(#live-editor, .side-card-body) .nb-divider { border-color: #2A3140; }
+:root[data-appearance="tokyo-night"] :focus-visible { outline-color: #8B5CFF; }

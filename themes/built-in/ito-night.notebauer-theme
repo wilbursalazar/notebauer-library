@@ -1,0 +1,32 @@
+{
+  "appearance" : "dark",
+  "author" : "notebauer",
+  "colors" : {
+    "accent" : "#C15B50",
+    "background" : "#181817",
+    "gradientEnd" : "#20201E",
+    "onAccent" : "#181817",
+    "selection" : "#392623",
+    "sidebar" : "#111110",
+    "symbols" : "#85817A",
+    "text" : "#E8E3D9"
+  },
+  "description" : "Sumi-black paper, warm rice-paper text, a crimson seal",
+  "format" : 1,
+  "id" : "ito-night",
+  "license" : "CC0-1.0",
+  "name" : "Itô Night",
+  "snippets" : [
+    {
+      "css" : "/* Itô Night Sumi: a CSS snippet that comes with the Itô Night theme.\n *\n * It is on while Itô Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"ito-night\"], so with any other theme it does nothing.\n *\n * Links in a darker ink; the title over a short vermilion brush stroke.\n */\n\n:root[data-appearance=\"ito-night\"] :is(#live-editor, .side-card-body) .nb-link { color: #D08376; text-decoration-color: color-mix(in srgb, #D08376 40%, transparent); text-underline-offset: 3px; }\n:root[data-appearance=\"ito-night\"] :is(#live-editor, .side-card-body) .nb-link:hover { color: #D47367; }\n:root[data-appearance=\"ito-night\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .3em;\n  background: linear-gradient(var(--accent), var(--accent)) left bottom / 2.2em 2px no-repeat;\n}\n",
+      "description" : "Links in a darker ink; the title over a short vermilion brush stroke.",
+      "name" : "Sumi"
+    },
+    {
+      "css" : "/* Itô Night Inks: a CSS snippet that comes with the Itô Night theme.\n *\n * It is on while Itô Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"ito-night\"], so with any other theme it does nothing.\n *\n * Card colours in traditional inks: vermilion, persimmon, ochre, matcha, indigo and wisteria.\n */\n\n:root[data-appearance=\"ito-night\"] [data-color=\"red\"] { --label-color: #A33129; }\n:root[data-appearance=\"ito-night\"] [data-color=\"orange\"] { --label-color: #C07850; }\n:root[data-appearance=\"ito-night\"] [data-color=\"yellow\"] { --label-color: #B29A59; }\n:root[data-appearance=\"ito-night\"] [data-color=\"green\"] { --label-color: #84906B; }\n:root[data-appearance=\"ito-night\"] [data-color=\"blue\"] { --label-color: #485C76; }\n:root[data-appearance=\"ito-night\"] [data-color=\"purple\"] { --label-color: #91819F; }\n",
+      "description" : "Card colours in traditional inks: vermilion, persimmon, ochre, matcha, indigo and wisteria.",
+      "name" : "Inks"
+    }
+  ],
+  "version" : "1.0.0"
+}

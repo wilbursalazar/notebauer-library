@@ -1,0 +1,28 @@
+{
+  "appearance" : "light",
+  "author" : "notebauer",
+  "colors" : {
+    "accent" : "#4B4FB5",
+    "background" : "#EFF1F5",
+    "gradientEnd" : "#E7EAF1",
+    "heading" : "#1B1F33",
+    "onAccent" : "#F6F7FB",
+    "selection" : "#DCDDF3",
+    "sidebar" : "#E3E7EE",
+    "symbols" : "#8B91A6",
+    "text" : "#1F2433"
+  },
+  "description" : "Starlight on white: cool blue paper, deep-space ink, indigo links",
+  "format" : 1,
+  "id" : "andromeda",
+  "license" : "CC0-1.0",
+  "name" : "Andromeda",
+  "snippets" : [
+    {
+      "css" : "/* Andromeda Starfield: a CSS snippet that comes with the Andromeda theme.\n *\n * It is on while Andromeda is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"andromeda\"], so with any other theme it does nothing.\n *\n * A few faint stars scattered behind the page.\n */\n\n:root[data-appearance=\"andromeda\"] #writing-pane {\n  background-image: radial-gradient(circle at 12% 18%, rgb(75 79 181 / 0.30) 0 1px, transparent 1.5px), radial-gradient(circle at 27% 63%, rgb(75 79 181 / 0.21) 0 1px, transparent 1.5px), radial-gradient(circle at 41% 9%, rgb(75 79 181 / 0.24) 0 1px, transparent 1.5px), radial-gradient(circle at 58% 44%, rgb(75 79 181 / 0.18) 0 1px, transparent 1.5px), radial-gradient(circle at 73% 81%, rgb(75 79 181 / 0.30) 0 1px, transparent 1.5px), radial-gradient(circle at 86% 27%, rgb(75 79 181 / 0.21) 0 1px, transparent 1.5px), radial-gradient(circle at 94% 58%, rgb(75 79 181 / 0.15) 0 1px, transparent 1.5px), radial-gradient(circle at 6% 88%, rgb(75 79 181 / 0.18) 0 1px, transparent 1.5px), radial-gradient(circle at 66% 14%, rgb(75 79 181 / 0.15) 0 1px, transparent 1.5px), radial-gradient(circle at 35% 92%, rgb(75 79 181 / 0.24) 0 1px, transparent 1.5px);\n  background-size: 520px 520px;\n}\n",
+      "description" : "A few faint stars scattered behind the page.",
+      "name" : "Starfield"
+    }
+  ],
+  "version" : "1.0.0"
+}

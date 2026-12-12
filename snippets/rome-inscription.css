@@ -1,0 +1,9 @@
+/* Rome Inscription: a CSS snippet that comes with the Rome theme.
+ *
+ * It is on while Rome is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="rome"], so with any other theme it does nothing.
+ *
+ * The title in spaced Roman capitals, as cut in stone.
+ */
+
+:root[data-appearance="rome"] :is(#live-editor, .side-card-body) .nb-heading-1 { font-variant: small-caps; letter-spacing: .09em; font-weight: 500; }

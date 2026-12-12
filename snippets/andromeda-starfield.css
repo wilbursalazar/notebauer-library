@@ -1,0 +1,12 @@
+/* Andromeda Starfield: a CSS snippet that comes with the Andromeda theme.
+ *
+ * It is on while Andromeda is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="andromeda"], so with any other theme it does nothing.
+ *
+ * A few faint stars scattered behind the page.
+ */
+
+:root[data-appearance="andromeda"] #writing-pane {
+  background-image: radial-gradient(circle at 12% 18%, rgb(75 79 181 / 0.30) 0 1px, transparent 1.5px), radial-gradient(circle at 27% 63%, rgb(75 79 181 / 0.21) 0 1px, transparent 1.5px), radial-gradient(circle at 41% 9%, rgb(75 79 181 / 0.24) 0 1px, transparent 1.5px), radial-gradient(circle at 58% 44%, rgb(75 79 181 / 0.18) 0 1px, transparent 1.5px), radial-gradient(circle at 73% 81%, rgb(75 79 181 / 0.30) 0 1px, transparent 1.5px), radial-gradient(circle at 86% 27%, rgb(75 79 181 / 0.21) 0 1px, transparent 1.5px), radial-gradient(circle at 94% 58%, rgb(75 79 181 / 0.15) 0 1px, transparent 1.5px), radial-gradient(circle at 6% 88%, rgb(75 79 181 / 0.18) 0 1px, transparent 1.5px), radial-gradient(circle at 66% 14%, rgb(75 79 181 / 0.15) 0 1px, transparent 1.5px), radial-gradient(circle at 35% 92%, rgb(75 79 181 / 0.24) 0 1px, transparent 1.5px);
+  background-size: 520px 520px;
+}

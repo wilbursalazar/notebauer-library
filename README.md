@@ -13,7 +13,7 @@ Everything here is free. Anyone can contribute, and every item and every change 
 | `themes/` | Colour themes, one `.notebauer-theme` file each | Anyone |
 | `themes/built-in/` | The themes that come with notebauer | notebauer |
 | `addons/` | Official add-ons: features inside notebauer, off until you switch them on | notebauer |
-| `snippets/` | CSS snippets to copy into your vault's `Notebauer/Snippets` folder (the snippets that come with Vellum, Vespers and Tokyo Night; a theme file can carry its snippets in a `snippets` list, so they install and switch with the theme) | Maintainer |
+| `snippets/` | CSS snippets to copy into your vault's `Notebauer/Snippets` folder (the snippets that come with the built-in themes; a theme file can carry its snippets in a `snippets` list, so they install and switch with the theme) | Maintainer |
 | `decks/` | Shared study decks (arriving with the Flashcards add-on) | Anyone |
 | `catalog.json` | The list notebauer and the website read; rebuilt automatically | The robot |
 

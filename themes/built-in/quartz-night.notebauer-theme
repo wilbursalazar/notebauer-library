@@ -1,0 +1,28 @@
+{
+  "appearance" : "dark",
+  "author" : "notebauer",
+  "colors" : {
+    "accent" : "#D59AA8",
+    "background" : "#19191B",
+    "gradientEnd" : "#1E1D20",
+    "heading" : "#F0E6E9",
+    "onAccent" : "#19191B",
+    "selection" : "#3B2B31",
+    "sidebar" : "#131315",
+    "symbols" : "#807D84",
+    "text" : "#E5E3E6"
+  },
+  "description" : "Smoky quartz: graphite dark, soft white text, rose links",
+  "format" : 1,
+  "id" : "quartz-night",
+  "license" : "CC0-1.0",
+  "name" : "Quartz Night",
+  "snippets" : [
+    {
+      "css" : "/* Quartz Night Facet: a CSS snippet that comes with the Quartz Night theme.\n *\n * It is on while Quartz Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"quartz-night\"], so with any other theme it does nothing.\n *\n * The title over a hairline of rose that clears to nothing.\n */\n\n:root[data-appearance=\"quartz-night\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .2em;\n  border-bottom: 1px solid transparent;\n  border-image: linear-gradient(90deg, rgb(213 154 168 / .6), transparent 75%) 1;\n}\n",
+      "description" : "The title over a hairline of rose that clears to nothing.",
+      "name" : "Facet"
+    }
+  ],
+  "version" : "1.0.0"
+}

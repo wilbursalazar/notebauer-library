@@ -1,0 +1,14 @@
+/* Itô Inks: a CSS snippet that comes with the Itô theme.
+ *
+ * It is on while Itô is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="ito"], so with any other theme it does nothing.
+ *
+ * Card colours in traditional inks: vermilion, persimmon, ochre, matcha, indigo and wisteria.
+ */
+
+:root[data-appearance="ito"] [data-color="red"] { --label-color: #A33129; }
+:root[data-appearance="ito"] [data-color="orange"] { --label-color: #C07850; }
+:root[data-appearance="ito"] [data-color="yellow"] { --label-color: #B29A59; }
+:root[data-appearance="ito"] [data-color="green"] { --label-color: #84906B; }
+:root[data-appearance="ito"] [data-color="blue"] { --label-color: #485C76; }
+:root[data-appearance="ito"] [data-color="purple"] { --label-color: #91819F; }

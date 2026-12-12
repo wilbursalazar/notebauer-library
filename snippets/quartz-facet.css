@@ -1,0 +1,13 @@
+/* Quartz Facet: a CSS snippet that comes with the Quartz theme.
+ *
+ * It is on while Quartz is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="quartz"], so with any other theme it does nothing.
+ *
+ * The title over a hairline of rose that clears to nothing.
+ */
+
+:root[data-appearance="quartz"] :is(#live-editor, .side-card-body) .nb-heading-1 {
+  padding-bottom: .2em;
+  border-bottom: 1px solid transparent;
+  border-image: linear-gradient(90deg, rgb(156 84 102 / .45), transparent 75%) 1;
+}

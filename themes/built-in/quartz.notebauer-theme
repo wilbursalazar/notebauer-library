@@ -1,0 +1,28 @@
+{
+  "appearance" : "light",
+  "author" : "notebauer",
+  "colors" : {
+    "accent" : "#9C5466",
+    "background" : "#F2F1EF",
+    "gradientEnd" : "#ECEAE8",
+    "heading" : "#1F2024",
+    "onAccent" : "#FAF8F8",
+    "selection" : "#EED9DE",
+    "sidebar" : "#E8E6E3",
+    "symbols" : "#9A9AA2",
+    "text" : "#26262A"
+  },
+  "description" : "Clear stone and graphite ink, with a vein of rose quartz",
+  "format" : 1,
+  "id" : "quartz",
+  "license" : "CC0-1.0",
+  "name" : "Quartz",
+  "snippets" : [
+    {
+      "css" : "/* Quartz Facet: a CSS snippet that comes with the Quartz theme.\n *\n * It is on while Quartz is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"quartz\"], so with any other theme it does nothing.\n *\n * The title over a hairline of rose that clears to nothing.\n */\n\n:root[data-appearance=\"quartz\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .2em;\n  border-bottom: 1px solid transparent;\n  border-image: linear-gradient(90deg, rgb(156 84 102 / .45), transparent 75%) 1;\n}\n",
+      "description" : "The title over a hairline of rose that clears to nothing.",
+      "name" : "Facet"
+    }
+  ],
+  "version" : "1.0.0"
+}

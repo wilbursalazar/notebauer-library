@@ -1,0 +1,14 @@
+/* Itô Sumi: a CSS snippet that comes with the Itô theme.
+ *
+ * It is on while Itô is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="ito"], so with any other theme it does nothing.
+ *
+ * Links in a darker ink; the title over a short vermilion brush stroke.
+ */
+
+:root[data-appearance="ito"] :is(#live-editor, .side-card-body) .nb-link { color: #8C342C; text-decoration-color: color-mix(in srgb, #8C342C 40%, transparent); text-underline-offset: 3px; }
+:root[data-appearance="ito"] :is(#live-editor, .side-card-body) .nb-link:hover { color: #86251F; }
+:root[data-appearance="ito"] :is(#live-editor, .side-card-body) .nb-heading-1 {
+  padding-bottom: .3em;
+  background: linear-gradient(var(--accent), var(--accent)) left bottom / 2.2em 2px no-repeat;
+}

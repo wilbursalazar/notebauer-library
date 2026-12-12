@@ -1,0 +1,13 @@
+/* Quartz Night Facet: a CSS snippet that comes with the Quartz Night theme.
+ *
+ * It is on while Quartz Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="quartz-night"], so with any other theme it does nothing.
+ *
+ * The title over a hairline of rose that clears to nothing.
+ */
+
+:root[data-appearance="quartz-night"] :is(#live-editor, .side-card-body) .nb-heading-1 {
+  padding-bottom: .2em;
+  border-bottom: 1px solid transparent;
+  border-image: linear-gradient(90deg, rgb(213 154 168 / .6), transparent 75%) 1;
+}

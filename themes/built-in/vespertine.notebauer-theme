@@ -1,0 +1,28 @@
+{
+  "appearance" : "dark",
+  "author" : "notebauer",
+  "colors" : {
+    "accent" : "#C9A46A",
+    "background" : "#17151D",
+    "gradientEnd" : "#1C1922",
+    "heading" : "#EADBC0",
+    "onAccent" : "#17151D",
+    "selection" : "#352C42",
+    "sidebar" : "#121017",
+    "symbols" : "#847C92",
+    "text" : "#E6E0D6"
+  },
+  "description" : "Evening prayer: indigo dusk, parchment text, candle-gold links",
+  "format" : 1,
+  "id" : "vespertine",
+  "license" : "CC0-1.0",
+  "name" : "Vespertine",
+  "snippets" : [
+    {
+      "css" : "/* Vespertine Candle: a CSS snippet that comes with the Vespertine theme.\n *\n * It is on while Vespertine is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"vespertine\"], so with any other theme it does nothing.\n *\n * The title in an italic book face over a hairline that fades like candlelight.\n */\n\n:root[data-appearance=\"vespertine\"] :is(#live-editor, .side-card-body) .nb-heading-1 { font-family: \"Iowan Old Style\", Palatino, Georgia, serif; font-style: italic; font-weight: 500; }\n:root[data-appearance=\"vespertine\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .2em;\n  border-bottom: 1px solid transparent;\n  border-image: linear-gradient(90deg, rgb(201 164 106 / .7), transparent 75%) 1;\n}\n",
+      "description" : "The title in an italic book face over a hairline that fades like candlelight.",
+      "name" : "Candle"
+    }
+  ],
+  "version" : "1.0.0"
+}

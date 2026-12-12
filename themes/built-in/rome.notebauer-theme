@@ -17,5 +17,12 @@
   "id" : "rome",
   "license" : "CC0-1.0",
   "name" : "Rome",
+  "snippets" : [
+    {
+      "css" : "/* Rome Inscription: a CSS snippet that comes with the Rome theme.\n *\n * It is on while Rome is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"rome\"], so with any other theme it does nothing.\n *\n * The title in spaced Roman capitals, as cut in stone.\n */\n\n:root[data-appearance=\"rome\"] :is(#live-editor, .side-card-body) .nb-heading-1 { font-variant: small-caps; letter-spacing: .09em; font-weight: 500; }\n",
+      "description" : "The title in spaced Roman capitals, as cut in stone.",
+      "name" : "Inscription"
+    }
+  ],
   "version" : "1.0.0"
 }

@@ -1,0 +1,33 @@
+{
+  "appearance" : "light",
+  "author" : "notebauer",
+  "colors" : {
+    "accent" : "#FF315C",
+    "background" : "#F7F6F3",
+    "gradientEnd" : "#F1F1F0",
+    "heading" : "#181B22",
+    "onAccent" : "#FFFFFF",
+    "selection" : "#FFD6DF",
+    "sidebar" : "#E9ECF1",
+    "symbols" : "#97A1B2",
+    "text" : "#23262D"
+  },
+  "description" : "Tokyo by day: clean paper under a charcoal sidebar, crimson signage, violet and cyan neon",
+  "format" : 1,
+  "id" : "tokyo",
+  "license" : "CC0-1.0",
+  "name" : "Tokyo",
+  "snippets" : [
+    {
+      "css" : "/* Tokyo Signage: a CSS snippet that comes with the Tokyo theme.\n *\n * It is on while Tokyo is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"tokyo\"], so with any other theme it does nothing.\n *\n * Lit signage: a crimson bar with a faint glow on the title, cyan-underlined links, violet tags and focus rings, a crimson quote bar.\n */\n\n:root[data-appearance=\"tokyo\"] :is(#live-editor, .side-card-body) .nb-heading-1 { box-shadow: inset 3px 0 0 #FF315C, -6px 0 12px -6px rgb(255 49 92 / .55); padding-left: .55em; }\n:root[data-appearance=\"tokyo\"] :is(#live-editor, .side-card-body) .nb-link { color: inherit; text-decoration: underline 2px #38D8FF; text-underline-offset: 3px; }\n:root[data-appearance=\"tokyo\"] :is(#live-editor, .side-card-body) .nb-link:hover { text-shadow: 0 0 10px rgb(56 216 255 / .45); }\n:root[data-appearance=\"tokyo\"] .nb-tag:not(.nb-list-marker *) { color: #8B5CFF; background: rgb(139 92 255 / .12); border-color: transparent; }\n:root[data-appearance=\"tokyo\"] :is(#live-editor, .side-card-body) .nb-quote { border-left: 2px solid #FF315C; }\n:root[data-appearance=\"tokyo\"] :is(#live-editor, .side-card-body) .nb-highlight { background: #FFD6DF; color: inherit; }\n:root[data-appearance=\"tokyo\"] :is(#live-editor, .side-card-body) .nb-divider { border-color: #D8DEE8; }\n:root[data-appearance=\"tokyo\"] :focus-visible { outline-color: #8B5CFF; }\n",
+      "description" : "Lit signage: a crimson bar with a faint glow on the title, cyan-underlined links, violet tags and focus rings, a crimson quote bar.",
+      "name" : "Signage"
+    },
+    {
+      "css" : "/* Tokyo City Lights: a CSS snippet that comes with the Tokyo theme.\n *\n * It is on while Tokyo is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"tokyo\"], so with any other theme it does nothing.\n *\n * Faint city light at the foot of the dark sidebar, and a low skyline drawn in a single line.\n */\n\n:root[data-appearance=\"tokyo\"] :is(.library-folders, .m-sidebar) {\n  background-image:\n    url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 60' preserveAspectRatio='none'%3E%3Cpath d='M0 60V44h14V30h10v14h8V20h12v24h6V36h10v8h8V12h6V6h4v6h6v32h10V28h14v16h6V34h8v10h12V22h10v22h8V38h10v6h10V30h12v14h14V40h10v20' fill='none' stroke='%2338D8FF' stroke-opacity='.35' stroke-width='1'/%3E%3C/svg%3E\"),\n    radial-gradient(120% 40% at 30% 100%, rgb(255 79 216 / .14), transparent 70%),\n    radial-gradient(90% 30% at 85% 100%, rgb(56 216 255 / .1), transparent 70%);\n  background-repeat: no-repeat;\n  background-position: left bottom, center, center;\n  background-size: 100% 46px, auto, auto;\n}\n",
+      "description" : "Faint city light at the foot of the dark sidebar, and a low skyline drawn in a single line.",
+      "name" : "City Lights"
+    }
+  ],
+  "version" : "1.0.0"
+}

@@ -1,0 +1,17 @@
+/* Tokyo City Lights: a CSS snippet that comes with the Tokyo theme.
+ *
+ * It is on while Tokyo is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="tokyo"], so with any other theme it does nothing.
+ *
+ * Faint city light at the foot of the dark sidebar, and a low skyline drawn in a single line.
+ */
+
+:root[data-appearance="tokyo"] :is(.library-folders, .m-sidebar) {
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 60' preserveAspectRatio='none'%3E%3Cpath d='M0 60V44h14V30h10v14h8V20h12v24h6V36h10v8h8V12h6V6h4v6h6v32h10V28h14v16h6V34h8v10h12V22h10v22h8V38h10v6h10V30h12v14h14V40h10v20' fill='none' stroke='%2338D8FF' stroke-opacity='.35' stroke-width='1'/%3E%3C/svg%3E"),
+    radial-gradient(120% 40% at 30% 100%, rgb(255 79 216 / .14), transparent 70%),
+    radial-gradient(90% 30% at 85% 100%, rgb(56 216 255 / .1), transparent 70%);
+  background-repeat: no-repeat;
+  background-position: left bottom, center, center;
+  background-size: 100% 46px, auto, auto;
+}

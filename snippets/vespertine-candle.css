@@ -1,0 +1,14 @@
+/* Vespertine Candle: a CSS snippet that comes with the Vespertine theme.
+ *
+ * It is on while Vespertine is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="vespertine"], so with any other theme it does nothing.
+ *
+ * The title in an italic book face over a hairline that fades like candlelight.
+ */
+
+:root[data-appearance="vespertine"] :is(#live-editor, .side-card-body) .nb-heading-1 { font-family: "Iowan Old Style", Palatino, Georgia, serif; font-style: italic; font-weight: 500; }
+:root[data-appearance="vespertine"] :is(#live-editor, .side-card-body) .nb-heading-1 {
+  padding-bottom: .2em;
+  border-bottom: 1px solid transparent;
+  border-image: linear-gradient(90deg, rgb(201 164 106 / .7), transparent 75%) 1;
+}
