@@ -32,10 +32,10 @@ OPTIONAL_THEME_KEYS = {"snippets"}
 MAX_THEME_SNIPPETS = 6
 MAX_SNIPPET_BYTES = 48 * 1024
 WEB_LOAD = re.compile(r"@import|url\(\s*['\"]?\s*(https?:|//)", re.I)
-BUILT_IN = ["lauds", "oxford", "rome", "tokyo", "ito", "quartz", "andromeda", "vespertine", "oxford-night", "rome-night", "tokyo-night", "ito-night", "quartz-night", "andromeda-night"]
+BUILT_IN = ["notebauer", "matutine", "oxford", "rome", "tokyo", "ito", "quartz", "notebauer-night", "vespertine", "oxford-night", "rome-night", "tokyo-night", "ito-night", "quartz-night"]
 # Built-in themes, retired names notebauer maps to them, and words it uses itself.
 RESERVED = set(BUILT_IN) | {
-    "system", "notebauer", "paper", "light", "porcelain", "dawn", "cairo", "vellum", "pencil", "fog", "sage", "corinth", "cossack", "aizome", "terracotta", "lapis", "madder", "dark", "umbra", "midnight", "inkwell", "slate", "graphite", "ink-gold", "deep-teal", "umber-sky", "harbor", "charcoal", "vespers", "cairo-night",
+    "system", "paper", "light", "porcelain", "dawn", "cairo", "vellum", "pencil", "fog", "sage", "corinth", "cossack", "aizome", "terracotta", "lapis", "madder", "dark", "umbra", "midnight", "inkwell", "slate", "graphite", "ink-gold", "deep-teal", "umber-sky", "harbor", "charcoal", "vespers", "cairo-night", "lauds", "andromeda", "andromeda-night",
 }
 ADDON_STATUSES = {"available", "in-development"}
 # What a submission may add or change. Everything else is for the maintainer.

@@ -1,0 +1,16 @@
+/* Notebauer Press: a CSS snippet that comes with the Notebauer theme.
+ *
+ * It is on while Notebauer is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="notebauer"], so with any other theme it does nothing.
+ *
+ * Headings in a book face; the title over a hairline of printer’s red; links and quotation rules in red.
+ */
+
+:root[data-appearance="notebauer"] :is(#live-editor, .side-card-body) .nb-heading { font-family: "Iowan Old Style", Palatino, Georgia, serif; font-weight: 600; }
+:root[data-appearance="notebauer"] :is(#live-editor, .side-card-body) .nb-heading-1 {
+  padding-bottom: .2em;
+  border-bottom: 1px solid transparent;
+  border-image: linear-gradient(90deg, #A23A32, transparent 75%) 1;
+}
+:root[data-appearance="notebauer"] :is(#live-editor, .side-card-body) .nb-link { color: #A23A32; text-decoration-color: color-mix(in srgb, #A23A32 40%, transparent); text-underline-offset: 3px; }
+:root[data-appearance="notebauer"] :is(#live-editor, .side-card-body) .nb-quote { border-left: 2px solid #A23A32; }

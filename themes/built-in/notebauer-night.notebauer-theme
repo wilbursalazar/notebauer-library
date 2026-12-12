@@ -1,0 +1,28 @@
+{
+  "appearance" : "dark",
+  "author" : "notebauer",
+  "colors" : {
+    "accent" : "#D2675C",
+    "background" : "#232320",
+    "gradientEnd" : "#2A2925",
+    "heading" : "#F1E8D5",
+    "onAccent" : "#232320",
+    "selection" : "#4A2A26",
+    "sidebar" : "#1B1B19",
+    "symbols" : "#8A857A",
+    "text" : "#F1E8D5"
+  },
+  "description" : "The press after dark: black ink for the page, cream text and a printer’s red",
+  "format" : 1,
+  "id" : "notebauer-night",
+  "license" : "CC0-1.0",
+  "name" : "Notebauer Night",
+  "snippets" : [
+    {
+      "css" : "/* Notebauer Night Press: a CSS snippet that comes with the Notebauer Night theme.\n *\n * It is on while Notebauer Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"notebauer-night\"], so with any other theme it does nothing.\n *\n * Headings in a book face; the title over a hairline of printer’s red; links and quotation rules in red.\n */\n\n:root[data-appearance=\"notebauer-night\"] :is(#live-editor, .side-card-body) .nb-heading { font-family: \"Iowan Old Style\", Palatino, Georgia, serif; font-weight: 600; }\n:root[data-appearance=\"notebauer-night\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .2em;\n  border-bottom: 1px solid transparent;\n  border-image: linear-gradient(90deg, #D2675C, transparent 75%) 1;\n}\n:root[data-appearance=\"notebauer-night\"] :is(#live-editor, .side-card-body) .nb-link { color: #D2675C; text-decoration-color: color-mix(in srgb, #D2675C 40%, transparent); text-underline-offset: 3px; }\n:root[data-appearance=\"notebauer-night\"] :is(#live-editor, .side-card-body) .nb-quote { border-left: 2px solid #D2675C; }\n",
+      "description" : "Headings in a book face; the title over a hairline of printer’s red; links and quotation rules in red.",
+      "name" : "Press"
+    }
+  ],
+  "version" : "1.0.0"
+}

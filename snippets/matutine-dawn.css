@@ -1,0 +1,14 @@
+/* Matutine Dawn: a CSS snippet that comes with the Matutine theme.
+ *
+ * It is on while Matutine is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="matutine"], so with any other theme it does nothing.
+ *
+ * The title in an italic book face over a hairline that fades like first light.
+ */
+
+:root[data-appearance="matutine"] :is(#live-editor, .side-card-body) .nb-heading-1 { font-family: "Iowan Old Style", Palatino, Georgia, serif; font-style: italic; font-weight: 500; }
+:root[data-appearance="matutine"] :is(#live-editor, .side-card-body) .nb-heading-1 {
+  padding-bottom: .2em;
+  border-bottom: 1px solid transparent;
+  border-image: linear-gradient(90deg, rgb(107 78 122 / .45), transparent 75%) 1;
+}
