@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "themes": [
     {
       "theme": {
@@ -8,24 +8,24 @@
         "author": "notebauer",
         "colors": {
           "accent": "#A23A32",
-          "background": "#FAF7EE",
-          "gradientEnd": "#F5F1E5",
+          "background": "#F5F4F0",
+          "gradientEnd": "#F2F1ED",
           "heading": "#232320",
           "onAccent": "#FDFBF5",
           "selection": "#F0DAD3",
-          "sidebar": "#F1ECDF",
-          "symbols": "#A39B8B",
+          "sidebar": "#EAE9E5",
+          "symbols": "#DDDDDD",
           "text": "#232320"
         },
-        "description": "The press: ivory paper, black ink and a printer’s red",
+        "description": "Pale paper, black ink and a printer’s red",
         "format": 1,
         "id": "notebauer",
         "license": "CC0-1.0",
         "name": "Notebauer",
         "snippets": [
           {
-            "css": "/* Notebauer Press: a CSS snippet that comes with the Notebauer theme.\n *\n * It is on while Notebauer is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"notebauer\"], so with any other theme it does nothing.\n *\n * Headings in a book face; the title over a hairline of printer’s red; links and quotation rules in red.\n */\n\n:root[data-appearance=\"notebauer\"] :is(#live-editor, .side-card-body) .nb-heading { font-family: \"Iowan Old Style\", Palatino, Georgia, serif; font-weight: 600; }\n:root[data-appearance=\"notebauer\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .2em;\n  border-bottom: 1px solid transparent;\n  border-image: linear-gradient(90deg, #A23A32, transparent 75%) 1;\n}\n:root[data-appearance=\"notebauer\"] :is(#live-editor, .side-card-body) .nb-link { color: #A23A32; text-decoration-color: color-mix(in srgb, #A23A32 40%, transparent); text-underline-offset: 3px; }\n:root[data-appearance=\"notebauer\"] :is(#live-editor, .side-card-body) .nb-quote { border-left: 2px solid #A23A32; }\n",
-            "description": "Headings in a book face; the title over a hairline of printer’s red; links and quotation rules in red.",
+            "css": "/* Notebauer Press: a CSS snippet that comes with the Notebauer theme.\n *\n * It is on while Notebauer is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"notebauer\"], so with any other theme it does nothing.\n *\n * The title over a hairline of printer’s red that fades out; links lightly underlined.\n */\n\n:root[data-appearance=\"notebauer\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .25em;\n  border-bottom: 1px solid transparent;\n  border-image: linear-gradient(90deg, #A23A32, transparent 60%) 1;\n}\n:root[data-appearance=\"notebauer\"] :is(#live-editor, .side-card-body) .nb-link { text-decoration-color: color-mix(in srgb, #A23A32 35%, transparent); text-underline-offset: 3px; }\n",
+            "description": "The title over a hairline of printer’s red that fades out; links lightly underlined.",
             "name": "Press"
           }
         ],
@@ -39,58 +39,26 @@
         "appearance": "light",
         "author": "notebauer",
         "colors": {
-          "accent": "#6B4E7A",
-          "background": "#F2EFF1",
-          "gradientEnd": "#EBE6EC",
-          "heading": "#2E2436",
-          "onAccent": "#F8F6F9",
-          "selection": "#E2D8E8",
-          "sidebar": "#E7E2E8",
-          "symbols": "#9A90A0",
-          "text": "#2A2630"
+          "accent": "#2E4A72",
+          "background": "#F7F5F0",
+          "gradientEnd": "#F3F1EB",
+          "heading": "#1F1D19",
+          "onAccent": "#F7F5F0",
+          "selection": "#DCE3EE",
+          "sidebar": "#ECE9E2",
+          "symbols": "#D3CEC4",
+          "text": "#26241F"
         },
-        "description": "First light: lilac-grey paper, dawn ink, a quiet plum accent",
-        "format": 1,
-        "id": "matutine",
-        "license": "CC0-1.0",
-        "name": "Matutine",
-        "snippets": [
-          {
-            "css": "/* Matutine Dawn: a CSS snippet that comes with the Matutine theme.\n *\n * It is on while Matutine is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"matutine\"], so with any other theme it does nothing.\n *\n * The title in an italic book face over a hairline that fades like first light.\n */\n\n:root[data-appearance=\"matutine\"] :is(#live-editor, .side-card-body) .nb-heading-1 { font-family: \"Iowan Old Style\", Palatino, Georgia, serif; font-style: italic; font-weight: 500; }\n:root[data-appearance=\"matutine\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .2em;\n  border-bottom: 1px solid transparent;\n  border-image: linear-gradient(90deg, rgb(107 78 122 / .45), transparent 75%) 1;\n}\n",
-            "description": "The title in an italic book face over a hairline that fades like first light.",
-            "name": "Dawn"
-          }
-        ],
-        "version": "1.0.0"
-      },
-      "file": "themes/built-in/matutine.notebauer-theme",
-      "builtIn": true
-    },
-    {
-      "theme": {
-        "appearance": "light",
-        "author": "notebauer",
-        "colors": {
-          "accent": "#1B3A6B",
-          "background": "#F1F0EB",
-          "gradientEnd": "#E6E5DE",
-          "heading": "#0F1F3D",
-          "onAccent": "#F3F4F7",
-          "selection": "#D4DCEA",
-          "sidebar": "#E5E3DB",
-          "symbols": "#8B8E97",
-          "text": "#1E2330"
-        },
-        "description": "Cool college stone, Oxford-blue ink and links, a faint parchment warmth",
+        "description": "A book page: ivory paper, a serif face, ink-blue links",
         "format": 1,
         "id": "oxford",
         "license": "CC0-1.0",
         "name": "Oxford",
         "snippets": [
           {
-            "css": "/* Oxford Quad: a CSS snippet that comes with the Oxford theme.\n *\n * It is on while Oxford is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"oxford\"], so with any other theme it does nothing.\n *\n * Headings in a college serif; the title over a fine rule in Oxford blue.\n */\n\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .nb-heading { font-family: \"Iowan Old Style\", Palatino, Georgia, serif; font-weight: 600; }\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .2em;\n  border-bottom: 1px solid transparent;\n  border-image: linear-gradient(90deg, rgb(27 58 107 / .4), transparent 75%) 1;\n}\n",
-            "description": "Headings in a college serif; the title over a fine rule in Oxford blue.",
-            "name": "Quad"
+            "css": "/* Oxford Book: a CSS snippet that comes with the Oxford theme.\n *\n * It is on while Oxford is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"oxford\"], so with any other theme it does nothing.\n *\n * The whole card in a book face with a little more leading; quotations set off by a fine rule.\n */\n\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .cm-editor:not(.nb-source-mode) .cm-scroller { font-family: \"Iowan Old Style\", Charter, Palatino, Georgia, serif; line-height: 1.62; }\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .nb-heading { font-weight: 600; }\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .nb-heading-1 { font-size: 1.5em; font-weight: 600; }\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .nb-quote { padding-left: .6em; border-left: 1px solid color-mix(in srgb, #26241F 25%, transparent); }\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .nb-link { text-decoration-thickness: 1px; text-underline-offset: 3px; }\n",
+            "description": "The whole card in a book face with a little more leading; quotations set off by a fine rule.",
+            "name": "Book"
           }
         ],
         "version": "1.0.0"
@@ -103,131 +71,26 @@
         "appearance": "light",
         "author": "notebauer",
         "colors": {
-          "accent": "#3E5C82",
-          "background": "#F3EEE4",
-          "gradientEnd": "#ECE2D0",
-          "heading": "#3B2A20",
-          "onAccent": "#F7F4EE",
-          "selection": "#D9E1EC",
-          "sidebar": "#E9E0CF",
-          "symbols": "#A3907A",
-          "text": "#2E2823"
+          "accent": "#2B2B2B",
+          "background": "#FAFAF9",
+          "gradientEnd": "#F6F6F5",
+          "heading": "#111111",
+          "onAccent": "#FAFAF9",
+          "selection": "#E4E4E2",
+          "sidebar": "#F0F0EE",
+          "symbols": "#D4D4D2",
+          "text": "#1C1C1C"
         },
-        "description": "Travertine and warm marble, ink-blue links, ink the colour of old bronze",
-        "format": 1,
-        "id": "rome",
-        "license": "CC0-1.0",
-        "name": "Rome",
-        "snippets": [
-          {
-            "css": "/* Rome Inscription: a CSS snippet that comes with the Rome theme.\n *\n * It is on while Rome is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"rome\"], so with any other theme it does nothing.\n *\n * The title in spaced Roman capitals, as cut in stone.\n */\n\n:root[data-appearance=\"rome\"] :is(#live-editor, .side-card-body) .nb-heading-1 { font-variant: small-caps; letter-spacing: .09em; font-weight: 500; }\n",
-            "description": "The title in spaced Roman capitals, as cut in stone.",
-            "name": "Inscription"
-          }
-        ],
-        "version": "1.0.0"
-      },
-      "file": "themes/built-in/rome.notebauer-theme",
-      "builtIn": true
-    },
-    {
-      "theme": {
-        "appearance": "light",
-        "author": "notebauer",
-        "colors": {
-          "accent": "#FF315C",
-          "background": "#F7F6F3",
-          "gradientEnd": "#F1F1F0",
-          "heading": "#181B22",
-          "onAccent": "#FFFFFF",
-          "selection": "#FFD6DF",
-          "sidebar": "#E9ECF1",
-          "symbols": "#97A1B2",
-          "text": "#23262D"
-        },
-        "description": "Tokyo by day: clean paper under a charcoal sidebar, crimson signage, violet and cyan neon",
-        "format": 1,
-        "id": "tokyo",
-        "license": "CC0-1.0",
-        "name": "Tokyo",
-        "snippets": [
-          {
-            "css": "/* Tokyo Signage: a CSS snippet that comes with the Tokyo theme.\n *\n * It is on while Tokyo is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"tokyo\"], so with any other theme it does nothing.\n *\n * Lit signage: a crimson bar with a faint glow on the title, cyan-underlined links, violet tags and focus rings, a crimson quote bar.\n */\n\n:root[data-appearance=\"tokyo\"] :is(#live-editor, .side-card-body) .nb-heading-1 { box-shadow: inset 3px 0 0 #FF315C, -6px 0 12px -6px rgb(255 49 92 / .55); padding-left: .55em; }\n:root[data-appearance=\"tokyo\"] :is(#live-editor, .side-card-body) .nb-link { color: inherit; text-decoration: underline 2px #38D8FF; text-underline-offset: 3px; }\n:root[data-appearance=\"tokyo\"] :is(#live-editor, .side-card-body) .nb-link:hover { text-shadow: 0 0 10px rgb(56 216 255 / .45); }\n:root[data-appearance=\"tokyo\"] .nb-tag:not(.nb-list-marker *) { color: #8B5CFF; background: rgb(139 92 255 / .12); border-color: transparent; }\n:root[data-appearance=\"tokyo\"] :is(#live-editor, .side-card-body) .nb-quote { border-left: 2px solid #FF315C; }\n:root[data-appearance=\"tokyo\"] :is(#live-editor, .side-card-body) .nb-highlight { background: #FFD6DF; color: inherit; }\n:root[data-appearance=\"tokyo\"] :is(#live-editor, .side-card-body) .nb-divider { border-color: #D8DEE8; }\n:root[data-appearance=\"tokyo\"] :focus-visible { outline-color: #8B5CFF; }\n",
-            "description": "Lit signage: a crimson bar with a faint glow on the title, cyan-underlined links, violet tags and focus rings, a crimson quote bar.",
-            "name": "Signage"
-          },
-          {
-            "css": "/* Tokyo City Lights: a CSS snippet that comes with the Tokyo theme.\n *\n * It is on while Tokyo is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"tokyo\"], so with any other theme it does nothing.\n *\n * Faint city light at the foot of the dark sidebar, and a low skyline drawn in a single line.\n */\n\n:root[data-appearance=\"tokyo\"] :is(.library-folders, .m-sidebar) {\n  background-image:\n    url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 60' preserveAspectRatio='none'%3E%3Cpath d='M0 60V44h14V30h10v14h8V20h12v24h6V36h10v8h8V12h6V6h4v6h6v32h10V28h14v16h6V34h8v10h12V22h10v22h8V38h10v6h10V30h12v14h14V40h10v20' fill='none' stroke='%2338D8FF' stroke-opacity='.35' stroke-width='1'/%3E%3C/svg%3E\"),\n    radial-gradient(120% 40% at 30% 100%, rgb(255 79 216 / .14), transparent 70%),\n    radial-gradient(90% 30% at 85% 100%, rgb(56 216 255 / .1), transparent 70%);\n  background-repeat: no-repeat;\n  background-position: left bottom, center, center;\n  background-size: 100% 46px, auto, auto;\n}\n",
-            "description": "Faint city light at the foot of the dark sidebar, and a low skyline drawn in a single line.",
-            "name": "City Lights"
-          }
-        ],
-        "version": "1.0.0"
-      },
-      "file": "themes/built-in/tokyo.notebauer-theme",
-      "builtIn": true
-    },
-    {
-      "theme": {
-        "appearance": "light",
-        "author": "notebauer",
-        "colors": {
-          "accent": "#A33129",
-          "background": "#F4EFE6",
-          "gradientEnd": "#EEE8DE",
-          "onAccent": "#FAF7F0",
-          "selection": "#EAD5CC",
-          "sidebar": "#E9E3D8",
-          "symbols": "#938C80",
-          "text": "#242321"
-        },
-        "description": "Washi paper and sumi ink, with a single vermilion seal",
-        "format": 1,
-        "id": "ito",
-        "license": "CC0-1.0",
-        "name": "Itô",
-        "snippets": [
-          {
-            "css": "/* Itô Sumi: a CSS snippet that comes with the Itô theme.\n *\n * It is on while Itô is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"ito\"], so with any other theme it does nothing.\n *\n * Links in a darker ink; the title over a short vermilion brush stroke.\n */\n\n:root[data-appearance=\"ito\"] :is(#live-editor, .side-card-body) .nb-link { color: #8C342C; text-decoration-color: color-mix(in srgb, #8C342C 40%, transparent); text-underline-offset: 3px; }\n:root[data-appearance=\"ito\"] :is(#live-editor, .side-card-body) .nb-link:hover { color: #86251F; }\n:root[data-appearance=\"ito\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .3em;\n  background: linear-gradient(var(--accent), var(--accent)) left bottom / 2.2em 2px no-repeat;\n}\n",
-            "description": "Links in a darker ink; the title over a short vermilion brush stroke.",
-            "name": "Sumi"
-          },
-          {
-            "css": "/* Itô Inks: a CSS snippet that comes with the Itô theme.\n *\n * It is on while Itô is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"ito\"], so with any other theme it does nothing.\n *\n * Card colours in traditional inks: vermilion, persimmon, ochre, matcha, indigo and wisteria.\n */\n\n:root[data-appearance=\"ito\"] [data-color=\"red\"] { --label-color: #A33129; }\n:root[data-appearance=\"ito\"] [data-color=\"orange\"] { --label-color: #C07850; }\n:root[data-appearance=\"ito\"] [data-color=\"yellow\"] { --label-color: #B29A59; }\n:root[data-appearance=\"ito\"] [data-color=\"green\"] { --label-color: #84906B; }\n:root[data-appearance=\"ito\"] [data-color=\"blue\"] { --label-color: #485C76; }\n:root[data-appearance=\"ito\"] [data-color=\"purple\"] { --label-color: #91819F; }\n",
-            "description": "Card colours in traditional inks: vermilion, persimmon, ochre, matcha, indigo and wisteria.",
-            "name": "Inks"
-          }
-        ],
-        "version": "1.0.0"
-      },
-      "file": "themes/built-in/ito.notebauer-theme",
-      "builtIn": true
-    },
-    {
-      "theme": {
-        "appearance": "light",
-        "author": "notebauer",
-        "colors": {
-          "accent": "#9C5466",
-          "background": "#F2F1EF",
-          "gradientEnd": "#ECEAE8",
-          "heading": "#1F2024",
-          "onAccent": "#FAF8F8",
-          "selection": "#EED9DE",
-          "sidebar": "#E8E6E3",
-          "symbols": "#9A9AA2",
-          "text": "#26262A"
-        },
-        "description": "Clear stone and graphite ink, with a vein of rose quartz",
+        "description": "White paper and graphite, nothing else",
         "format": 1,
         "id": "quartz",
         "license": "CC0-1.0",
         "name": "Quartz",
         "snippets": [
           {
-            "css": "/* Quartz Facet: a CSS snippet that comes with the Quartz theme.\n *\n * It is on while Quartz is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"quartz\"], so with any other theme it does nothing.\n *\n * The title over a hairline of rose that clears to nothing.\n */\n\n:root[data-appearance=\"quartz\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .2em;\n  border-bottom: 1px solid transparent;\n  border-image: linear-gradient(90deg, rgb(156 84 102 / .45), transparent 75%) 1;\n}\n",
-            "description": "The title over a hairline of rose that clears to nothing.",
-            "name": "Facet"
+            "css": "/* Quartz Hairline: a CSS snippet that comes with the Quartz theme.\n *\n * It is on while Quartz is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"quartz\"], so with any other theme it does nothing.\n *\n * The title over a plain grey rule; links in ink, lightly underlined.\n */\n\n:root[data-appearance=\"quartz\"] :is(#live-editor, .side-card-body) .nb-heading-1 { padding-bottom: .25em; border-bottom: 1px solid color-mix(in srgb, #1C1C1C 14%, transparent); }\n:root[data-appearance=\"quartz\"] :is(#live-editor, .side-card-body) .nb-link { color: #1C1C1C; text-decoration-color: color-mix(in srgb, #1C1C1C 35%, transparent); text-underline-offset: 3px; }\n",
+            "description": "The title over a plain grey rule; links in ink, lightly underlined.",
+            "name": "Hairline"
           }
         ],
         "version": "1.0.0"
@@ -237,28 +100,60 @@
     },
     {
       "theme": {
+        "appearance": "light",
+        "author": "notebauer",
+        "colors": {
+          "accent": "#4D6B50",
+          "background": "#F4F5F1",
+          "gradientEnd": "#F0F2EC",
+          "heading": "#1C211C",
+          "onAccent": "#F7F8F4",
+          "selection": "#DCE6D7",
+          "sidebar": "#E7EAE3",
+          "symbols": "#CED5CB",
+          "text": "#232823"
+        },
+        "description": "Pale green-grey paper, sumi ink, a touch of moss",
+        "format": 1,
+        "id": "ito",
+        "license": "CC0-1.0",
+        "name": "Itô",
+        "snippets": [
+          {
+            "css": "/* Itô Moss: a CSS snippet that comes with the Itô theme.\n *\n * It is on while Itô is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"ito\"], so with any other theme it does nothing.\n *\n * The title over a short stroke of moss; links lightly underlined.\n */\n\n:root[data-appearance=\"ito\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .3em;\n  border-bottom: 2px solid transparent;\n  border-image: linear-gradient(90deg, #4D6B50 0 40px, transparent 40px) 1;\n}\n:root[data-appearance=\"ito\"] :is(#live-editor, .side-card-body) .nb-link { text-decoration-color: color-mix(in srgb, #4D6B50 40%, transparent); text-underline-offset: 3px; }\n",
+            "description": "The title over a short stroke of moss; links lightly underlined.",
+            "name": "Moss"
+          }
+        ],
+        "version": "1.0.0"
+      },
+      "file": "themes/built-in/ito.notebauer-theme",
+      "builtIn": true
+    },
+    {
+      "theme": {
         "appearance": "dark",
         "author": "notebauer",
         "colors": {
-          "accent": "#D2675C",
-          "background": "#232320",
-          "gradientEnd": "#2A2925",
-          "heading": "#F1E8D5",
-          "onAccent": "#232320",
-          "selection": "#4A2A26",
-          "sidebar": "#1B1B19",
-          "symbols": "#8A857A",
-          "text": "#F1E8D5"
+          "accent": "#D0625A",
+          "background": "#1D1D1F",
+          "gradientEnd": "#1A1A1C",
+          "heading": "#F2F2F2",
+          "onAccent": "#1D1D1F",
+          "selection": "#4B2C2A",
+          "sidebar": "#3A3A3C",
+          "symbols": "#4A4A4D",
+          "text": "#E8E8E8"
         },
-        "description": "The press after dark: black ink for the page, cream text and a printer’s red",
+        "description": "Graphite, soft white text and a printer’s red",
         "format": 1,
         "id": "notebauer-night",
         "license": "CC0-1.0",
         "name": "Notebauer Night",
         "snippets": [
           {
-            "css": "/* Notebauer Night Press: a CSS snippet that comes with the Notebauer Night theme.\n *\n * It is on while Notebauer Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"notebauer-night\"], so with any other theme it does nothing.\n *\n * Headings in a book face; the title over a hairline of printer’s red; links and quotation rules in red.\n */\n\n:root[data-appearance=\"notebauer-night\"] :is(#live-editor, .side-card-body) .nb-heading { font-family: \"Iowan Old Style\", Palatino, Georgia, serif; font-weight: 600; }\n:root[data-appearance=\"notebauer-night\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .2em;\n  border-bottom: 1px solid transparent;\n  border-image: linear-gradient(90deg, #D2675C, transparent 75%) 1;\n}\n:root[data-appearance=\"notebauer-night\"] :is(#live-editor, .side-card-body) .nb-link { color: #D2675C; text-decoration-color: color-mix(in srgb, #D2675C 40%, transparent); text-underline-offset: 3px; }\n:root[data-appearance=\"notebauer-night\"] :is(#live-editor, .side-card-body) .nb-quote { border-left: 2px solid #D2675C; }\n",
-            "description": "Headings in a book face; the title over a hairline of printer’s red; links and quotation rules in red.",
+            "css": "/* Notebauer Night Press: a CSS snippet that comes with the Notebauer Night theme.\n *\n * It is on while Notebauer Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"notebauer-night\"], so with any other theme it does nothing.\n *\n * The title over a hairline of printer’s red that fades out; links lightly underlined.\n */\n\n:root[data-appearance=\"notebauer-night\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .25em;\n  border-bottom: 1px solid transparent;\n  border-image: linear-gradient(90deg, #D0625A, transparent 60%) 1;\n}\n:root[data-appearance=\"notebauer-night\"] :is(#live-editor, .side-card-body) .nb-link { text-decoration-color: color-mix(in srgb, #D0625A 35%, transparent); text-underline-offset: 3px; }\n",
+            "description": "The title over a hairline of printer’s red that fades out; links lightly underlined.",
             "name": "Press"
           }
         ],
@@ -272,58 +167,26 @@
         "appearance": "dark",
         "author": "notebauer",
         "colors": {
-          "accent": "#C9A46A",
-          "background": "#17151D",
-          "gradientEnd": "#1C1922",
-          "heading": "#EADBC0",
-          "onAccent": "#17151D",
-          "selection": "#352C42",
-          "sidebar": "#121017",
-          "symbols": "#847C92",
-          "text": "#E6E0D6"
+          "accent": "#8FA8D0",
+          "background": "#1B1C1F",
+          "gradientEnd": "#191A1D",
+          "heading": "#F0EEEA",
+          "onAccent": "#1B1C1F",
+          "selection": "#2C3647",
+          "sidebar": "#2A2B2F",
+          "symbols": "#45474C",
+          "text": "#E4E2DD"
         },
-        "description": "Dusk: an indigo evening, parchment text, candle-gold links",
-        "format": 1,
-        "id": "vespertine",
-        "license": "CC0-1.0",
-        "name": "Vespertine",
-        "snippets": [
-          {
-            "css": "/* Vespertine Candle: a CSS snippet that comes with the Vespertine theme.\n *\n * It is on while Vespertine is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"vespertine\"], so with any other theme it does nothing.\n *\n * The title in an italic book face over a hairline that fades like candlelight.\n */\n\n:root[data-appearance=\"vespertine\"] :is(#live-editor, .side-card-body) .nb-heading-1 { font-family: \"Iowan Old Style\", Palatino, Georgia, serif; font-style: italic; font-weight: 500; }\n:root[data-appearance=\"vespertine\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .2em;\n  border-bottom: 1px solid transparent;\n  border-image: linear-gradient(90deg, rgb(201 164 106 / .7), transparent 75%) 1;\n}\n",
-            "description": "The title in an italic book face over a hairline that fades like candlelight.",
-            "name": "Candle"
-          }
-        ],
-        "version": "1.0.0"
-      },
-      "file": "themes/built-in/vespertine.notebauer-theme",
-      "builtIn": true
-    },
-    {
-      "theme": {
-        "appearance": "dark",
-        "author": "notebauer",
-        "colors": {
-          "accent": "#9DB8E8",
-          "background": "#0E1526",
-          "gradientEnd": "#16213A",
-          "heading": "#DCC9A0",
-          "onAccent": "#0E1526",
-          "selection": "#29395C",
-          "sidebar": "#0A1020",
-          "symbols": "#6E7C99",
-          "text": "#E2E5EE"
-        },
-        "description": "Oxford blue at midnight, pale stone text, sky-blue links and honey-stone headings",
+        "description": "The book page at night: a serif face on slate, pale-blue links",
         "format": 1,
         "id": "oxford-night",
         "license": "CC0-1.0",
         "name": "Oxford Night",
         "snippets": [
           {
-            "css": "/* Oxford Night Quad: a CSS snippet that comes with the Oxford Night theme.\n *\n * It is on while Oxford Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"oxford-night\"], so with any other theme it does nothing.\n *\n * Headings in a college serif; the title over a fine rule in Oxford blue.\n */\n\n:root[data-appearance=\"oxford-night\"] :is(#live-editor, .side-card-body) .nb-heading { font-family: \"Iowan Old Style\", Palatino, Georgia, serif; font-weight: 600; }\n:root[data-appearance=\"oxford-night\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .2em;\n  border-bottom: 1px solid transparent;\n  border-image: linear-gradient(90deg, rgb(157 184 232 / .5), transparent 75%) 1;\n}\n",
-            "description": "Headings in a college serif; the title over a fine rule in Oxford blue.",
-            "name": "Quad"
+            "css": "/* Oxford Night Book: a CSS snippet that comes with the Oxford Night theme.\n *\n * It is on while Oxford Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"oxford-night\"], so with any other theme it does nothing.\n *\n * The whole card in a book face with a little more leading; quotations set off by a fine rule.\n */\n\n:root[data-appearance=\"oxford-night\"] :is(#live-editor, .side-card-body) .cm-editor:not(.nb-source-mode) .cm-scroller { font-family: \"Iowan Old Style\", Charter, Palatino, Georgia, serif; line-height: 1.62; }\n:root[data-appearance=\"oxford-night\"] :is(#live-editor, .side-card-body) .nb-heading { font-weight: 600; }\n:root[data-appearance=\"oxford-night\"] :is(#live-editor, .side-card-body) .nb-heading-1 { font-size: 1.5em; font-weight: 600; }\n:root[data-appearance=\"oxford-night\"] :is(#live-editor, .side-card-body) .nb-quote { padding-left: .6em; border-left: 1px solid color-mix(in srgb, #E4E2DD 25%, transparent); }\n:root[data-appearance=\"oxford-night\"] :is(#live-editor, .side-card-body) .nb-link { text-decoration-thickness: 1px; text-underline-offset: 3px; }\n",
+            "description": "The whole card in a book face with a little more leading; quotations set off by a fine rule.",
+            "name": "Book"
           }
         ],
         "version": "1.0.0"
@@ -336,136 +199,63 @@
         "appearance": "dark",
         "author": "notebauer",
         "colors": {
-          "accent": "#E08A68",
-          "background": "#1B1614",
-          "gradientEnd": "#2A1A1B",
-          "heading": "#F1D2B6",
-          "onAccent": "#1B1614",
-          "selection": "#4A2D27",
-          "sidebar": "#14100F",
-          "symbols": "#8F7D6D",
-          "text": "#EBDFCE"
+          "accent": "#E8E8E8",
+          "background": "#151515",
+          "gradientEnd": "#131313",
+          "heading": "#F2F2F2",
+          "onAccent": "#151515",
+          "selection": "#353535",
+          "sidebar": "#232323",
+          "symbols": "#3E3E3E",
+          "text": "#DADADA"
         },
-        "description": "The Forum after dark: umber stone into wine, lamplit text, terracotta links",
-        "format": 1,
-        "id": "rome-night",
-        "license": "CC0-1.0",
-        "name": "Rome Night",
-        "snippets": [
-          {
-            "css": "/* Rome Night Inscription: a CSS snippet that comes with the Rome Night theme.\n *\n * It is on while Rome Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"rome-night\"], so with any other theme it does nothing.\n *\n * The title in spaced Roman capitals, as cut in stone.\n */\n\n:root[data-appearance=\"rome-night\"] :is(#live-editor, .side-card-body) .nb-heading-1 { font-variant: small-caps; letter-spacing: .09em; font-weight: 500; }\n",
-            "description": "The title in spaced Roman capitals, as cut in stone.",
-            "name": "Inscription"
-          }
-        ],
-        "version": "1.0.0"
-      },
-      "file": "themes/built-in/rome-night.notebauer-theme",
-      "builtIn": true
-    },
-    {
-      "theme": {
-        "appearance": "dark",
-        "author": "notebauer",
-        "colors": {
-          "accent": "#FF315C",
-          "background": "#12141A",
-          "gradientEnd": "#1B2230",
-          "heading": "#38D8FF",
-          "onAccent": "#FFFFFF",
-          "selection": "#3A1F33",
-          "sidebar": "#0D0F14",
-          "symbols": "#6F7889",
-          "text": "#F3F5F8"
-        },
-        "description": "Tokyo after dark: night charcoal into navy, crimson signage, cyan headings, violet tags",
-        "format": 1,
-        "id": "tokyo-night",
-        "license": "CC0-1.0",
-        "name": "Tokyo Night",
-        "snippets": [
-          {
-            "css": "/* Tokyo Night Signage: a CSS snippet that comes with the Tokyo Night theme.\n *\n * It is on while Tokyo Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"tokyo-night\"], so with any other theme it does nothing.\n *\n * Lit signage: a crimson bar with a faint glow on the title, cyan-underlined links, violet tags and focus rings, a crimson quote bar.\n */\n\n:root[data-appearance=\"tokyo-night\"] :is(#live-editor, .side-card-body) .nb-heading-1 { box-shadow: inset 3px 0 0 #FF315C, -6px 0 12px -6px rgb(255 49 92 / .55); padding-left: .55em; }\n:root[data-appearance=\"tokyo-night\"] :is(#live-editor, .side-card-body) .nb-link { color: #38D8FF; text-decoration: underline 2px #38D8FF; text-underline-offset: 3px; }\n:root[data-appearance=\"tokyo-night\"] :is(#live-editor, .side-card-body) .nb-link:hover { text-shadow: 0 0 10px rgb(56 216 255 / .45); }\n:root[data-appearance=\"tokyo-night\"] .nb-tag:not(.nb-list-marker *) { color: #8B5CFF; background: rgb(139 92 255 / .12); border-color: transparent; }\n:root[data-appearance=\"tokyo-night\"] :is(#live-editor, .side-card-body) .nb-quote { border-left: 2px solid #FF315C; }\n:root[data-appearance=\"tokyo-night\"] :is(#live-editor, .side-card-body) .nb-highlight { background: rgb(255 49 92 / .28); color: inherit; }\n:root[data-appearance=\"tokyo-night\"] :is(#live-editor, .side-card-body) .nb-divider { border-color: #2A3140; }\n:root[data-appearance=\"tokyo-night\"] :focus-visible { outline-color: #8B5CFF; }\n",
-            "description": "Lit signage: a crimson bar with a faint glow on the title, cyan-underlined links, violet tags and focus rings, a crimson quote bar.",
-            "name": "Signage"
-          },
-          {
-            "css": "/* Tokyo Night City Lights: a CSS snippet that comes with the Tokyo Night theme.\n *\n * It is on while Tokyo Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"tokyo-night\"], so with any other theme it does nothing.\n *\n * Faint city light at the foot of the dark sidebar, and a low skyline drawn in a single line.\n */\n\n:root[data-appearance=\"tokyo-night\"] :is(.library-folders, .m-sidebar) {\n  background-image:\n    url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 60' preserveAspectRatio='none'%3E%3Cpath d='M0 60V44h14V30h10v14h8V20h12v24h6V36h10v8h8V12h6V6h4v6h6v32h10V28h14v16h6V34h8v10h12V22h10v22h8V38h10v6h10V30h12v14h14V40h10v20' fill='none' stroke='%2338D8FF' stroke-opacity='.35' stroke-width='1'/%3E%3C/svg%3E\"),\n    radial-gradient(120% 40% at 30% 100%, rgb(255 79 216 / .14), transparent 70%),\n    radial-gradient(90% 30% at 85% 100%, rgb(56 216 255 / .1), transparent 70%);\n  background-repeat: no-repeat;\n  background-position: left bottom, center, center;\n  background-size: 100% 46px, auto, auto;\n}\n",
-            "description": "Faint city light at the foot of the dark sidebar, and a low skyline drawn in a single line.",
-            "name": "City Lights"
-          }
-        ],
-        "version": "1.0.0"
-      },
-      "file": "themes/built-in/tokyo-night.notebauer-theme",
-      "builtIn": true
-    },
-    {
-      "theme": {
-        "appearance": "dark",
-        "author": "notebauer",
-        "colors": {
-          "accent": "#C15B50",
-          "background": "#181817",
-          "gradientEnd": "#20201E",
-          "onAccent": "#181817",
-          "selection": "#392623",
-          "sidebar": "#111110",
-          "symbols": "#85817A",
-          "text": "#E8E3D9"
-        },
-        "description": "Sumi-black paper, warm rice-paper text, a crimson seal",
-        "format": 1,
-        "id": "ito-night",
-        "license": "CC0-1.0",
-        "name": "Itô Night",
-        "snippets": [
-          {
-            "css": "/* Itô Night Sumi: a CSS snippet that comes with the Itô Night theme.\n *\n * It is on while Itô Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"ito-night\"], so with any other theme it does nothing.\n *\n * Links in a darker ink; the title over a short vermilion brush stroke.\n */\n\n:root[data-appearance=\"ito-night\"] :is(#live-editor, .side-card-body) .nb-link { color: #D08376; text-decoration-color: color-mix(in srgb, #D08376 40%, transparent); text-underline-offset: 3px; }\n:root[data-appearance=\"ito-night\"] :is(#live-editor, .side-card-body) .nb-link:hover { color: #D47367; }\n:root[data-appearance=\"ito-night\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .3em;\n  background: linear-gradient(var(--accent), var(--accent)) left bottom / 2.2em 2px no-repeat;\n}\n",
-            "description": "Links in a darker ink; the title over a short vermilion brush stroke.",
-            "name": "Sumi"
-          },
-          {
-            "css": "/* Itô Night Inks: a CSS snippet that comes with the Itô Night theme.\n *\n * It is on while Itô Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"ito-night\"], so with any other theme it does nothing.\n *\n * Card colours in traditional inks: vermilion, persimmon, ochre, matcha, indigo and wisteria.\n */\n\n:root[data-appearance=\"ito-night\"] [data-color=\"red\"] { --label-color: #A33129; }\n:root[data-appearance=\"ito-night\"] [data-color=\"orange\"] { --label-color: #C07850; }\n:root[data-appearance=\"ito-night\"] [data-color=\"yellow\"] { --label-color: #B29A59; }\n:root[data-appearance=\"ito-night\"] [data-color=\"green\"] { --label-color: #84906B; }\n:root[data-appearance=\"ito-night\"] [data-color=\"blue\"] { --label-color: #485C76; }\n:root[data-appearance=\"ito-night\"] [data-color=\"purple\"] { --label-color: #91819F; }\n",
-            "description": "Card colours in traditional inks: vermilion, persimmon, ochre, matcha, indigo and wisteria.",
-            "name": "Inks"
-          }
-        ],
-        "version": "1.0.0"
-      },
-      "file": "themes/built-in/ito-night.notebauer-theme",
-      "builtIn": true
-    },
-    {
-      "theme": {
-        "appearance": "dark",
-        "author": "notebauer",
-        "colors": {
-          "accent": "#D59AA8",
-          "background": "#19191B",
-          "gradientEnd": "#1E1D20",
-          "heading": "#F0E6E9",
-          "onAccent": "#19191B",
-          "selection": "#3B2B31",
-          "sidebar": "#131315",
-          "symbols": "#807D84",
-          "text": "#E5E3E6"
-        },
-        "description": "Smoky quartz: graphite dark, soft white text, rose links",
+        "description": "Black paper and silver, nothing else",
         "format": 1,
         "id": "quartz-night",
         "license": "CC0-1.0",
         "name": "Quartz Night",
         "snippets": [
           {
-            "css": "/* Quartz Night Facet: a CSS snippet that comes with the Quartz Night theme.\n *\n * It is on while Quartz Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"quartz-night\"], so with any other theme it does nothing.\n *\n * The title over a hairline of rose that clears to nothing.\n */\n\n:root[data-appearance=\"quartz-night\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .2em;\n  border-bottom: 1px solid transparent;\n  border-image: linear-gradient(90deg, rgb(213 154 168 / .6), transparent 75%) 1;\n}\n",
-            "description": "The title over a hairline of rose that clears to nothing.",
-            "name": "Facet"
+            "css": "/* Quartz Night Hairline: a CSS snippet that comes with the Quartz Night theme.\n *\n * It is on while Quartz Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"quartz-night\"], so with any other theme it does nothing.\n *\n * The title over a plain grey rule; links in ink, lightly underlined.\n */\n\n:root[data-appearance=\"quartz-night\"] :is(#live-editor, .side-card-body) .nb-heading-1 { padding-bottom: .25em; border-bottom: 1px solid color-mix(in srgb, #DADADA 14%, transparent); }\n:root[data-appearance=\"quartz-night\"] :is(#live-editor, .side-card-body) .nb-link { color: #DADADA; text-decoration-color: color-mix(in srgb, #DADADA 35%, transparent); text-underline-offset: 3px; }\n",
+            "description": "The title over a plain grey rule; links in ink, lightly underlined.",
+            "name": "Hairline"
           }
         ],
         "version": "1.0.0"
       },
       "file": "themes/built-in/quartz-night.notebauer-theme",
+      "builtIn": true
+    },
+    {
+      "theme": {
+        "appearance": "dark",
+        "author": "notebauer",
+        "colors": {
+          "accent": "#93B597",
+          "background": "#181A19",
+          "gradientEnd": "#161817",
+          "heading": "#EEF2ED",
+          "onAccent": "#181A19",
+          "selection": "#2D3A2F",
+          "sidebar": "#262A27",
+          "symbols": "#3D433E",
+          "text": "#DCE2DB"
+        },
+        "description": "Sumi black with a green cast, rice-paper text, moss",
+        "format": 1,
+        "id": "ito-night",
+        "license": "CC0-1.0",
+        "name": "Itô Night",
+        "snippets": [
+          {
+            "css": "/* Itô Night Moss: a CSS snippet that comes with the Itô Night theme.\n *\n * It is on while Itô Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"ito-night\"], so with any other theme it does nothing.\n *\n * The title over a short stroke of moss; links lightly underlined.\n */\n\n:root[data-appearance=\"ito-night\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .3em;\n  border-bottom: 2px solid transparent;\n  border-image: linear-gradient(90deg, #93B597 0 40px, transparent 40px) 1;\n}\n:root[data-appearance=\"ito-night\"] :is(#live-editor, .side-card-body) .nb-link { text-decoration-color: color-mix(in srgb, #93B597 40%, transparent); text-underline-offset: 3px; }\n",
+            "description": "The title over a short stroke of moss; links lightly underlined.",
+            "name": "Moss"
+          }
+        ],
+        "version": "1.0.0"
+      },
+      "file": "themes/built-in/ito-night.notebauer-theme",
       "builtIn": true
     },
     {

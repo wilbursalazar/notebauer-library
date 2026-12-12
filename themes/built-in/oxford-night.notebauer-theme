@@ -2,26 +2,26 @@
   "appearance" : "dark",
   "author" : "notebauer",
   "colors" : {
-    "accent" : "#9DB8E8",
-    "background" : "#0E1526",
-    "gradientEnd" : "#16213A",
-    "heading" : "#DCC9A0",
-    "onAccent" : "#0E1526",
-    "selection" : "#29395C",
-    "sidebar" : "#0A1020",
-    "symbols" : "#6E7C99",
-    "text" : "#E2E5EE"
+    "accent" : "#8FA8D0",
+    "background" : "#1B1C1F",
+    "gradientEnd" : "#191A1D",
+    "heading" : "#F0EEEA",
+    "onAccent" : "#1B1C1F",
+    "selection" : "#2C3647",
+    "sidebar" : "#2A2B2F",
+    "symbols" : "#45474C",
+    "text" : "#E4E2DD"
   },
-  "description" : "Oxford blue at midnight, pale stone text, sky-blue links and honey-stone headings",
+  "description" : "The book page at night: a serif face on slate, pale-blue links",
   "format" : 1,
   "id" : "oxford-night",
   "license" : "CC0-1.0",
   "name" : "Oxford Night",
   "snippets" : [
     {
-      "css" : "/* Oxford Night Quad: a CSS snippet that comes with the Oxford Night theme.\n *\n * It is on while Oxford Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"oxford-night\"], so with any other theme it does nothing.\n *\n * Headings in a college serif; the title over a fine rule in Oxford blue.\n */\n\n:root[data-appearance=\"oxford-night\"] :is(#live-editor, .side-card-body) .nb-heading { font-family: \"Iowan Old Style\", Palatino, Georgia, serif; font-weight: 600; }\n:root[data-appearance=\"oxford-night\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .2em;\n  border-bottom: 1px solid transparent;\n  border-image: linear-gradient(90deg, rgb(157 184 232 / .5), transparent 75%) 1;\n}\n",
-      "description" : "Headings in a college serif; the title over a fine rule in Oxford blue.",
-      "name" : "Quad"
+      "css" : "/* Oxford Night Book: a CSS snippet that comes with the Oxford Night theme.\n *\n * It is on while Oxford Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"oxford-night\"], so with any other theme it does nothing.\n *\n * The whole card in a book face with a little more leading; quotations set off by a fine rule.\n */\n\n:root[data-appearance=\"oxford-night\"] :is(#live-editor, .side-card-body) .cm-editor:not(.nb-source-mode) .cm-scroller { font-family: \"Iowan Old Style\", Charter, Palatino, Georgia, serif; line-height: 1.62; }\n:root[data-appearance=\"oxford-night\"] :is(#live-editor, .side-card-body) .nb-heading { font-weight: 600; }\n:root[data-appearance=\"oxford-night\"] :is(#live-editor, .side-card-body) .nb-heading-1 { font-size: 1.5em; font-weight: 600; }\n:root[data-appearance=\"oxford-night\"] :is(#live-editor, .side-card-body) .nb-quote { padding-left: .6em; border-left: 1px solid color-mix(in srgb, #E4E2DD 25%, transparent); }\n:root[data-appearance=\"oxford-night\"] :is(#live-editor, .side-card-body) .nb-link { text-decoration-thickness: 1px; text-underline-offset: 3px; }\n",
+      "description" : "The whole card in a book face with a little more leading; quotations set off by a fine rule.",
+      "name" : "Book"
     }
   ],
   "version" : "1.0.0"

@@ -2,26 +2,26 @@
   "appearance" : "light",
   "author" : "notebauer",
   "colors" : {
-    "accent" : "#1B3A6B",
-    "background" : "#F1F0EB",
-    "gradientEnd" : "#E6E5DE",
-    "heading" : "#0F1F3D",
-    "onAccent" : "#F3F4F7",
-    "selection" : "#D4DCEA",
-    "sidebar" : "#E5E3DB",
-    "symbols" : "#8B8E97",
-    "text" : "#1E2330"
+    "accent" : "#2E4A72",
+    "background" : "#F7F5F0",
+    "gradientEnd" : "#F3F1EB",
+    "heading" : "#1F1D19",
+    "onAccent" : "#F7F5F0",
+    "selection" : "#DCE3EE",
+    "sidebar" : "#ECE9E2",
+    "symbols" : "#D3CEC4",
+    "text" : "#26241F"
   },
-  "description" : "Cool college stone, Oxford-blue ink and links, a faint parchment warmth",
+  "description" : "A book page: ivory paper, a serif face, ink-blue links",
   "format" : 1,
   "id" : "oxford",
   "license" : "CC0-1.0",
   "name" : "Oxford",
   "snippets" : [
     {
-      "css" : "/* Oxford Quad: a CSS snippet that comes with the Oxford theme.\n *\n * It is on while Oxford is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"oxford\"], so with any other theme it does nothing.\n *\n * Headings in a college serif; the title over a fine rule in Oxford blue.\n */\n\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .nb-heading { font-family: \"Iowan Old Style\", Palatino, Georgia, serif; font-weight: 600; }\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .2em;\n  border-bottom: 1px solid transparent;\n  border-image: linear-gradient(90deg, rgb(27 58 107 / .4), transparent 75%) 1;\n}\n",
-      "description" : "Headings in a college serif; the title over a fine rule in Oxford blue.",
-      "name" : "Quad"
+      "css" : "/* Oxford Book: a CSS snippet that comes with the Oxford theme.\n *\n * It is on while Oxford is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"oxford\"], so with any other theme it does nothing.\n *\n * The whole card in a book face with a little more leading; quotations set off by a fine rule.\n */\n\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .cm-editor:not(.nb-source-mode) .cm-scroller { font-family: \"Iowan Old Style\", Charter, Palatino, Georgia, serif; line-height: 1.62; }\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .nb-heading { font-weight: 600; }\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .nb-heading-1 { font-size: 1.5em; font-weight: 600; }\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .nb-quote { padding-left: .6em; border-left: 1px solid color-mix(in srgb, #26241F 25%, transparent); }\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .nb-link { text-decoration-thickness: 1px; text-underline-offset: 3px; }\n",
+      "description" : "The whole card in a book face with a little more leading; quotations set off by a fine rule.",
+      "name" : "Book"
     }
   ],
   "version" : "1.0.0"

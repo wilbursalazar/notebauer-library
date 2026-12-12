@@ -2,30 +2,26 @@
   "appearance" : "light",
   "author" : "notebauer",
   "colors" : {
-    "accent" : "#A33129",
-    "background" : "#F4EFE6",
-    "gradientEnd" : "#EEE8DE",
-    "onAccent" : "#FAF7F0",
-    "selection" : "#EAD5CC",
-    "sidebar" : "#E9E3D8",
-    "symbols" : "#938C80",
-    "text" : "#242321"
+    "accent" : "#4D6B50",
+    "background" : "#F4F5F1",
+    "gradientEnd" : "#F0F2EC",
+    "heading" : "#1C211C",
+    "onAccent" : "#F7F8F4",
+    "selection" : "#DCE6D7",
+    "sidebar" : "#E7EAE3",
+    "symbols" : "#CED5CB",
+    "text" : "#232823"
   },
-  "description" : "Washi paper and sumi ink, with a single vermilion seal",
+  "description" : "Pale green-grey paper, sumi ink, a touch of moss",
   "format" : 1,
   "id" : "ito",
   "license" : "CC0-1.0",
   "name" : "Itô",
   "snippets" : [
     {
-      "css" : "/* Itô Sumi: a CSS snippet that comes with the Itô theme.\n *\n * It is on while Itô is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"ito\"], so with any other theme it does nothing.\n *\n * Links in a darker ink; the title over a short vermilion brush stroke.\n */\n\n:root[data-appearance=\"ito\"] :is(#live-editor, .side-card-body) .nb-link { color: #8C342C; text-decoration-color: color-mix(in srgb, #8C342C 40%, transparent); text-underline-offset: 3px; }\n:root[data-appearance=\"ito\"] :is(#live-editor, .side-card-body) .nb-link:hover { color: #86251F; }\n:root[data-appearance=\"ito\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .3em;\n  background: linear-gradient(var(--accent), var(--accent)) left bottom / 2.2em 2px no-repeat;\n}\n",
-      "description" : "Links in a darker ink; the title over a short vermilion brush stroke.",
-      "name" : "Sumi"
-    },
-    {
-      "css" : "/* Itô Inks: a CSS snippet that comes with the Itô theme.\n *\n * It is on while Itô is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"ito\"], so with any other theme it does nothing.\n *\n * Card colours in traditional inks: vermilion, persimmon, ochre, matcha, indigo and wisteria.\n */\n\n:root[data-appearance=\"ito\"] [data-color=\"red\"] { --label-color: #A33129; }\n:root[data-appearance=\"ito\"] [data-color=\"orange\"] { --label-color: #C07850; }\n:root[data-appearance=\"ito\"] [data-color=\"yellow\"] { --label-color: #B29A59; }\n:root[data-appearance=\"ito\"] [data-color=\"green\"] { --label-color: #84906B; }\n:root[data-appearance=\"ito\"] [data-color=\"blue\"] { --label-color: #485C76; }\n:root[data-appearance=\"ito\"] [data-color=\"purple\"] { --label-color: #91819F; }\n",
-      "description" : "Card colours in traditional inks: vermilion, persimmon, ochre, matcha, indigo and wisteria.",
-      "name" : "Inks"
+      "css" : "/* Itô Moss: a CSS snippet that comes with the Itô theme.\n *\n * It is on while Itô is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"ito\"], so with any other theme it does nothing.\n *\n * The title over a short stroke of moss; links lightly underlined.\n */\n\n:root[data-appearance=\"ito\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .3em;\n  border-bottom: 2px solid transparent;\n  border-image: linear-gradient(90deg, #4D6B50 0 40px, transparent 40px) 1;\n}\n:root[data-appearance=\"ito\"] :is(#live-editor, .side-card-body) .nb-link { text-decoration-color: color-mix(in srgb, #4D6B50 40%, transparent); text-underline-offset: 3px; }\n",
+      "description" : "The title over a short stroke of moss; links lightly underlined.",
+      "name" : "Moss"
     }
   ],
   "version" : "1.0.0"

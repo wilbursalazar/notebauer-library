@@ -1,0 +1,10 @@
+/* Quartz Hairline: a CSS snippet that comes with the Quartz theme.
+ *
+ * It is on while Quartz is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="quartz"], so with any other theme it does nothing.
+ *
+ * The title over a plain grey rule; links in ink, lightly underlined.
+ */
+
+:root[data-appearance="quartz"] :is(#live-editor, .side-card-body) .nb-heading-1 { padding-bottom: .25em; border-bottom: 1px solid color-mix(in srgb, #1C1C1C 14%, transparent); }
+:root[data-appearance="quartz"] :is(#live-editor, .side-card-body) .nb-link { color: #1C1C1C; text-decoration-color: color-mix(in srgb, #1C1C1C 35%, transparent); text-underline-offset: 3px; }

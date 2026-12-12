@@ -1,0 +1,14 @@
+/* Itô Moss: a CSS snippet that comes with the Itô theme.
+ *
+ * It is on while Itô is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="ito"], so with any other theme it does nothing.
+ *
+ * The title over a short stroke of moss; links lightly underlined.
+ */
+
+:root[data-appearance="ito"] :is(#live-editor, .side-card-body) .nb-heading-1 {
+  padding-bottom: .3em;
+  border-bottom: 2px solid transparent;
+  border-image: linear-gradient(90deg, #4D6B50 0 40px, transparent 40px) 1;
+}
+:root[data-appearance="ito"] :is(#live-editor, .side-card-body) .nb-link { text-decoration-color: color-mix(in srgb, #4D6B50 40%, transparent); text-underline-offset: 3px; }

@@ -3,24 +3,24 @@
   "author" : "notebauer",
   "colors" : {
     "accent" : "#A23A32",
-    "background" : "#FAF7EE",
-    "gradientEnd" : "#F5F1E5",
+    "background" : "#F5F4F0",
+    "gradientEnd" : "#F2F1ED",
     "heading" : "#232320",
     "onAccent" : "#FDFBF5",
     "selection" : "#F0DAD3",
-    "sidebar" : "#F1ECDF",
-    "symbols" : "#A39B8B",
+    "sidebar" : "#EAE9E5",
+    "symbols" : "#DDDDDD",
     "text" : "#232320"
   },
-  "description" : "The press: ivory paper, black ink and a printer’s red",
+  "description" : "Pale paper, black ink and a printer’s red",
   "format" : 1,
   "id" : "notebauer",
   "license" : "CC0-1.0",
   "name" : "Notebauer",
   "snippets" : [
     {
-      "css" : "/* Notebauer Press: a CSS snippet that comes with the Notebauer theme.\n *\n * It is on while Notebauer is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"notebauer\"], so with any other theme it does nothing.\n *\n * Headings in a book face; the title over a hairline of printer’s red; links and quotation rules in red.\n */\n\n:root[data-appearance=\"notebauer\"] :is(#live-editor, .side-card-body) .nb-heading { font-family: \"Iowan Old Style\", Palatino, Georgia, serif; font-weight: 600; }\n:root[data-appearance=\"notebauer\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .2em;\n  border-bottom: 1px solid transparent;\n  border-image: linear-gradient(90deg, #A23A32, transparent 75%) 1;\n}\n:root[data-appearance=\"notebauer\"] :is(#live-editor, .side-card-body) .nb-link { color: #A23A32; text-decoration-color: color-mix(in srgb, #A23A32 40%, transparent); text-underline-offset: 3px; }\n:root[data-appearance=\"notebauer\"] :is(#live-editor, .side-card-body) .nb-quote { border-left: 2px solid #A23A32; }\n",
-      "description" : "Headings in a book face; the title over a hairline of printer’s red; links and quotation rules in red.",
+      "css" : "/* Notebauer Press: a CSS snippet that comes with the Notebauer theme.\n *\n * It is on while Notebauer is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"notebauer\"], so with any other theme it does nothing.\n *\n * The title over a hairline of printer’s red that fades out; links lightly underlined.\n */\n\n:root[data-appearance=\"notebauer\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .25em;\n  border-bottom: 1px solid transparent;\n  border-image: linear-gradient(90deg, #A23A32, transparent 60%) 1;\n}\n:root[data-appearance=\"notebauer\"] :is(#live-editor, .side-card-body) .nb-link { text-decoration-color: color-mix(in srgb, #A23A32 35%, transparent); text-underline-offset: 3px; }\n",
+      "description" : "The title over a hairline of printer’s red that fades out; links lightly underlined.",
       "name" : "Press"
     }
   ],
