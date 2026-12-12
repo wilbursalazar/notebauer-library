@@ -32,11 +32,11 @@ OPTIONAL_THEME_KEYS = {"snippets"}
 MAX_THEME_SNIPPETS = 6
 MAX_SNIPPET_BYTES = 48 * 1024
 WEB_LOAD = re.compile(r"@import|url\(\s*['\"]?\s*(https?:|//)", re.I)
-BUILT_IN = ["pencil", "rome", "fog", "cairo", "oxford", "midnight", "slate", "harbor", "vespers",
+BUILT_IN = ["pencil", "rome", "fog", "cairo", "oxford", "vellum", "midnight", "slate", "harbor", "vespers",
             "rome-night", "cairo-night", "oxford-night", "tokyo-night"]
 # Built-in themes, retired names notebauer maps to them, and words it uses itself.
 RESERVED = set(BUILT_IN) | {
-    "paper", "inkwell", "system", "light", "dark", "porcelain", "dawn", "sage", "charcoal", "corinth", "cossack", "aizome",
+    "paper", "inkwell", "system", "light", "dark", "umbra", "porcelain", "dawn", "sage", "charcoal", "corinth", "cossack", "aizome",
     "terracotta", "lapis", "madder", "ink-gold", "graphite", "deep-teal", "umber-sky", "notebauer",
 }
 ADDON_STATUSES = {"available", "in-development"}

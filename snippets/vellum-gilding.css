@@ -1,0 +1,40 @@
+/* Vellum Gilding: a CSS snippet that comes with the Vellum theme.
+ *
+ * It is on while Vellum is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="vellum"], so with any other theme it does nothing.
+ *
+ * Gold and lapis in the details: gilded highlights, rubric bold, links in blue with gold, tags as small blue seals, a patterned edge to the sidebar.
+ */
+
+/* Highlights as a wash of gold, the text untouched. */
+:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-highlight {
+  background: linear-gradient(transparent 45%, rgb(201 161 59 / .38) 45%);
+  color: inherit;
+}
+
+/* Bold in rubric red, italic in lapis. */
+:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-bold { color: #9E2A1E; }
+:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-italic { color: #1F3F8F; }
+
+/* List marks in gold; links in lapis over a gold rule. */
+:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-list-marker, :root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-list-marker * { color: #B48A2C; }
+:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-link { color: #1F3F8F; text-decoration-color: #C9A13B; text-underline-offset: 3px; }
+
+/* Tags as small lapis seals. */
+:root[data-appearance="vellum"] .nb-tag:not(.nb-list-marker *) {
+  color: #17337A;
+  background: rgb(31 63 143 / .08);
+  border: 1px solid rgb(31 63 143 / .35);
+  border-radius: 999px;
+}
+
+/* The chosen card in the list marked with a lapis band edged in gold. */
+:root[data-appearance="vellum"] #cards.library-cards .library-card[aria-current] {
+  box-shadow: inset 4px 0 0 #1F3F8F, inset 6px 0 0 #C9A13B;
+}
+
+/* The sidebar's edge: a narrow lapis band patterned in gold. */
+:root[data-appearance="vellum"] .library-folders {
+  border-right: 5px solid #1F3F8F;
+  border-image: repeating-linear-gradient(180deg, #1F3F8F 0 6px, #C9A13B 6px 8px) 5;
+}

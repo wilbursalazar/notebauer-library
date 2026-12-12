@@ -1,0 +1,66 @@
+/* Vellum Illumination: a CSS snippet that comes with the Vellum theme.
+ *
+ * It is on while Vellum is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="vellum"], so with any other theme it does nothing.
+ *
+ * The page as an illuminated leaf: a lapis border patterned in gold, a jewelled medallion before the title, headings in ultramarine, the text in a clear book face.
+ */
+
+/* A clean leaf of vellum, faintly darker at the edges. */
+:root[data-appearance="vellum"] #writing-pane {
+  background-image: radial-gradient(ellipse 130% 100% at 50% 45%, transparent 60%, rgb(140 100 40 / .10) 100%);
+}
+
+/* The page framed by a lapis band patterned with gold, inside a fine gold rule. */
+:root[data-appearance="vellum"] #live-editor .cm-editor {
+  border: 9px solid #1F3F8F;
+  border-image: repeating-linear-gradient(45deg, #1F3F8F 0 7px, #C9A13B 7px 9px, #2B4FA6 9px 16px, #C9A13B 16px 18px) 9;
+  outline: 1px solid #C9A13B;
+  outline-offset: -13px;
+}
+
+/* The text in a clear book face, comfortably spaced. */
+:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .cm-content {
+  font-family: "Iowan Old Style", "Palatino", "Book Antiqua", Georgia, serif;
+  line-height: 1.6;
+}
+
+/* Headings in ultramarine, in the same book face. */
+:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-heading {
+  font-family: "Iowan Old Style", "Palatino", "Book Antiqua", Georgia, serif;
+  color: #17337A;
+}
+:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-heading-1 {
+  letter-spacing: .02em;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  border-image: linear-gradient(90deg, #C9A13B, #1F3F8F 50%, transparent) 1;
+}
+
+/* Before the top heading, a jewelled medallion: a gold fleuron on lapis sown with gold stars, ruled in gold. */
+:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-heading-1::before {
+  content: "❦";
+  display: inline-block;
+  vertical-align: .08em;
+  width: 1.35em;
+  height: 1.35em;
+  margin-right: .35em;
+  line-height: 1.35em;
+  text-align: center;
+  font-size: .9em;
+  color: #F2D27A;
+  background:
+    radial-gradient(circle, rgb(242 210 122 / .6) 0 1px, transparent 1.5px) 0 0 / 7px 7px,
+    radial-gradient(circle, rgb(242 210 122 / .35) 0 1px, transparent 1.5px) 3.5px 3.5px / 7px 7px,
+    linear-gradient(135deg, #2B4FA6, #17337A);
+  border: 2px solid #C9A13B;
+  outline: 1px solid #9E2A1E;
+  outline-offset: 1px;
+  border-radius: 3px;
+  text-shadow: 0 1px 0 #0E1F4D;
+}
+
+/* Second-level headings in lapis small caps after a gold leaf; third-level in rubric red. */
+:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-heading-2 { font-variant: small-caps; letter-spacing: .05em; }
+:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-heading-2::before { content: "❧ "; color: #B48A2C; }
+:root[data-appearance="vellum"] :is(#live-editor, .side-card-body) .nb-heading-3 { color: #9E2A1E; font-variant: small-caps; letter-spacing: .05em; }
