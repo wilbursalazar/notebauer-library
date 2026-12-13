@@ -202,7 +202,7 @@ def collect():
                                e["theme"]["name"].lower()))
 
     addons = []
-    for path in sorted((ROOT / "addons").glob("*.json")):
+    for path in sorted(p for p in (ROOT / "addons").glob("*.json") if p.name != "catalog.json"):
         addon = load_json(path, problems)
         if not isinstance(addon, dict):
             continue
@@ -218,13 +218,72 @@ def collect():
         if not found:
             addons.append({k: addon.get(k) for k in ("id", "name", "summary", "details", "status", "minimumVersion")})
 
+    community, releases = community_addons(problems)
+
     decks = []
     for folder in sorted(p for p in (ROOT / "decks").glob("*") if p.is_dir()):
         # The deck format arrives with the Flashcards add-on; until then decks can't be accepted.
         problems.append(f"{rel(folder)}: shared decks open once the Flashcards add-on can install them.")
 
-    catalog = {"format": FORMAT, "themes": themes, "addons": addons, "decks": decks}
-    return catalog, problems
+    catalog = {"format": FORMAT, "themes": themes, "addons": addons, "community": community, "decks": decks}
+    return catalog, problems, releases
+
+
+ADDON_ID_RE = re.compile(r"^[a-z][a-z0-9-]{0,47}$")
+ADDON_VERSION_RE = re.compile(r"^\d{1,8}\.\d{1,8}\.\d{1,8}$")
+MAX_ADDON_CODE = 2 * 1024 * 1024  # notebauer's own limit (packages/core/src/addons.ts)
+FILE_ACTIONS = {"openCsv", "saveCsv", "openXlsx", "saveXlsx", "openDocument", "saveDocument"}
+
+
+def community_addons(problems):
+    """Community add-ons: addons/<id>/manifest.json + main.js (+ README.md). The app installs them from
+    addons/catalog.json and checks each main.js against its sha256 before writing it to the vault."""
+    import hashlib
+    listing, releases = [], []
+    for folder in sorted(p for p in (ROOT / "addons").glob("*") if p.is_dir()):
+        found = []
+        manifest = load_json(folder / "manifest.json", problems) if (folder / "manifest.json").exists() else None
+        if not isinstance(manifest, dict):
+            problems.append(f"{rel(folder)}: needs a manifest.json object.")
+            continue
+        code_path = folder / "main.js"
+        code = code_path.read_bytes() if code_path.exists() else b""
+        if not code.strip():
+            found.append("main.js is missing or empty.")
+        elif len(code) > MAX_ADDON_CODE:
+            found.append("main.js is larger than 2 MB.")
+        if not isinstance(manifest.get("id"), str) or not ADDON_ID_RE.match(manifest["id"]):
+            found.append("The id must be lower-case letters, digits and hyphens.")
+        elif manifest["id"] != folder.name:
+            found.append("The folder name must match the id.")
+        for key in ("name", "description"):
+            if not isinstance(manifest.get(key), str) or not manifest[key].strip():
+                found.append(f'"{key}" is missing.')
+        if not isinstance(manifest.get("version"), str) or not ADDON_VERSION_RE.match(manifest["version"]):
+            found.append("The version must look like 1.0.0.")
+        if manifest.get("apiVersion") not in (1, 2):
+            found.append("apiVersion must be 1 or 2.")
+        permissions = manifest.get("permissions", {})
+        if not isinstance(permissions, dict):
+            found.append("permissions must be an object.")
+        elif not set(permissions.get("files", [])) <= FILE_ACTIONS:
+            found.append("Unknown file permission.")
+        if any(p.is_dir() for p in folder.iterdir()):
+            found.append("An add-on folder holds files only (manifest.json, main.js, README.md).")
+        problems += [f"{rel(folder)}: {p}" for p in found]
+        if found:
+            continue
+        digest = hashlib.sha256(code).hexdigest()
+        releases.append({"manifest": manifest, "sha256": digest})
+        listing.append({
+            "id": manifest["id"], "name": manifest["name"], "version": manifest["version"],
+            "description": manifest["description"], "apiVersion": manifest["apiVersion"],
+            "permissions": permissions, "sha256": digest,
+            "readme": rel(folder / "README.md") if (folder / "README.md").exists() else None,
+        })
+    listing.sort(key=lambda e: e["name"].lower())
+    releases.sort(key=lambda e: e["manifest"]["name"].lower())
+    return listing, releases
 
 
 def changed_outside_open_paths():
@@ -239,7 +298,7 @@ def changed_outside_open_paths():
 
 def main():
     command = sys.argv[1] if len(sys.argv) > 1 else "check"
-    catalog, problems = collect()
+    catalog, problems, releases = collect()
     if "--changed" in sys.argv:
         outside = changed_outside_open_paths()
         if outside:
@@ -253,7 +312,7 @@ def main():
         for problem in problems:
             print("  •", problem)
         sys.exit(1)
-    print(f"✓ {len(catalog['themes'])} themes, {len(catalog['addons'])} add-ons, {len(catalog['decks'])} decks pass the checks.")
+    print(f"✓ {len(catalog['themes'])} themes, {len(catalog['addons'])} official and {len(catalog['community'])} community add-ons, {len(catalog['decks'])} decks pass the checks.")
     if command == "build":
         old = None
         target = ROOT / "catalog.json"
@@ -265,9 +324,12 @@ def main():
             import datetime
             catalog["updated"] = datetime.date.today().isoformat()
         ordered = {"format": catalog["format"], "updated": catalog["updated"], "themes": catalog["themes"],
-                   "addons": catalog["addons"], "decks": catalog["decks"]}
+                   "addons": catalog["addons"], "community": catalog["community"], "decks": catalog["decks"]}
         target.write_text(json.dumps(ordered, indent=2, ensure_ascii=False, sort_keys=False) + "\n", encoding="utf-8")
-        print("Wrote catalog.json")
+        # What the app installs from: manifests and checksums only (packages/core/src/addon-catalog.ts).
+        (ROOT / "addons" / "catalog.json").write_text(
+            json.dumps({"format": 1, "addons": releases}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        print("Wrote catalog.json and addons/catalog.json")
 
 
 if __name__ == "__main__":

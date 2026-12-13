@@ -1,0 +1,200 @@
+{
+  "format": 1,
+  "addons": [
+    {
+      "manifest": {
+        "id": "quick-capture",
+        "name": "Daily Inbox",
+        "version": "1.0.1",
+        "apiVersion": 2,
+        "description": "Save timestamped notes and tasks to a local daily inbox from the command palette."
+      },
+      "sha256": "be4cad8c89fe2b0fbc98f963a58caadc66abe043dfadaec644c72a0210903bd3"
+    },
+    {
+      "manifest": {
+        "id": "duplicate-review",
+        "name": "Duplicate Review",
+        "version": "1.0.0",
+        "apiVersion": 1,
+        "description": "Compare cards with matching titles in a new review card. Originals stay unchanged."
+      },
+      "sha256": "964aeba684d9efdc27819d527265e8a8d4535b4a976a2372384c56c6c19eb876"
+    },
+    {
+      "manifest": {
+        "id": "omni-search",
+        "name": "Enhanced Search",
+        "version": "1.1.0",
+        "apiVersion": 2,
+        "description": "Search saved cards and manuscripts by phrase, tag, folder or type. Browse ranked matches and surrounding lines offline."
+      },
+      "sha256": "f61b4ef5e9145375264d25e12f5dfdad953a90efa56aee646677aec8e5d4326a"
+    },
+    {
+      "manifest": {
+        "id": "evidence-matrix",
+        "name": "Evidence Matrix",
+        "version": "1.0.0",
+        "apiVersion": 2,
+        "description": "Compare passages by theme across research notes, a folder or a tag. Create a linked comparison table or save a CSV worksheet.",
+        "permissions": {
+          "files": [
+            "saveCsv"
+          ]
+        }
+      },
+      "sha256": "d4e71db98c9ba9163128a1c79ffefa503f75ddf8d19c5e33a341d11af5e4a775"
+    },
+    {
+      "manifest": {
+        "id": "instapaper",
+        "name": "Instapaper",
+        "version": "1.0.1",
+        "apiVersion": 2,
+        "description": "Sync bookmarks into cards. Generate a personal token in Instapaper Applications. Edited cards and remote deletions are preserved locally.",
+        "permissions": {
+          "network": [
+            "www.instapaper.com"
+          ],
+          "credential": "instapaper"
+        }
+      },
+      "sha256": "a129d28276622a98db97ed7ae3761ebd3b98fcd5af9a824abf28d03c33b040dd"
+    },
+    {
+      "manifest": {
+        "id": "link-review",
+        "name": "Link Review",
+        "version": "1.0.0",
+        "apiVersion": 2,
+        "description": "Find missing wiki links, ambiguous card names and cards with no incoming links. Review locally or save a CSV report.",
+        "permissions": {
+          "files": [
+            "saveCsv"
+          ]
+        }
+      },
+      "sha256": "afe9b2d017dc0312aebd96acecc1cfdc4b2f1310a042bb0f4d7e1dc6d619fcf5"
+    },
+    {
+      "manifest": {
+        "id": "notion-excel",
+        "name": "Notion / Excel",
+        "version": "1.2.0",
+        "apiVersion": 2,
+        "description": "Import shared Notion pages with a read token. Exchange tables as Excel workbooks or UTF-8 CSV without a token.",
+        "permissions": {
+          "network": [
+            "api.notion.com"
+          ],
+          "credential": "notion",
+          "files": [
+            "openCsv",
+            "saveCsv",
+            "openXlsx",
+            "saveXlsx"
+          ]
+        }
+      },
+      "sha256": "ddd1dbff22486a2333c343577114d6c8414841cc269fd8ef16d16fb2284f4ccf"
+    },
+    {
+      "manifest": {
+        "id": "open-library",
+        "name": "Open Library",
+        "version": "1.0.0",
+        "apiVersion": 2,
+        "description": "Search Open Library and create a book card from a selected work.",
+        "permissions": {
+          "network": [
+            "openlibrary.org"
+          ]
+        }
+      },
+      "sha256": "a03c4bdb655b9713a5fb8e4c29d7b30875d4a6b725b7917ab580c19c833b67a2"
+    },
+    {
+      "manifest": {
+        "id": "pandoc",
+        "name": "Pandoc",
+        "version": "1.0.0",
+        "apiVersion": 2,
+        "description": "Import Word and OpenDocument files as cards or export cards to DOCX and ODT. Requires local Pandoc. Embedded images are not transferred.",
+        "permissions": {
+          "files": [
+            "openDocument",
+            "saveDocument"
+          ]
+        }
+      },
+      "sha256": "4fb78be53881bc723abe40a1e881f9224f0e3031ab06193e54f35272928f843e"
+    },
+    {
+      "manifest": {
+        "id": "readwise",
+        "name": "Readwise",
+        "version": "1.0.0",
+        "apiVersion": 2,
+        "description": "Save a book’s Readwise highlights and notes as a card. Get a token from readwise.io/access_token.",
+        "permissions": {
+          "network": [
+            "readwise.io"
+          ],
+          "credential": "readwise"
+        }
+      },
+      "sha256": "0ea8d57ae54dd32482201eb4a3682a170f5ee10f13e62f75ac7cf9f0e9c183fc"
+    },
+    {
+      "manifest": {
+        "id": "task-roundup",
+        "name": "Task Roundup",
+        "version": "1.1.0",
+        "apiVersion": 2,
+        "description": "Collect open Markdown tasks by source or sort them into a dated agenda with links to the original cards."
+      },
+      "sha256": "f6636f21801d4ac700fa3c78fc5ac7dace4f3faaba78f9cd39f2233d76c353b4"
+    },
+    {
+      "manifest": {
+        "id": "wikipedia",
+        "name": "Wikipedia",
+        "version": "1.1.1",
+        "apiVersion": 2,
+        "description": "Search English Wikipedia and save the full article text with section headings and a source link.",
+        "permissions": {
+          "network": [
+            "en.wikipedia.org"
+          ]
+        }
+      },
+      "sha256": "c80ed8b8388da66f1f0418017daea7567275e60837775059d1c41c34c66c773e"
+    },
+    {
+      "manifest": {
+        "id": "workspace-templates",
+        "name": "Workspace Templates",
+        "version": "1.0.0",
+        "apiVersion": 1,
+        "description": "Add Compare sources, Recall practice, Decision record and Weekly review to the new card picker."
+      },
+      "sha256": "3818b4ef44352618c41c4603f641b18b789d4333ff787a0fe49cbe3c7a8fcdd0"
+    },
+    {
+      "manifest": {
+        "id": "zotero-reading-list",
+        "name": "Zotero Reading List",
+        "version": "1.0.0",
+        "apiVersion": 2,
+        "description": "Turn a Zotero CSV export into an offline reading checklist with optional abstracts and DOI links.",
+        "permissions": {
+          "files": [
+            "openCsv"
+          ]
+        }
+      },
+      "sha256": "b62527b7ece2c1f353bf899f31dfa6be63827e087547fcbd4758726b080cfe62"
+    }
+  ]
+}

@@ -13,12 +13,14 @@ Everything here is free. Anyone can contribute, and every item and every change 
 | `themes/` | Colour themes, one `.notebauer-theme` file each | Anyone |
 | `themes/built-in/` | The themes that come with notebauer | notebauer |
 | `addons/` | Official add-ons: features inside notebauer, off until you switch them on | notebauer |
+| `addons/<id>/` | Community add-ons: a `manifest.json`, a `main.js` and a README each. notebauer installs them from **Settings ▸ Add-ons** and checks every `main.js` against the checksum in `addons/catalog.json` | Maintainer |
 | `snippets/` | CSS snippets to copy into your vault's `Notebauer/Snippets` folder (the snippets that come with the built-in themes; a theme file can carry its snippets in a `snippets` list, so they install and switch with the theme) | Maintainer |
 | `decks/` | Shared study decks (arriving with the Flashcards add-on) | Anyone |
 | `catalog.json` | The list notebauer and the website read; rebuilt automatically | The robot |
 
-Library items are content, never code: a theme is colours and words. notebauer checks each file
-again before installing it.
+Themes and decks are content, never code: a theme is colours and words. notebauer checks each file
+again before installing it. Community add-ons are code, so only the maintainer adds them; they run in
+a sandbox inside notebauer with no network or files except what their manifest declares and you allow.
 
 ## Share a theme
 
@@ -68,7 +70,7 @@ again before installing it.
 
 ## For the maintainer
 
-- `python3 scripts/library.py check` checks everything; `build` also rewrites `catalog.json`
+- `python3 scripts/library.py check` checks everything; `build` also rewrites `catalog.json` and `addons/catalog.json`
   (the **Publish** workflow does that after every merge).
 - Merge a submission only when **Files changed** are inside `themes/` or `decks/`. The **Check** robot
   warns when they aren't.
