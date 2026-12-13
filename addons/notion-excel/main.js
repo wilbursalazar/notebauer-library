@@ -58,12 +58,12 @@ module.exports.onload = async nb => {
           const title = await nb.ui.prompt('New card title');
           if (!title) return;
           if (/[\\/:*?"<>|]/.test(title)) return nb.ui.notice('Choose a title without filename separators or special characters.');
-          const escape = value => value.trim().replace(/\r\n?|\n/g, ' ').replace(/[\\`*_{}[\]<>!|~$]/g, '\\$&');
-          const line = row => '| ' + row.map(escape).join(' | ') + ' |';
+          const escape = value => value.trim().replace(/[\\`*_{}[\]<>!|~$]/g, '\\$&');
+          const line = row => '| ' + row.map(value => escape(value).replace(/\r\n?|\n/g, '<br>')).join(' | ') + ' |';
           const table = rows.map(line);
           table.splice(1, 0, '| ' + rows[0].map(() => '---').join(' | ') + ' |');
           const markdown = table.join('\n');
-          await nb.tables.parse(markdown);
+          if (!await nb.tables.parse(markdown)) return nb.ui.notice('Check that each row has the same number of columns.');
           const path = await nb.vault.create(title + '.md', '# ' + escape(title) + '\n\n' + markdown + '\n');
           await nb.ui.notice('Created ' + path);
         } catch (error) { await nb.ui.notice(error.message); }
@@ -93,7 +93,7 @@ module.exports.onload = async nb => {
           if (!block) return;
           const table = await nb.tables.parse(block);
           if (!table) return nb.ui.notice('The table needs a header and divider row.');
-          const rows = [table.header, ...table.rows].map(row => row.map(cell => cell.replace(/\\([\\`*_{}[\]<>!|~$])/g, '$1')));
+          const rows = [table.header, ...table.rows].map(row => row.map(cell => cell.replace(/(?<!\\)<br\s*\/?>/gi, '\n').replace(/\\([\\`*_{}[\]<>!|~$])/g, '$1')));
           const saved = excel ? await nb.files.saveXlsx(rows) : await nb.files.saveCsv(rows);
           if (saved) await nb.ui.notice(excel ? 'Saved the Excel workbook.' : 'Saved the CSV file.');
         } catch (error) { await nb.ui.notice(error.message); }
