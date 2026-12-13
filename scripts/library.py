@@ -4,6 +4,7 @@
     python3 scripts/library.py check            check everything (what the robot runs on submissions)
     python3 scripts/library.py check --changed  also list files a submission touches outside themes/ and decks/
     python3 scripts/library.py build            check, then write catalog.json
+    python3 scripts/library.py zips <folder>    write each deck as <folder>/<id>.zip (for notebauer.com/download/decks/)
 
 The theme rules are the same ones notebauer itself applies before installing
 (Sources/Core/ThemeFile.swift in the app), so a theme that passes here installs there.
@@ -164,6 +165,86 @@ def load_json(path, problems):
         return None
 
 
+# A deck is content, never code: Markdown cards in one folder (the deck; subfolders are subdecks), plus deck.json.
+DECK_KEYS = {"format", "id", "name", "folder", "version", "author", "license", "language", "description", "cards"}
+MAX_DECK_CARDS = 5000
+MAX_CARD_BYTES = 32 * 1024
+FLASHCARD = re.compile(r"^[ \t]*%%[ \t]*back[ \t]*%%[ \t]*$|\{\{c\d+::", re.M)
+UNSAFE_CARD = re.compile(r"<\s*(script|iframe|object|embed|style|link|meta)\b|javascript:|\bon[a-z]+\s*=", re.I)
+SAFE_NAME = re.compile(r"^[^/\\:*?\"<>|\x00-\x1f.][^/\\:*?\"<>|\x00-\x1f]{0,99}$")
+
+
+def deck_problems(folder):
+    where = rel(folder)
+    meta_path = folder / "deck.json"
+    if not meta_path.is_file():
+        return [f"{where}: needs a deck.json."]
+    try:
+        meta = json.loads(meta_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as error:
+        return [f"{where}/deck.json: not valid JSON ({error})."]
+    found = []
+    if not isinstance(meta, dict) or set(meta) != DECK_KEYS:
+        return [f"{where}/deck.json: needs exactly these keys: {', '.join(sorted(DECK_KEYS))}."]
+    if meta["format"] != 1:
+        found.append("format must be 1.")
+    if meta["id"] != folder.name or not ID_RE.match(str(meta["id"])):
+        found.append("id must be lowercase letters, digits and dashes, and match the folder name.")
+    for key in ("name", "folder", "author", "description", "language"):
+        if not isinstance(meta[key], str) or not meta[key].strip() or len(meta[key]) > (600 if key == "description" else 80):
+            found.append(f"{key} must be a short text.")
+    if isinstance(meta["folder"], str) and not SAFE_NAME.match(meta["folder"]):
+        found.append("folder must be a plain folder name.")
+    if not isinstance(meta["version"], str) or not VERSION_RE.match(meta["version"]):
+        found.append("version must look like 1.0.0.")
+    if meta["license"] not in LICENSES:
+        found.append(f"The licence must be one of {', '.join(LICENSES)}.")
+    entries = [p for p in folder.rglob("*") if p.is_file() and p.name != ".DS_Store"]
+    cards = 0
+    for path in entries:
+        inside = path.relative_to(folder)
+        if path == meta_path:
+            continue
+        if inside.parts[0] != meta.get("folder") or path.suffix != ".md":
+            found.append(f"{inside.as_posix()}: only .md cards, inside the folder {meta.get('folder')!r}.")
+            continue
+        if not all(SAFE_NAME.match(part) for part in inside.parts):
+            found.append(f"{inside.as_posix()}: use plain file and folder names.")
+        if path.stat().st_size > MAX_CARD_BYTES:
+            found.append(f"{inside.as_posix()}: a card can be at most 32 KB.")
+            continue
+        try:
+            text = path.read_text(encoding="utf-8")
+        except (OSError, UnicodeDecodeError):
+            found.append(f"{inside.as_posix()}: must be UTF-8 text.")
+            continue
+        if UNSAFE_CARD.search(text):
+            found.append(f"{inside.as_posix()}: cards can't contain scripts, embeds or HTML event handlers.")
+        if not FLASHCARD.search(text):
+            found.append(f"{inside.as_posix()}: not a flashcard (needs a %% back %% line or a {{{{c1::…}}}} cloze).")
+        cards += 1
+    if not cards or cards > MAX_DECK_CARDS:
+        found.append(f"a deck needs 1 to {MAX_DECK_CARDS} cards.")
+    elif meta["cards"] != cards:
+        found.append(f"deck.json says {meta['cards']} cards but the folder has {cards}.")
+    return [f"{where}: {problem}" for problem in found]
+
+
+def write_deck_zips(target):
+    """One zip per deck holding its card folder, with fixed timestamps so rebuilding gives the same bytes."""
+    import zipfile
+    target.mkdir(parents=True, exist_ok=True)
+    for folder in sorted(p for p in (ROOT / "decks").glob("*") if p.is_dir()):
+        meta = json.loads((folder / "deck.json").read_text(encoding="utf-8"))
+        out = target / f"{meta['id']}.zip"
+        with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as archive:
+            for path in sorted((folder / meta["folder"]).rglob("*.md")):
+                info = zipfile.ZipInfo(path.relative_to(folder).as_posix(), date_time=(2026, 1, 1, 0, 0, 0))
+                info.external_attr = 0o644 << 16
+                archive.writestr(info, path.read_bytes(), zipfile.ZIP_DEFLATED)
+        print("Wrote", out)
+
+
 def rel(path):
     return path.relative_to(ROOT).as_posix()
 
@@ -222,8 +303,12 @@ def collect():
 
     decks = []
     for folder in sorted(p for p in (ROOT / "decks").glob("*") if p.is_dir()):
-        # The deck format arrives with the Flashcards add-on; until then decks can't be accepted.
-        problems.append(f"{rel(folder)}: shared decks open once the Flashcards add-on can install them.")
+        found = deck_problems(folder)
+        problems += found
+        if not found:
+            meta = json.loads((folder / "deck.json").read_text(encoding="utf-8"))
+            decks.append({k: meta[k] for k in ("id", "name", "author", "license", "version", "description", "cards")}
+                         | {"download": f"https://notebauer.com/download/decks/{meta['id']}.zip"})
 
     catalog = {"format": FORMAT, "themes": themes, "addons": addons, "community": community, "decks": decks}
     return catalog, problems, releases
@@ -313,6 +398,11 @@ def main():
             print("  •", problem)
         sys.exit(1)
     print(f"✓ {len(catalog['themes'])} themes, {len(catalog['addons'])} official and {len(catalog['community'])} community add-ons, {len(catalog['decks'])} decks pass the checks.")
+    if command == "zips":
+        if len(sys.argv) < 3:
+            sys.exit("Say where: python3 scripts/library.py zips <folder>")
+        write_deck_zips(Path(sys.argv[2]))
+        return
     if command == "build":
         old = None
         target = ROOT / "catalog.json"

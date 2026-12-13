@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "catholic-canon",
+  "name": "The 73-Book Canon",
+  "folder": "The 73-Book Canon",
+  "version": "1.0.0",
+  "author": "notebauer",
+  "license": "CC-BY-4.0",
+  "language": "en",
+  "description": "Every book of the Catholic Bible in order, both ways: name to place and contents, contents to name. Plus how the canon was received, from the Septuagint and Athanasius to Hippo, Florence and Trent.",
+  "cards": 90
+}

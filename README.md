@@ -15,7 +15,7 @@ Everything here is free. Anyone can contribute, and every item and every change 
 | `addons/` | Official add-ons: features inside notebauer, off until you switch them on | notebauer |
 | `addons/<id>/` | Community add-ons: a `manifest.json`, a `main.js` and a README each. notebauer installs them from **Settings ▸ Add-ons** and checks every `main.js` against the checksum in `addons/catalog.json` | Maintainer |
 | `snippets/` | CSS snippets to copy into your vault's `Notebauer/Snippets` folder (the snippets that come with the built-in themes; a theme file can carry its snippets in a `snippets` list, so they install and switch with the theme) | Maintainer |
-| `decks/` | Shared study decks (arriving with the Flashcards add-on) | Anyone |
+| `decks/` | Shared study decks for the Flashcards add-on: a folder of cards and a `deck.json` each ([format](decks/README.md)) | Anyone |
 | `catalog.json` | The list notebauer and the website read; rebuilt automatically | The robot |
 
 Themes and decks are content, never code: a theme is colours and words. notebauer checks each file
