@@ -535,6 +535,16 @@
       "description": "From the apostles to the Council of Chalcedon (451): the Fathers, the first four councils, the heresies they answered, the persecutions, the early writings, and the key dates.",
       "cards": 63,
       "download": "https://notebauer.com/download/decks/early-christianity.zip"
+    },
+    {
+      "id": "ecumenical-councils",
+      "name": "The 21 Ecumenical Councils",
+      "author": "notebauer",
+      "license": "CC-BY-4.0",
+      "version": "1.0.0",
+      "description": "Every ecumenical council the Catholic Church counts, Nicaea (325) to Vatican II (1965), both ways: name to number, date, pope and what it decided, and back again.",
+      "cards": 28,
+      "download": "https://notebauer.com/download/decks/ecumenical-councils.zip"
     }
   ]
 }

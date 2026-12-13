@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "ecumenical-councils",
+  "name": "The 21 Ecumenical Councils",
+  "folder": "The 21 Ecumenical Councils",
+  "version": "1.0.0",
+  "author": "notebauer",
+  "license": "CC-BY-4.0",
+  "language": "en",
+  "description": "Every ecumenical council the Catholic Church counts, Nicaea (325) to Vatican II (1965), both ways: name to number, date, pope and what it decided, and back again.",
+  "cards": 28
+}
