@@ -307,7 +307,7 @@ def collect():
         problems += found
         if not found:
             meta = json.loads((folder / "deck.json").read_text(encoding="utf-8"))
-            decks.append({k: meta[k] for k in ("id", "name", "author", "license", "version", "description", "cards")}
+            decks.append({k: meta[k] for k in ("id", "name", "folder", "author", "license", "version", "description", "cards")}
                          | {"download": f"https://notebauer.com/download/decks/{meta['id']}.zip"})
 
     catalog = {"format": FORMAT, "themes": themes, "addons": addons, "community": community, "decks": decks}

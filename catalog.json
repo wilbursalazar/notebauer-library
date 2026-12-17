@@ -539,6 +539,7 @@
     {
       "id": "catholic-canon",
       "name": "The 73-Book Canon",
+      "folder": "The 73-Book Canon",
       "author": "notebauer",
       "license": "CC-BY-4.0",
       "version": "1.0.0",
@@ -549,6 +550,7 @@
     {
       "id": "early-christianity",
       "name": "Early Christianity",
+      "folder": "Early Christianity",
       "author": "notebauer",
       "license": "CC-BY-4.0",
       "version": "1.0.0",
@@ -559,6 +561,7 @@
     {
       "id": "ecumenical-councils",
       "name": "The 21 Ecumenical Councils",
+      "folder": "The 21 Ecumenical Councils",
       "author": "notebauer",
       "license": "CC-BY-4.0",
       "version": "1.0.0",
