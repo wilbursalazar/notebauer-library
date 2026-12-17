@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-17",
   "themes": [
     {
       "theme": {
@@ -467,6 +467,16 @@
       "readme": "addons/readwise/README.md"
     },
     {
+      "id": "researchers-workshop",
+      "name": "Researcher’s Workshop",
+      "version": "1.0.0",
+      "description": "Use @ to cite a library source, /citation to add one and Update Bibliography to collect typed and Zotero sources. Needs Notebauer 1.0.20 or later on Mac, Windows or Linux.",
+      "apiVersion": 2,
+      "permissions": {},
+      "sha256": "63a65ca45e135f7fa768426f82dd1cfdb1e592e7eaafdd5fd850215fb5ee7c71",
+      "readme": "addons/researchers-workshop/README.md"
+    },
+    {
       "id": "task-roundup",
       "name": "Task Roundup",
       "version": "1.1.0",
@@ -499,6 +509,16 @@
       "permissions": {},
       "sha256": "3818b4ef44352618c41c4603f641b18b789d4333ff787a0fe49cbe3c7a8fcdd0",
       "readme": "addons/workspace-templates/README.md"
+    },
+    {
+      "id": "writers-workshop",
+      "name": "Writer’s Workshop",
+      "version": "1.0.0",
+      "description": "Compile manuscripts to PDF, compare drafts with synchronized scrolling and insert numbered cross-references. Needs Notebauer 1.0.20 or later on Mac, Windows or Linux.",
+      "apiVersion": 2,
+      "permissions": {},
+      "sha256": "73fa8af74f5afe853456de5c5c9c6708a137b66cb9dfe10896f4ee71564f3109",
+      "readme": "addons/writers-workshop/README.md"
     },
     {
       "id": "zotero-reading-list",

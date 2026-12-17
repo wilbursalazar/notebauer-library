@@ -148,6 +148,16 @@
     },
     {
       "manifest": {
+        "id": "researchers-workshop",
+        "name": "Researcher’s Workshop",
+        "version": "1.0.0",
+        "apiVersion": 2,
+        "description": "Use @ to cite a library source, /citation to add one and Update Bibliography to collect typed and Zotero sources. Needs Notebauer 1.0.20 or later on Mac, Windows or Linux."
+      },
+      "sha256": "63a65ca45e135f7fa768426f82dd1cfdb1e592e7eaafdd5fd850215fb5ee7c71"
+    },
+    {
+      "manifest": {
         "id": "task-roundup",
         "name": "Task Roundup",
         "version": "1.1.0",
@@ -180,6 +190,16 @@
         "description": "Add Compare sources, Recall practice, Decision record and Weekly review to the new card picker."
       },
       "sha256": "3818b4ef44352618c41c4603f641b18b789d4333ff787a0fe49cbe3c7a8fcdd0"
+    },
+    {
+      "manifest": {
+        "id": "writers-workshop",
+        "name": "Writer’s Workshop",
+        "version": "1.0.0",
+        "apiVersion": 2,
+        "description": "Compile manuscripts to PDF, compare drafts with synchronized scrolling and insert numbered cross-references. Needs Notebauer 1.0.20 or later on Mac, Windows or Linux."
+      },
+      "sha256": "73fa8af74f5afe853456de5c5c9c6708a137b66cb9dfe10896f4ee71564f3109"
     },
     {
       "manifest": {
