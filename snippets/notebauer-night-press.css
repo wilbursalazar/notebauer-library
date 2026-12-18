@@ -3,12 +3,11 @@
  * It is on while Notebauer Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with
  * :root[data-appearance="notebauer-night"], so with any other theme it does nothing.
  *
- * The title over a hairline of printer’s red that fades out; links lightly underlined.
+ * The title over a faint icy-blue hairline that fades out. Nothing else.
  */
 
 :root[data-appearance="notebauer-night"] :is(#live-editor, .side-card-body) .nb-heading-1 {
   padding-bottom: .25em;
   border-bottom: 1px solid transparent;
-  border-image: linear-gradient(90deg, #D0625A, transparent 60%) 1;
+  border-image: linear-gradient(90deg, color-mix(in srgb, #A4C8F5 40%, transparent), transparent 55%) 1;
 }
-:root[data-appearance="notebauer-night"] :is(#live-editor, .side-card-body) .nb-link { text-decoration-color: color-mix(in srgb, #D0625A 35%, transparent); text-underline-offset: 3px; }
