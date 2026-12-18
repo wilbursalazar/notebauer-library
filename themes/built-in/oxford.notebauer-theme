@@ -2,25 +2,25 @@
   "appearance" : "light",
   "author" : "notebauer",
   "colors" : {
-    "accent" : "#2E4A72",
-    "background" : "#F7F5F0",
-    "gradientEnd" : "#F3F1EB",
-    "heading" : "#1F1D19",
-    "onAccent" : "#F7F5F0",
-    "selection" : "#DCE3EE",
-    "sidebar" : "#ECE9E2",
-    "symbols" : "#D3CEC4",
-    "text" : "#26241F"
+    "accent" : "#1747A6",
+    "background" : "#FCFDFF",
+    "gradientEnd" : "#F2F6FE",
+    "heading" : "#103580",
+    "onAccent" : "#FFFFFF",
+    "selection" : "#D6E5FF",
+    "sidebar" : "#E8EFFB",
+    "symbols" : "#B8CCEC",
+    "text" : "#182B49"
   },
-  "description" : "A book page: ivory paper, a serif face, ink-blue links",
+  "description" : "White porcelain, cobalt ink and Gzhel blue",
   "format" : 1,
   "id" : "oxford",
   "license" : "CC0-1.0",
-  "name" : "Oxford",
+  "name" : "Moscow",
   "snippets" : [
     {
-      "css" : "/* Oxford Book: a CSS snippet that comes with the Oxford theme.\n *\n * It is on while Oxford is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"oxford\"], so with any other theme it does nothing.\n *\n * The whole card in a book face with a little more leading; quotations set off by a fine rule.\n */\n\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .cm-editor:not(.nb-source-mode) .cm-scroller { font-family: \"Iowan Old Style\", Charter, Palatino, Georgia, serif; line-height: 1.62; }\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .nb-heading { font-weight: 600; }\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .nb-heading-1 { font-size: 1.5em; font-weight: 600; }\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .nb-quote { padding-left: .6em; border-left: 1px solid color-mix(in srgb, #26241F 25%, transparent); }\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .nb-link { text-decoration-thickness: 1px; text-underline-offset: 3px; }\n",
-      "description" : "The whole card in a book face with a little more leading; quotations set off by a fine rule.",
+      "css" : "/* Moscow Book: a CSS snippet that comes with the Moscow theme.\n *\n * It is on while Moscow is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"oxford\"], so with any other theme it does nothing.\n *\n * Book type, a small cobalt flower under the title and a fine rule beside quotations.\n */\n\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .cm-editor:not(.nb-source-mode) .cm-scroller { font-family: \"Iowan Old Style\", Charter, Palatino, Georgia, serif; line-height: 1.62; }\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .nb-heading { font-weight: 600; }\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .nb-heading-1 { font-size: 1.5em; font-weight: 600;\n  padding-bottom: 16px;\n  background-image: radial-gradient(ellipse 3px 1.8px at 3px calc(100% - 6px), color-mix(in srgb, #1747A6 55%, transparent) 72%, transparent 100%),\n    radial-gradient(ellipse 3px 1.8px at 11px calc(100% - 6px), color-mix(in srgb, #1747A6 55%, transparent) 72%, transparent 100%),\n    radial-gradient(ellipse 1.8px 3px at 7px calc(100% - 2px), color-mix(in srgb, #1747A6 55%, transparent) 72%, transparent 100%),\n    radial-gradient(ellipse 1.8px 3px at 7px calc(100% - 10px), color-mix(in srgb, #1747A6 55%, transparent) 72%, transparent 100%),\n    linear-gradient(90deg, transparent 19px, color-mix(in srgb, #1747A6 55%, transparent) 19px, transparent 62%);\n  background-size: auto, auto, auto, auto, 100% 1px;\n  background-position: left bottom, left bottom, left bottom, left bottom, left bottom 5px;\n  background-repeat: no-repeat;\n}\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .nb-quote { padding-left: .6em; border-left: 1px solid color-mix(in srgb, #1747A6 25%, transparent); }\n:root[data-appearance=\"oxford\"] :is(#live-editor, .side-card-body) .nb-link { text-decoration-thickness: 1px; text-underline-offset: 3px; }\n",
+      "description" : "Book type, a small cobalt flower under the title and a fine rule beside quotations.",
       "name" : "Book"
     }
   ],

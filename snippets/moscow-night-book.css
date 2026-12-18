@@ -1,0 +1,23 @@
+/* Moscow Night Book: a CSS snippet that comes with the Moscow Night theme.
+ *
+ * It is on while Moscow Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="oxford-night"], so with any other theme it does nothing.
+ *
+ * Book type, a small cobalt flower under the title and a fine rule beside quotations.
+ */
+
+:root[data-appearance="oxford-night"] :is(#live-editor, .side-card-body) .cm-editor:not(.nb-source-mode) .cm-scroller { font-family: "Iowan Old Style", Charter, Palatino, Georgia, serif; line-height: 1.62; }
+:root[data-appearance="oxford-night"] :is(#live-editor, .side-card-body) .nb-heading { font-weight: 600; }
+:root[data-appearance="oxford-night"] :is(#live-editor, .side-card-body) .nb-heading-1 { font-size: 1.5em; font-weight: 600;
+  padding-bottom: 16px;
+  background-image: radial-gradient(ellipse 3px 1.8px at 3px calc(100% - 6px), color-mix(in srgb, #93BBFF 55%, transparent) 72%, transparent 100%),
+    radial-gradient(ellipse 3px 1.8px at 11px calc(100% - 6px), color-mix(in srgb, #93BBFF 55%, transparent) 72%, transparent 100%),
+    radial-gradient(ellipse 1.8px 3px at 7px calc(100% - 2px), color-mix(in srgb, #93BBFF 55%, transparent) 72%, transparent 100%),
+    radial-gradient(ellipse 1.8px 3px at 7px calc(100% - 10px), color-mix(in srgb, #93BBFF 55%, transparent) 72%, transparent 100%),
+    linear-gradient(90deg, transparent 19px, color-mix(in srgb, #93BBFF 55%, transparent) 19px, transparent 62%);
+  background-size: auto, auto, auto, auto, 100% 1px;
+  background-position: left bottom, left bottom, left bottom, left bottom, left bottom 5px;
+  background-repeat: no-repeat;
+}
+:root[data-appearance="oxford-night"] :is(#live-editor, .side-card-body) .nb-quote { padding-left: .6em; border-left: 1px solid color-mix(in srgb, #93BBFF 25%, transparent); }
+:root[data-appearance="oxford-night"] :is(#live-editor, .side-card-body) .nb-link { text-decoration-thickness: 1px; text-underline-offset: 3px; }

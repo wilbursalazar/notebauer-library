@@ -1,0 +1,13 @@
+/* Athens Night Hairline: a CSS snippet that comes with the Athens Night theme.
+ *
+ * It is on while Athens Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="quartz-night"], so with any other theme it does nothing.
+ *
+ * A terracotta border with a short band of diagonal strokes and softly underlined links.
+ */
+
+:root[data-appearance="quartz-night"] :is(#live-editor, .side-card-body) .nb-heading-1 { padding-bottom: 9px;
+  background: repeating-linear-gradient(120deg, color-mix(in srgb, #F69A75 55%, transparent) 0 1px, transparent 1px 5px) left bottom / 37px 5px no-repeat,
+    linear-gradient(90deg, transparent 42px, color-mix(in srgb, #F69A75 55%, transparent) 42px, transparent 58%) left bottom 2px / 100% 1px no-repeat;
+}
+:root[data-appearance="quartz-night"] :is(#live-editor, .side-card-body) .nb-link { color: #F69A75; text-decoration-color: color-mix(in srgb, #F69A75 35%, transparent); text-underline-offset: 3px; }

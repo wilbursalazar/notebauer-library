@@ -2,25 +2,25 @@
   "appearance" : "dark",
   "author" : "notebauer",
   "colors" : {
-    "accent" : "#E8E8E8",
-    "background" : "#151515",
-    "gradientEnd" : "#131313",
-    "heading" : "#F2F2F2",
-    "onAccent" : "#151515",
-    "selection" : "#353535",
-    "sidebar" : "#232323",
-    "symbols" : "#3E3E3E",
-    "text" : "#DADADA"
+    "accent" : "#F69A75",
+    "background" : "#211715",
+    "gradientEnd" : "#291C18",
+    "heading" : "#FFEBDD",
+    "onAccent" : "#32160D",
+    "selection" : "#663526",
+    "sidebar" : "#33221D",
+    "symbols" : "#755346",
+    "text" : "#F4E2D4"
   },
-  "description" : "Black paper and silver, nothing else",
+  "description" : "Fired clay, warm charcoal and terracotta",
   "format" : 1,
   "id" : "quartz-night",
   "license" : "CC0-1.0",
-  "name" : "Quartz Night",
+  "name" : "Athens Night",
   "snippets" : [
     {
-      "css" : "/* Quartz Night Hairline: a CSS snippet that comes with the Quartz Night theme.\n *\n * It is on while Quartz Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"quartz-night\"], so with any other theme it does nothing.\n *\n * The title over a plain grey rule; links in ink, lightly underlined.\n */\n\n:root[data-appearance=\"quartz-night\"] :is(#live-editor, .side-card-body) .nb-heading-1 { padding-bottom: .25em; border-bottom: 1px solid color-mix(in srgb, #DADADA 14%, transparent); }\n:root[data-appearance=\"quartz-night\"] :is(#live-editor, .side-card-body) .nb-link { color: #DADADA; text-decoration-color: color-mix(in srgb, #DADADA 35%, transparent); text-underline-offset: 3px; }\n",
-      "description" : "The title over a plain grey rule; links in ink, lightly underlined.",
+      "css" : "/* Athens Night Hairline: a CSS snippet that comes with the Athens Night theme.\n *\n * It is on while Athens Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"quartz-night\"], so with any other theme it does nothing.\n *\n * A terracotta border with a short band of diagonal strokes and softly underlined links.\n */\n\n:root[data-appearance=\"quartz-night\"] :is(#live-editor, .side-card-body) .nb-heading-1 { padding-bottom: 9px;\n  background: repeating-linear-gradient(120deg, color-mix(in srgb, #F69A75 55%, transparent) 0 1px, transparent 1px 5px) left bottom / 37px 5px no-repeat,\n    linear-gradient(90deg, transparent 42px, color-mix(in srgb, #F69A75 55%, transparent) 42px, transparent 58%) left bottom 2px / 100% 1px no-repeat;\n}\n:root[data-appearance=\"quartz-night\"] :is(#live-editor, .side-card-body) .nb-link { color: #F69A75; text-decoration-color: color-mix(in srgb, #F69A75 35%, transparent); text-underline-offset: 3px; }\n",
+      "description" : "A terracotta border with a short band of diagonal strokes and softly underlined links.",
       "name" : "Hairline"
     }
   ],

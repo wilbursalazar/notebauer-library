@@ -33,7 +33,7 @@ OPTIONAL_THEME_KEYS = {"snippets"}
 MAX_THEME_SNIPPETS = 6
 MAX_SNIPPET_BYTES = 48 * 1024
 WEB_LOAD = re.compile(r"@import|url\(\s*['\"]?\s*(https?:|//)", re.I)
-BUILT_IN = ["notebauer", "oxford", "quartz", "ito", "notebauer-night", "oxford-night", "quartz-night", "ito-night"]
+BUILT_IN = ["notebauer", "oxford", "quartz", "ito", "new-york", "notebauer-night", "oxford-night", "quartz-night", "ito-night", "new-york-night"]  # shown as Notebauer, Moscow, Athens, Tokyo, New York
 # Built-in themes, retired names notebauer maps to them, and words it uses itself.
 RESERVED = set(BUILT_IN) | {
     "system", "paper", "light", "porcelain", "dawn", "cairo", "vellum", "pencil", "fog", "sage", "corinth", "cossack", "aizome", "terracotta", "lapis", "madder", "dark", "umbra", "midnight", "inkwell", "slate", "graphite", "ink-gold", "deep-teal", "umber-sky", "harbor", "charcoal", "vespers", "cairo-night", "lauds", "andromeda", "andromeda-night", "matutine", "vespertine", "rome", "rome-night", "tokyo", "tokyo-night",

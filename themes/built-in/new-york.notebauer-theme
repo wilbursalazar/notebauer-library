@@ -1,0 +1,28 @@
+{
+  "appearance" : "light",
+  "author" : "notebauer",
+  "colors" : {
+    "accent" : "#155D59",
+    "background" : "#F7F5EF",
+    "gradientEnd" : "#ECEFEA",
+    "heading" : "#172D30",
+    "onAccent" : "#FFFFFF",
+    "selection" : "#CEE5DE",
+    "sidebar" : "#E2E8E4",
+    "symbols" : "#BDCBC6",
+    "text" : "#202E30"
+  },
+  "description" : "Limestone, patinated copper and a brass skyline",
+  "format" : 1,
+  "id" : "new-york",
+  "license" : "CC0-1.0",
+  "name" : "New York",
+  "snippets" : [
+    {
+      "css" : ":root[data-appearance=\"new-york\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  --spire: linear-gradient(#A47D40, #A47D40);\n  padding-bottom: 17px;\n  background:\n    var(--spire) left 12px bottom 1px / 1px 13px no-repeat,\n    var(--spire) left 10px bottom 1px / 5px 9px no-repeat,\n    var(--spire) left 8px bottom 1px / 9px 6px no-repeat,\n    var(--spire) left 5px bottom 1px / 15px 3px no-repeat,\n    linear-gradient(90deg, #A47D40, transparent 70%) left bottom / 100% 1px no-repeat;\n}",
+      "description" : "A stepped Art Deco spire and a fine brass rule beneath the title.",
+      "name" : "Skyline"
+    }
+  ],
+  "version" : "1.0.0"
+}

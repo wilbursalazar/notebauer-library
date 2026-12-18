@@ -2,26 +2,26 @@
   "appearance" : "light",
   "author" : "notebauer",
   "colors" : {
-    "accent" : "#4D6B50",
-    "background" : "#F4F5F1",
-    "gradientEnd" : "#F0F2EC",
-    "heading" : "#1C211C",
-    "onAccent" : "#F7F8F4",
-    "selection" : "#DCE6D7",
-    "sidebar" : "#E7EAE3",
-    "symbols" : "#CED5CB",
-    "text" : "#232823"
+    "accent" : "#7133C5",
+    "background" : "#F9F6FF",
+    "gradientEnd" : "#F0EBFF",
+    "heading" : "#421475",
+    "onAccent" : "#FFFFFF",
+    "selection" : "#E4D3FF",
+    "sidebar" : "#EFE7FC",
+    "symbols" : "#CFC1E9",
+    "text" : "#302244"
   },
-  "description" : "Pale green-grey paper, sumi ink, a touch of moss",
+  "description" : "Lavender paper, violet ink and neon pink",
   "format" : 1,
   "id" : "ito",
   "license" : "CC0-1.0",
-  "name" : "Itô",
+  "name" : "Tokyo",
   "snippets" : [
     {
-      "css" : "/* Itô Moss: a CSS snippet that comes with the Itô theme.\n *\n * It is on while Itô is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"ito\"], so with any other theme it does nothing.\n *\n * The title over a short stroke of moss; links lightly underlined.\n */\n\n:root[data-appearance=\"ito\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .3em;\n  border-bottom: 2px solid transparent;\n  border-image: linear-gradient(90deg, #4D6B50 0 40px, transparent 40px) 1;\n}\n:root[data-appearance=\"ito\"] :is(#live-editor, .side-card-body) .nb-link { text-decoration-color: color-mix(in srgb, #4D6B50 40%, transparent); text-underline-offset: 3px; }\n",
-      "description" : "The title over a short stroke of moss; links lightly underlined.",
-      "name" : "Moss"
+      "css" : ":root[data-appearance=\"ito\"] :is(#live-editor, .side-card-body) .nb-heading-1 {\n  padding-bottom: .32em;\n  background:\n    linear-gradient(90deg, #7133C5, #D62C98 48%, #008CA9 82%, transparent) left bottom 2px / min(13em, 85%) 2px no-repeat,\n    radial-gradient(ellipse at 50% 100%, color-mix(in srgb, #D62C98 16%, transparent), transparent 70%) left bottom / min(13em, 85%) .65em no-repeat;\n}\n:root[data-appearance=\"ito\"] :is(#live-editor, .side-card-body) .nb-link {\n  text-decoration-color: #D62C98;\n  text-underline-offset: 3px;\n  text-shadow: 0 0 7px color-mix(in srgb, #7133C5 24%, transparent);\n}",
+      "description" : "A violet, pink and cyan light beneath the title and a soft glow under links.",
+      "name" : "Neon"
     }
   ],
   "version" : "1.0.0"
