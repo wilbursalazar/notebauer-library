@@ -385,8 +385,8 @@
     {
       "id": "flashcards",
       "name": "Flashcards",
-      "summary": "Spaced repetition like Anki on your own cards: decks, front and back, reversed, typed answers and cloze, scheduled with FSRS.",
-      "details": "Any card becomes a flashcard when it has a back (a %% back %% line) or hidden words like {{c1::325}}. Its folder is its deck. Study with the space bar and 1 to 4; reviews are scheduled with FSRS for 90% recall. Stats show your streak, recall and the week ahead, and Print puts each question and its answer on facing pages for double-sided index cards. Anki… imports and exports Anki CSV and makes cards from tables, Q: and A: lines or {{hide:answer}} blanks. Switch it on in Settings ▸ Add-ons.",
+      "summary": "Spaced repetition like Anki on your own cards: front and back, reversed, typed answers and fill in the blank, scheduled with FSRS. Imports your Anki decks.",
+      "details": "Any card becomes a flashcard when it has a back (a %% back %% line) or hidden words like {{c1::325}}. A deck is a folder. Study with the space bar and 1 to 4; reviews are scheduled with FSRS. Import Anki decks (.apkg or text) with their pictures, recordings and progress, whatever mix of note types they hold; print decks double-sided on 3×5. Switch it on in Settings ▸ Add-ons.",
       "status": "available",
       "minimumVersion": "1.0.2"
     }
