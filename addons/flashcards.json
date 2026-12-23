@@ -2,7 +2,7 @@
   "id": "flashcards",
   "name": "Flashcards",
   "summary": "Spaced repetition like Anki on your own cards: front and back, reversed, typed answers and fill in the blank, scheduled with FSRS. Imports your Anki decks.",
-  "details": "Any card becomes a flashcard when it has a back (a %% back %% line) or hidden words like {{c1::325}}. A deck is a folder. Study with the space bar and 1 to 4; reviews are scheduled with FSRS. Import Anki decks (.apkg or text) with their pictures, recordings and progress, whatever mix of note types they hold; print decks double-sided on 3×5. Switch it on in Settings ▸ Add-ons.",
+  "details": "Select a passage in a card, PDF, book or web page and choose Flashcard, or Cloze (⇧⌘C) to hide words in it. Each flashcard links back to its source, and your notes stay as they are. A deck is a folder. Study with the space bar and 1 to 4; reviews are scheduled with FSRS. Import Anki decks (.apkg or text) with their pictures, recordings and progress, whatever mix of note types they hold; print decks double-sided on 3×5. Switch it on in Settings ▸ Add-ons.",
   "status": "available",
   "minimumVersion": "1.0.2"
 }

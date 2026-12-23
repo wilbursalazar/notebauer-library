@@ -377,8 +377,8 @@
     {
       "id": "debate",
       "name": "Debate",
-      "summary": "Build an argument map: a resolution, AFF and DEF points, and the objections, evidence and replies under each.",
-      "details": "Every point is an ordinary card in your vault, numbered by where it sits (AFF-01, AFF-01-OB-02) and linked with plain wiki links, so the map also reads in notebauer for Mac and in Obsidian. Pick a resolution to see both sides in two columns, focus on one branch, and add a connected card in one step. Switch it on in Settings ▸ Add-ons.",
+      "summary": "Lay out an argument from the top down: a resolution, AFF and DEF points, and the objections, evidence and responses under each.",
+      "details": "Click + under a card to add one, drag a card onto another to move it, and double-click to open it beside the map. Every point is an ordinary card in your vault, numbered by where it sits (AFF-01, AFF-01-OB-02) and linked with plain wiki links, so it also reads in Obsidian. Switch it on in Settings ▸ Add-ons.",
       "status": "available",
       "minimumVersion": "1.0.2"
     },
@@ -386,7 +386,7 @@
       "id": "flashcards",
       "name": "Flashcards",
       "summary": "Spaced repetition like Anki on your own cards: front and back, reversed, typed answers and fill in the blank, scheduled with FSRS. Imports your Anki decks.",
-      "details": "Any card becomes a flashcard when it has a back (a %% back %% line) or hidden words like {{c1::325}}. A deck is a folder. Study with the space bar and 1 to 4; reviews are scheduled with FSRS. Import Anki decks (.apkg or text) with their pictures, recordings and progress, whatever mix of note types they hold; print decks double-sided on 3×5. Switch it on in Settings ▸ Add-ons.",
+      "details": "Select a passage in a card, PDF, book or web page and choose Flashcard, or Cloze (⇧⌘C) to hide words in it. Each flashcard links back to its source, and your notes stay as they are. A deck is a folder. Study with the space bar and 1 to 4; reviews are scheduled with FSRS. Import Anki decks (.apkg or text) with their pictures, recordings and progress, whatever mix of note types they hold; print decks double-sided on 3×5. Switch it on in Settings ▸ Add-ons.",
       "status": "available",
       "minimumVersion": "1.0.2"
     }

@@ -1,8 +1,8 @@
 {
   "id": "debate",
   "name": "Debate",
-  "summary": "Build an argument map: a resolution, AFF and DEF points, and the objections, evidence and replies under each.",
-  "details": "Every point is an ordinary card in your vault, numbered by where it sits (AFF-01, AFF-01-OB-02) and linked with plain wiki links, so the map also reads in notebauer for Mac and in Obsidian. Pick a resolution to see both sides in two columns, focus on one branch, and add a connected card in one step. Switch it on in Settings ▸ Add-ons.",
+  "summary": "Lay out an argument from the top down: a resolution, AFF and DEF points, and the objections, evidence and responses under each.",
+  "details": "Click + under a card to add one, drag a card onto another to move it, and double-click to open it beside the map. Every point is an ordinary card in your vault, numbered by where it sits (AFF-01, AFF-01-OB-02) and linked with plain wiki links, so it also reads in Obsidian. Switch it on in Settings ▸ Add-ons.",
   "status": "available",
   "minimumVersion": "1.0.2"
 }
