@@ -534,7 +534,7 @@
       "id": "researchers-workshop",
       "name": "Researcher’s Workshop",
       "version": "1.1.0",
-      "description": "Research Desk for an exposition or manuscript: each chapter's progress and unused research, what every source says on a theme, and every source cited with its pages. New sources by DOI, ISBN, arXiv ID or web address, with duplicates caught; @ to cite, Update Bibliography. Needs Notebauer 1.0.29 or later on Mac, Windows or Linux.",
+      "description": "Research Desk for an exposition or manuscript: each chapter's progress and unused research, what every source says on a theme, and every source cited with its pages. Type @ to cite, and Update Bibliography. Needs Notebauer 1.0.29 or later on Mac, Windows or Linux.",
       "apiVersion": 2,
       "permissions": {},
       "sha256": "5d37207e15e2729e259a79c7686953a26fa054c24c408911d4b00bd8f76271fc",
