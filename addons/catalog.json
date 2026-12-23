@@ -203,6 +203,16 @@
     },
     {
       "manifest": {
+        "id": "zotero-highlights",
+        "name": "Zotero Highlights",
+        "version": "1.0.0",
+        "apiVersion": 2,
+        "description": "Choose passages from a local Zotero PDF or EPUB and insert cited quotations at the cursor. Reopen the exact annotation in Zotero or Reader. Needs Notebauer 1.0.30 or later on Mac, Windows or Linux."
+      },
+      "sha256": "459e0df27dab1fd84cd4ca6d70ec6fe201e782264d03e1e13580a2654ce0ec8a"
+    },
+    {
+      "manifest": {
         "id": "zotero-reading-list",
         "name": "Zotero Reading List",
         "version": "1.0.0",

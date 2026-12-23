@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-22",
   "themes": [
     {
       "theme": {
@@ -583,6 +583,16 @@
       "permissions": {},
       "sha256": "148f8d772911143f9710cff58bdf16068f2c57f70df036f02414e4beca14aee2",
       "readme": "addons/writers-workshop/README.md"
+    },
+    {
+      "id": "zotero-highlights",
+      "name": "Zotero Highlights",
+      "version": "1.0.0",
+      "description": "Choose passages from a local Zotero PDF or EPUB and insert cited quotations at the cursor. Reopen the exact annotation in Zotero or Reader. Needs Notebauer 1.0.30 or later on Mac, Windows or Linux.",
+      "apiVersion": 2,
+      "permissions": {},
+      "sha256": "459e0df27dab1fd84cd4ca6d70ec6fe201e782264d03e1e13580a2654ce0ec8a",
+      "readme": "addons/zotero-highlights/README.md"
     },
     {
       "id": "zotero-reading-list",
