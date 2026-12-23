@@ -3,9 +3,9 @@
     "zotero@notebauer.com": {
       "updates": [
         {
-          "version": "1.0.0",
+          "version": "1.1.0",
           "update_link": "https://raw.githubusercontent.com/wilbursalazar/notebauer-library/main/zotero/notebauer-zotero.xpi",
-          "update_hash": "sha256:d16e2eb916402907ec816ee5e2796e8ce5171e05cd0846e792a06f13a4118c36",
+          "update_hash": "sha256:27e3308bcaf2a079d598fb2791606ae7db2b52ec4e93978f06f13b91b6dec9d0",
           "applications": {
             "zotero": {
               "strict_min_version": "10.0",
