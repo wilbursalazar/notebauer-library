@@ -2,26 +2,26 @@
   "appearance" : "light",
   "author" : "notebauer",
   "colors" : {
-    "accent" : "#A23D24",
-    "background" : "#FBF3E9",
-    "gradientEnd" : "#F6E9DC",
-    "heading" : "#762B1A",
-    "onAccent" : "#FFFAF2",
-    "selection" : "#F3CEB6",
-    "sidebar" : "#F1DFCE",
-    "symbols" : "#D6B49E",
-    "text" : "#39261F"
+    "accent" : "#5B662F",
+    "background" : "#F5F3EC",
+    "gradientEnd" : "#EFEDE4",
+    "heading" : "#22251A",
+    "onAccent" : "#FAF9F1",
+    "selection" : "#DDE0C0",
+    "sidebar" : "#EAE8DE",
+    "symbols" : "#C2C3AF",
+    "text" : "#2F3127"
   },
-  "description" : "Sunlit limestone, red clay and dark umber",
+  "description" : "Marble, olive leaf and a little honey",
   "format" : 1,
   "id" : "quartz",
   "license" : "CC0-1.0",
   "name" : "Athens",
   "snippets" : [
     {
-      "css" : "/* Athens Hairline: a CSS snippet that comes with the Athens theme.\n *\n * It is on while Athens is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"quartz\"], so with any other theme it does nothing.\n *\n * A terracotta border with a short band of diagonal strokes and softly underlined links.\n */\n\n:root[data-appearance=\"quartz\"] :is(#live-editor, .side-card-body) .nb-heading-1 { padding-bottom: 9px;\n  background: repeating-linear-gradient(120deg, color-mix(in srgb, #A23D24 55%, transparent) 0 1px, transparent 1px 5px) left bottom / 37px 5px no-repeat,\n    linear-gradient(90deg, transparent 42px, color-mix(in srgb, #A23D24 55%, transparent) 42px, transparent 58%) left bottom 2px / 100% 1px no-repeat;\n}\n:root[data-appearance=\"quartz\"] :is(#live-editor, .side-card-body) .nb-link { color: #A23D24; text-decoration-color: color-mix(in srgb, #A23D24 35%, transparent); text-underline-offset: 3px; }\n",
-      "description" : "A terracotta border with a short band of diagonal strokes and softly underlined links.",
-      "name" : "Hairline"
+      "css" : "/* Athens Meander: a CSS snippet that comes with the Athens theme.\n *\n * It is on while Athens is the theme; switch it off in Settings ▸ Themes. Every rule starts with\n * :root[data-appearance=\"quartz\"], so with any other theme it does nothing.\n *\n * Titles lettered like an inscription, over a small Greek key that runs out into a honey line.\n */\n\n:root[data-appearance=\"quartz\"] :is(#live-editor, .side-card-body) .cm-editor:not(.nb-source-mode) .nb-heading { font-family: Optima, Candara, \"Gill Sans\", \"Noto Sans\", sans-serif; }\n:root[data-appearance=\"quartz\"] :is(#live-editor, .side-card-body) .nb-heading-1 { font-size: 1.7em; font-weight: 600; padding-bottom: 18px;\n  background: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='8' fill='none' stroke='%23B08A45'%3E%3Cpath d='M0.5 7.5V.5h8v5h-5v-2.5h2.5M12.5 7.5V.5h8v5h-5v-2.5h2.5M24.5 7.5V.5h8v5h-5v-2.5h2.5M36.5 7.5V.5h8v5h-5v-2.5h2.5M0 7.5h48'/%3E%3C/svg%3E\") left bottom 3px / 48px 8px no-repeat,\n    linear-gradient(90deg, #B08A45, transparent) left 48px bottom 3px / 45% 1px no-repeat;\n}\n:root[data-appearance=\"quartz\"] :is(#live-editor, .side-card-body) .nb-link { text-decoration-color: color-mix(in srgb, #B08A45 60%, transparent); text-underline-offset: 3px; }\n",
+      "description" : "Titles lettered like an inscription, over a small Greek key that runs out into a honey line.",
+      "name" : "Meander"
     }
   ],
   "version" : "1.0.0"

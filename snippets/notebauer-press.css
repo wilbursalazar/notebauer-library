@@ -9,5 +9,5 @@
 :root[data-appearance="notebauer"] :is(#live-editor, .side-card-body) .nb-heading-1 {
   padding-bottom: .25em;
   border-bottom: 1px solid transparent;
-  border-image: linear-gradient(90deg, color-mix(in srgb, #9C5A4E 45%, transparent), transparent 55%) 1;
+  border-image: linear-gradient(90deg, color-mix(in srgb, #874335 45%, transparent), transparent 55%) 1;
 }

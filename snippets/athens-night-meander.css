@@ -1,0 +1,14 @@
+/* Athens Night Meander: a CSS snippet that comes with the Athens Night theme.
+ *
+ * It is on while Athens Night is the theme; switch it off in Settings ▸ Themes. Every rule starts with
+ * :root[data-appearance="quartz-night"], so with any other theme it does nothing.
+ *
+ * Titles lettered like an inscription, over a small Greek key that runs out into a honey line.
+ */
+
+:root[data-appearance="quartz-night"] :is(#live-editor, .side-card-body) .cm-editor:not(.nb-source-mode) .nb-heading { font-family: Optima, Candara, "Gill Sans", "Noto Sans", sans-serif; }
+:root[data-appearance="quartz-night"] :is(#live-editor, .side-card-body) .nb-heading-1 { font-size: 1.7em; font-weight: 600; padding-bottom: 18px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='8' fill='none' stroke='%23C9A35F'%3E%3Cpath d='M0.5 7.5V.5h8v5h-5v-2.5h2.5M12.5 7.5V.5h8v5h-5v-2.5h2.5M24.5 7.5V.5h8v5h-5v-2.5h2.5M36.5 7.5V.5h8v5h-5v-2.5h2.5M0 7.5h48'/%3E%3C/svg%3E") left bottom 3px / 48px 8px no-repeat,
+    linear-gradient(90deg, #C9A35F, transparent) left 48px bottom 3px / 45% 1px no-repeat;
+}
+:root[data-appearance="quartz-night"] :is(#live-editor, .side-card-body) .nb-link { text-decoration-color: color-mix(in srgb, #C9A35F 60%, transparent); text-underline-offset: 3px; }
